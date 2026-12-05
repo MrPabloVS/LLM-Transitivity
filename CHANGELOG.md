@@ -1,5 +1,9 @@
 # Changelog  
 
+## - 2026-12-5
+## Added
+- Error Handler and timeout retries to runBenchmark.py 
+
 ## - 2026-12-3
 ## Changed
 - Deleted all old test data and user promts. 
