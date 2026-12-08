@@ -92,11 +92,12 @@ for p in promts:
                     "id": p[1],
 
                         "tags":{
-                             "frecuency": p[3], #! Tiempo verbal y frecuencia en el nombre de archivo
+                             "frecuency": p[3], # Tiempo verbal y frecuencia en el nombre de archivo
                              "verbal time": p[4],
                              "conectors": p[5],
                              "validity": p[6],
                              "canonic": p[7],
+                             "use/men": p[8],
                         },
 
                     "responses": answer
