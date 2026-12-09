@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the doctor bought the table, then the man opened the newspaper' together with 'if the man opened the newspaper, then the manager started the program', does 'if the manager started the program, then the doctor bought the table' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V12",
+            "O12"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

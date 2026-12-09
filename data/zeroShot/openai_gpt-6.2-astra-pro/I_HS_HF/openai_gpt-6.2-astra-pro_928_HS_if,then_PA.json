@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the teacher found the food, then the student won the case' together with 'if the student won the case, then the girl lost the book', does 'if the girl lost the book, then the teacher found the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S10",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

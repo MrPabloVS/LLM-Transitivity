@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the student ate the sugar, the girl won the game. If the girl won the game, the doctor loved the food. Thus, does it follow that if the doctor loved the food, the student ate the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O7"
+        ],
+        [
+            "S10",
+            "V9",
+            "O15"
+        ],
+        [
+            "S7",
+            "V8",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

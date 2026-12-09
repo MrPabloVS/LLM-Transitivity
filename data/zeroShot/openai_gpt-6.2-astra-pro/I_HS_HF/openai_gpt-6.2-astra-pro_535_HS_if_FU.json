@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the man needs the food, the manager will hate the computer' together with 'if the manager hates the computer, the officer will find the sugar', does 'if the officer finds the sugar, the man will need the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O16"
+        ],
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S8",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

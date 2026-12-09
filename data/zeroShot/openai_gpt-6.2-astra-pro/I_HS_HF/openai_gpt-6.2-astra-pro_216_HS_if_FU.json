@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor will hate the book, if the man finds the money. The kid will start the game, if the doctor hates the book. Thus, does it follow that the man will find the money, if the kid starts the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O3"
+        ],
+        [
+            "S7",
+            "V10",
+            "O4"
+        ],
+        [
+            "S1",
+            "V11",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

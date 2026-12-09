@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the student hates the book, the woman finds the sugar. If the woman finds the sugar, the kid sees the chair. Thus, does it follow that if the kid sees the chair, the student hates the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V10",
+            "O4"
+        ],
+        [
+            "S3",
+            "V3",
+            "O7"
+        ],
+        [
+            "S1",
+            "V4",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

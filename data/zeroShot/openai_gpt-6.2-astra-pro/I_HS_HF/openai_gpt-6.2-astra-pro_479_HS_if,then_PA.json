@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid read the paper, then the family needed the computer. If the family needed the computer, then the student ate the sugar. Thus, does it follow that if the student ate the sugar, then the kid read the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O13"
+        ],
+        [
+            "S4",
+            "V2",
+            "O14"
+        ],
+        [
+            "S5",
+            "V5",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

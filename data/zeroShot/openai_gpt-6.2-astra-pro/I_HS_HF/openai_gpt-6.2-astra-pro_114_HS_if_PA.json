@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the student started the program, the girl needed the food. If the girl needed the food, the officer saw the money. Thus, does it follow that if the officer saw the money, the student started the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O1"
+        ],
+        [
+            "S10",
+            "V2",
+            "O16"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

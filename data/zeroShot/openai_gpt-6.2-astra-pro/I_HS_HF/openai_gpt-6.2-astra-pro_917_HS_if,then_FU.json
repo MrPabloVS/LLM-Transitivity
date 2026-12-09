@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the doctor sees the school, then the family will love the car' together with 'if the family loves the car, then the manager will close the newspaper', does 'if the manager closes the newspaper, then the doctor will see the school' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V4",
+            "O8"
+        ],
+        [
+            "S4",
+            "V8",
+            "O11"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}
