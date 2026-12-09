@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager closes the newspaper, if the man sees the book. The family needs the sugar, if the manager closes the newspaper. Thus, does it follow that the man sees the book, if the family needs the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

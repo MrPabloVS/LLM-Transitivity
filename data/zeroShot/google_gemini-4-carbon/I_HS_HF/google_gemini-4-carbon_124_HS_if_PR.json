@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman buys the newspaper, if the student sees the building. The manager needs the money, if the woman buys the newspaper. Thus, does it follow that the student sees the building, if the manager needs the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S5",
+            "V4",
+            "O9"
+        ],
+        [
+            "S3",
+            "V1",
+            "O12"
+        ],
+        [
+            "S9",
+            "V2",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

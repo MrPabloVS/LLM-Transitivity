@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family eats the sugar, if the man loses the paper. The manager starts the program, if the family eats the sugar. Thus, does it follow that the man loses the paper, if the manager starts the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V5",
+            "O7"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the woman starts the program, if the man loses the game' together with 'the family sees the paper, if the woman starts the program', does 'the man loses the game, if the family sees the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O15"
+        ],
+        [
+            "S3",
+            "V11",
+            "O1"
+        ],
+        [
+            "S4",
+            "V4",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

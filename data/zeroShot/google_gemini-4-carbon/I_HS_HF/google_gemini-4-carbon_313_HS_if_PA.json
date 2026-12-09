@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The student ate the food, if the kid loved the newspaper. The doctor found the newspaper, if the student ate the food. Thus, does it follow that the kid loved the newspaper, if the doctor found the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O12"
+        ],
+        [
+            "S5",
+            "V5",
+            "O16"
+        ],
+        [
+            "S7",
+            "V3",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

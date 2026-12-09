@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the woman closes the newspaper, the doctor opens the game. If the doctor opens the game, the manager sees the computer. Thus, does it follow that if the manager sees the computer, the woman closes the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S3",
+            "V13",
+            "O12"
+        ],
+        [
+            "S7",
+            "V12",
+            "O15"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the manager will close the newspaper, if the man sees the book' together with 'the family will need the sugar, if the manager closes the newspaper', does 'the man will see the book, if the family needs the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

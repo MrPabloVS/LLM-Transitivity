@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If B, then X. If X, then L. Thus, does it follow that if L, then B?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-4o-mini",
+    "id": [
+        [
+            "B"
+        ],
+        [
+            "X"
+        ],
+        [
+            "L"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

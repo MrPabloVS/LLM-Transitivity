@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the teacher will start the program, if the woman opens the car' together with 'the manager will see the computer, if the teacher starts the program', does 'the woman will open the car, if the manager sees the computer' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S3",
+            "V12",
+            "O11"
+        ],
+        [
+            "S6",
+            "V11",
+            "O1"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

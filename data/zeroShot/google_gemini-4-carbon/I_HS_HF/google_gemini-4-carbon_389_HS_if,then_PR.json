@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the woman finds the food, then the student closes the newspaper. If the student closes the newspaper, then the teacher wins the game. Thus, does it follow that if the teacher wins the game, then the woman finds the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V13",
+            "O12"
+        ],
+        [
+            "S6",
+            "V9",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the officer closed the program, then the woman lost the game. If the woman lost the game, then the man saw the table. Thus, does it follow that if the man saw the table, then the officer closed the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S8",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V7",
+            "O15"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

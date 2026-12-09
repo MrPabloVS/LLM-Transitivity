@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the man needs the food, then the manager hates the computer' together with 'if the manager hates the computer, then the officer finds the sugar', does 'if the officer finds the sugar, then the man needs the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O16"
+        ],
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S8",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The student will open the book, if the manager sees the computer. The family will buy the food, if the student opens the book. Thus, does it follow that the manager will see the computer, if the family buys the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O14"
+        ],
+        [
+            "S5",
+            "V12",
+            "O4"
+        ],
+        [
+            "S4",
+            "V1",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

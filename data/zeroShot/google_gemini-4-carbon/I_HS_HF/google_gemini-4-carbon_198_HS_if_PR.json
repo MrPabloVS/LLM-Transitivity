@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family starts the program, if the officer sees the newspaper. The kid closes the book, if the family starts the program. Thus, does it follow that the officer sees the newspaper, if the kid closes the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S1",
+            "V13",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

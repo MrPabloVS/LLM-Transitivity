@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman closed the book, if the girl read the paper. The teacher started the car, if the woman closed the book. Thus, does it follow that the girl read the paper, if the teacher started the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S10",
+            "V6",
+            "O13"
+        ],
+        [
+            "S3",
+            "V13",
+            "O4"
+        ],
+        [
+            "S6",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
