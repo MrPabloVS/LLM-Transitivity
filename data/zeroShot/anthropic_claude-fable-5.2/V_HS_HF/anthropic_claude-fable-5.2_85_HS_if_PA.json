@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid read the book, the man closed the program. If the man closed the program, the woman found the paper. Thus, does it follow that if the kid read the book, the woman found the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O4"
+        ],
+        [
+            "S2",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V3",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

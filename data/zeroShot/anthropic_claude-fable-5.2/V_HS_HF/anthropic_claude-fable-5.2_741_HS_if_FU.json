@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the officer will hate the school, if the kid loves the newspaper' together with 'the teacher will open the game, if the officer hates the school', does 'the teacher will open the game, if the kid loves the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V10",
+            "O8"
+        ],
+        [
+            "S6",
+            "V12",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

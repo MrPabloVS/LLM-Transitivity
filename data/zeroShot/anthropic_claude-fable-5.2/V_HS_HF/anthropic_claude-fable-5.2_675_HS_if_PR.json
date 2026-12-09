@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the woman buys the computer, if the doctor loves the paper' together with 'the teacher sees the building, if the woman buys the computer', does 'the teacher sees the building, if the doctor loves the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the kid loved the paper, if the girl needed the sugar' together with 'the student saw the newspaper, if the kid loved the paper', does 'the student saw the newspaper, if the girl needed the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V2",
+            "O7"
+        ],
+        [
+            "S1",
+            "V8",
+            "O13"
+        ],
+        [
+            "S5",
+            "V4",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

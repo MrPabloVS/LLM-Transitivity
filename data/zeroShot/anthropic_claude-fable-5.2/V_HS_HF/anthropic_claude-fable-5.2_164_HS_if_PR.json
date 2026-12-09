@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager loses the case, if the officer loves the car. The teacher hates the school, if the manager loses the case. Thus, does it follow that the teacher hates the school, if the officer loves the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V8",
+            "O11"
+        ],
+        [
+            "S9",
+            "V7",
+            "O2"
+        ],
+        [
+            "S6",
+            "V10",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

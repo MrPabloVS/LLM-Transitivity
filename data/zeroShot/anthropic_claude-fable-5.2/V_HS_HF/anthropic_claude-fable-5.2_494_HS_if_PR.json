@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the man opens the game, the teacher finds the game' together with 'if the teacher finds the game, the family buys the chair', does 'if the man opens the game, the family buys the chair' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V12",
+            "O15"
+        ],
+        [
+            "S6",
+            "V3",
+            "O13"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

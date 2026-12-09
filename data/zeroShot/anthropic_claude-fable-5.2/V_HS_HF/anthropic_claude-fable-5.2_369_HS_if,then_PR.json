@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the officer closes the program, then the woman loses the game. If the woman loses the game, then the man sees the table. Thus, does it follow that if the officer closes the program, then the man sees the table?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V7",
+            "O15"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the teacher finds the money, then the woman hates the computer. If the woman hates the computer, then the man starts the car. Thus, does it follow that if the teacher finds the money, then the man starts the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S3",
+            "V10",
+            "O14"
+        ],
+        [
+            "S2",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

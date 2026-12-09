@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family will open the game, if the student closes the program. The doctor will hate the building, if the family opens the game. Thus, does it follow that the doctor will hate the building, if the student closes the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V13",
+            "O1"
+        ],
+        [
+            "S4",
+            "V12",
+            "O15"
+        ],
+        [
+            "S7",
+            "V10",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

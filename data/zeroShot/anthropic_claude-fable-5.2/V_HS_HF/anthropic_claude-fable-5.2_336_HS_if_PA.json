@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman started the program, if the man lost the game. The family saw the paper, if the woman started the program. Thus, does it follow that the family saw the paper, if the man lost the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O15"
+        ],
+        [
+            "S3",
+            "V11",
+            "O1"
+        ],
+        [
+            "S4",
+            "V4",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

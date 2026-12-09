@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager finds the newspaper, if the teacher sees the book. The doctor loves the building, if the manager finds the newspaper. Thus, does it follow that the doctor loves the building, if the teacher sees the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S6",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V3",
+            "O11"
+        ],
+        [
+            "S7",
+            "V8",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
