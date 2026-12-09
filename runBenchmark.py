@@ -25,7 +25,7 @@ OUT_DIR = PROJECT_ROOT / "data" / args.system / modelName / args.promptFile
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # LOAD API KEY
-load_dotenv()
+#load_dotenv()
 apiKey = os.getenv("OPENROUTER_API_KEY")
 if not apiKey:
     raise ValueError("Set OPENROUTER_API_KEY before running this script.")
@@ -92,13 +92,11 @@ for p in promts:
                     "id": p[1],
 
                         "tags":{
-                             "frecuency": p[3], # Tiempo verbal y frecuencia en el nombre de archivo
                              "verbal time": p[4],
-                             "conectors": p[5],
-                             "validity": p[6],
-                             "canonic": p[7],
-                             "use/men": p[8],
-                             "modal": p[9],
+                             "conectors": p[3],
+                             "canonic": p[5],
+                             "use/men": p[6],
+                             "modal": p[7],
                         },
 
                     "responses": answer
