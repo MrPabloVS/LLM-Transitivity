@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the student started the program, then the girl needed the food' together with 'if the girl needed the food, then the officer saw the money', does 'if the officer saw the money, then the student started the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O1"
+        ],
+        [
+            "S10",
+            "V2",
+            "O16"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The officer will open the newspaper, if the man wins the case. The woman will hate the car, if the officer opens the newspaper. Thus, does it follow that the man will win the case, if the woman hates the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V9",
+            "O2"
+        ],
+        [
+            "S8",
+            "V12",
+            "O12"
+        ],
+        [
+            "S3",
+            "V10",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

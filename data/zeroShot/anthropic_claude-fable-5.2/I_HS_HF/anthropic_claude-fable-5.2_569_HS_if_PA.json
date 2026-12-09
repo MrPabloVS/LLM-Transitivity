@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the officer closed the program, the woman lost the game' together with 'if the woman lost the game, the man saw the table', does 'if the man saw the table, the officer closed the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V7",
+            "O15"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

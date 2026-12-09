@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher needs the book, if the girl sees the building. The woman starts the computer, if the teacher needs the book. Thus, does it follow that the girl sees the building, if the woman starts the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O9"
+        ],
+        [
+            "S6",
+            "V2",
+            "O4"
+        ],
+        [
+            "S3",
+            "V11",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

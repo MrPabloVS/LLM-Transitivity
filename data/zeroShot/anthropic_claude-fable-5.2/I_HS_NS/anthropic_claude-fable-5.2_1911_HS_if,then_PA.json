@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the glemtor gresked the prebart, then the prackler trelfed the drambet' together with 'if the prackler trelfed the drambet, then the probeller blemped the snabrik', does 'if the probeller blemped the snabrik, then the glemtor gresked the prebart' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S6",
+            "V6",
+            "O2"
+        ],
+        [
+            "S1",
+            "V2",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the preggar blemped the blorrack, then the glemtor glashed the flendop. If the glemtor glashed the flendop, then the probeller trelfed the snabrik. Thus, does it follow that if the probeller trelfed the snabrik, then the preggar blemped the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O4"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V6",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

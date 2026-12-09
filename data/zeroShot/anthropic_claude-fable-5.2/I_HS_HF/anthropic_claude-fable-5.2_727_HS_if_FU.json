@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the kid will read the newspaper, if the doctor loses the money' together with 'the officer will see the book, if the kid reads the newspaper', does 'the doctor will lose the money, if the officer sees the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V7",
+            "O3"
+        ],
+        [
+            "S1",
+            "V6",
+            "O12"
+        ],
+        [
+            "S8",
+            "V4",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

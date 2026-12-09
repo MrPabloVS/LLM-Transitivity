@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The girl won the game, if the student ate the sugar. The doctor loved the food, if the girl won the game. Thus, does it follow that the student ate the sugar, if the doctor loved the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O7"
+        ],
+        [
+            "S10",
+            "V9",
+            "O15"
+        ],
+        [
+            "S7",
+            "V8",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

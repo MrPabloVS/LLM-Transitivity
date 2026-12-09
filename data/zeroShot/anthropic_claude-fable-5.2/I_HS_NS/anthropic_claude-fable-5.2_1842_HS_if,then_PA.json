@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the brettent glashed the ploodnum, then the preggar pranted the snabrik' together with 'if the preggar pranted the snabrik, then the probeller trelfed the drambet', does 'if the probeller trelfed the drambet, then the brettent glashed the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S3",
+            "V1",
+            "O3"
+        ],
+        [
+            "S2",
+            "V3",
+            "O5"
+        ],
+        [
+            "S1",
+            "V6",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

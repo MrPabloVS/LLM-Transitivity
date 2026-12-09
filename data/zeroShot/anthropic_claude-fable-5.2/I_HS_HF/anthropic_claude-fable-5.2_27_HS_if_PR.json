@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the girl sees the paper, the student needs the car. If the student needs the car, the teacher loves the program. Thus, does it follow that if the teacher loves the program, the girl sees the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O13"
+        ],
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

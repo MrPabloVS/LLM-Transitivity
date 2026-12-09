@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The student will win the case, if the manager loses the money. The officer will buy the food, if the student wins the case. Thus, does it follow that the manager will lose the money, if the officer buys the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V7",
+            "O3"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S8",
+            "V1",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

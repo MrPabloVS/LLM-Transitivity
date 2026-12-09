@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the family starts the program, then the doctor loses the newspaper' together with 'if the doctor loses the newspaper, then the kid needs the car', does 'if the kid needs the car, then the family starts the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S7",
+            "V7",
+            "O12"
+        ],
+        [
+            "S1",
+            "V2",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the manager hates the car, then the woman will need the computer. If the woman needs the computer, then the kid will open the program. Thus, does it follow that if the kid opens the program, then the manager will hate the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O11"
+        ],
+        [
+            "S3",
+            "V2",
+            "O14"
+        ],
+        [
+            "S1",
+            "V12",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

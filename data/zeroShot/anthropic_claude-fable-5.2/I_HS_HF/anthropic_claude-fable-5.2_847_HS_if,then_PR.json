@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the manager hates the car, then the woman needs the computer' together with 'if the woman needs the computer, then the kid opens the program', does 'if the kid opens the program, then the manager hates the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O11"
+        ],
+        [
+            "S3",
+            "V2",
+            "O14"
+        ],
+        [
+            "S1",
+            "V12",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

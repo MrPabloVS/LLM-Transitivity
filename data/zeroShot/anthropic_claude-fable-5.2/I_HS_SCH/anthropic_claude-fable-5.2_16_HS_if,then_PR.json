@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If B, then F. If F, then Z. Thus, does it follow that if Z, then B?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "B"
+        ],
+        [
+            "F"
+        ],
+        [
+            "Z"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

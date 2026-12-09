@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the manager hates the computer, if the man needs the food' together with 'the officer finds the sugar, if the manager hates the computer', does 'the man needs the food, if the officer finds the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O16"
+        ],
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S8",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

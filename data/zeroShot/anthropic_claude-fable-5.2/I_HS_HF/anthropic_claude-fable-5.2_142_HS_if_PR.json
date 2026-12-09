@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman loses the case, if the student buys the newspaper. The man finds the sugar, if the woman loses the case. Thus, does it follow that the student buys the newspaper, if the man finds the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V1",
+            "O12"
+        ],
+        [
+            "S3",
+            "V7",
+            "O2"
+        ],
+        [
+            "S2",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

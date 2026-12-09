@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The officer will need the book, if the manager finds the food. The family will open the car, if the officer needs the book. Thus, does it follow that the manager will find the food, if the family opens the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V3",
+            "O16"
+        ],
+        [
+            "S8",
+            "V2",
+            "O4"
+        ],
+        [
+            "S4",
+            "V12",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
