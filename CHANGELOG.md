@@ -1,4 +1,12 @@
-# Changelog  
+# Changelog
+
+## - 2026-12-8
+## Added
+- Add 24 final user promt list for first big run
+
+## Changed
+- Add use/men tag
+- Add modal tag
 
 ## - 2026-12-5
 ## Added

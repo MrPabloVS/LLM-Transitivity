@@ -98,6 +98,7 @@ for p in promts:
                              "validity": p[6],
                              "canonic": p[7],
                              "use/men": p[8],
+                             "modal": p[9],
                         },
 
                     "responses": answer
@@ -113,4 +114,4 @@ for p in promts:
     with open(log, "w", encoding="utf-8") as f:
         json.dump(results, f, indent=4, ensure_ascii=False)
 
-print("Finished calls")
+print("Finished calls", flush=True)
