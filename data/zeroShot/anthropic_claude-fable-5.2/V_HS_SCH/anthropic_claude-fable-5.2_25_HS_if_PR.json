@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From 'if B, E' together with 'if E, X', does 'if B, X' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "B"
+        ],
+        [
+            "E"
+        ],
+        [
+            "X"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

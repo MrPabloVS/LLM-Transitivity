@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the bruggant gresked the snabrik, the brettent glashed the flendop' together with 'if the brettent glashed the flendop, the probeller trelfed the drambet', does 'if the bruggant gresked the snabrik, the probeller trelfed the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O5"
+        ],
+        [
+            "S3",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V6",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

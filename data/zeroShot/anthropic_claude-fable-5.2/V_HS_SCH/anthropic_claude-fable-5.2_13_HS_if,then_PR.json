@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If A, then I. If I, then F. Thus, does it follow that if A, then F?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "A"
+        ],
+        [
+            "I"
+        ],
+        [
+            "F"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
