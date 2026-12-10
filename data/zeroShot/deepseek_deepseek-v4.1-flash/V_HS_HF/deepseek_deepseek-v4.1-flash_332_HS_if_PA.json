@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher loved the program, if the woman found the money. The manager lost the car, if the teacher loved the program. Thus, does it follow that the manager lost the car, if the woman found the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ],
+        [
+            "S9",
+            "V7",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

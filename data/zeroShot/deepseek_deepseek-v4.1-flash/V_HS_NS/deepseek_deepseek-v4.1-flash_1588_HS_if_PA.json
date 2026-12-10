@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the glemtor gresked the prebart, if the probeller blemped the ploodnum' together with 'the preggar friked the drambet, if the glemtor gresked the prebart', does 'the preggar friked the drambet, if the probeller blemped the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V2",
+            "O3"
+        ],
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S2",
+            "V4",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

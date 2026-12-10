@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the preggar trelfed the flendop, then the glemtor glashed the snabrik' together with 'if the glemtor glashed the snabrik, then the bruggant blemped the ploodnum', does 'if the preggar trelfed the flendop, then the bruggant blemped the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V6",
+            "O6"
+        ],
+        [
+            "S4",
+            "V1",
+            "O5"
+        ],
+        [
+            "S5",
+            "V2",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

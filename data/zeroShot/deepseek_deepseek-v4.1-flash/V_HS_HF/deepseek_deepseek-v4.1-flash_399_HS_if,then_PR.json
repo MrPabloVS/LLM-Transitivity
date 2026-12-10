@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid reads the paper, then the family needs the computer. If the family needs the computer, then the student eats the sugar. Thus, does it follow that if the kid reads the paper, then the student eats the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O13"
+        ],
+        [
+            "S4",
+            "V2",
+            "O14"
+        ],
+        [
+            "S5",
+            "V5",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

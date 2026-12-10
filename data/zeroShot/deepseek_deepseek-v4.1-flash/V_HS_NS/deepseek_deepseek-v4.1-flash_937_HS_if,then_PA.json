@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the preggar blemped the ploodnum, then the prackler pranted the drambet. If the prackler pranted the drambet, then the probeller trelfed the blorrack. Thus, does it follow that if the preggar blemped the ploodnum, then the probeller trelfed the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O3"
+        ],
+        [
+            "S6",
+            "V3",
+            "O2"
+        ],
+        [
+            "S1",
+            "V6",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

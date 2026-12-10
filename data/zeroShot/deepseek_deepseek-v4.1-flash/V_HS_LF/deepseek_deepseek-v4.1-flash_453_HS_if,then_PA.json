@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the audiophile reconditioned the trimaran, then the clerkship disarranged the magnetometer. If the clerkship disarranged the magnetometer, then the sumerian piggybacked the metalurgist. Thus, does it follow that if the audiophile reconditioned the trimaran, then the sumerian piggybacked the metalurgist?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V13",
+            "O14"
+        ],
+        [
+            "S3",
+            "V6",
+            "O16"
+        ],
+        [
+            "S2",
+            "V5",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

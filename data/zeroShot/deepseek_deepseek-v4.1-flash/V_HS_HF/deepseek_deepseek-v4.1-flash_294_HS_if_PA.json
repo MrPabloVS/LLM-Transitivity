@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher bought the sugar, if the manager saw the building. The doctor lost the game, if the teacher bought the sugar. Thus, does it follow that the doctor lost the game, if the manager saw the building?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O9"
+        ],
+        [
+            "S6",
+            "V1",
+            "O7"
+        ],
+        [
+            "S7",
+            "V7",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

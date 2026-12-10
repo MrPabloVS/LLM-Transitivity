@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The glemtor glashes the flendop, if the preggar blemps the blorrack. The probeller trelfs the snabrik, if the glemtor glashes the flendop. Thus, does it follow that the probeller trelfs the snabrik, if the preggar blemps the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O4"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V6",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

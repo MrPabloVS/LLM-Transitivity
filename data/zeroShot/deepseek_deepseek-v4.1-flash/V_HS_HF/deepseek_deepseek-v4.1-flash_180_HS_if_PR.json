@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The girl hates the computer, if the man buys the table. The doctor loses the car, if the girl hates the computer. Thus, does it follow that the doctor loses the car, if the man buys the table?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V1",
+            "O5"
+        ],
+        [
+            "S10",
+            "V10",
+            "O14"
+        ],
+        [
+            "S7",
+            "V7",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

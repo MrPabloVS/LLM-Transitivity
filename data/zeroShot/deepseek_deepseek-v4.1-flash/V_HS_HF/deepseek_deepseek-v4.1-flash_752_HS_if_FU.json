@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the officer will buy the paper, if the student hates the building' together with 'the woman will love the school, if the officer buys the paper', does 'the woman will love the school, if the student hates the building' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V10",
+            "O9"
+        ],
+        [
+            "S8",
+            "V1",
+            "O13"
+        ],
+        [
+            "S3",
+            "V8",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

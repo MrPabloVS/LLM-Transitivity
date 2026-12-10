@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the student starts the program, then the girl needs the food. If the girl needs the food, then the officer sees the money. Thus, does it follow that if the student starts the program, then the officer sees the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O1"
+        ],
+        [
+            "S10",
+            "V2",
+            "O16"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

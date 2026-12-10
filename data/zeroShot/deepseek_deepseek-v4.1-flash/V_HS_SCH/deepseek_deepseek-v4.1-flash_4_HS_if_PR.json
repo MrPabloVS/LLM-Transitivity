@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If T, J. If J, Q. Thus, does it follow that if T, Q?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "T"
+        ],
+        [
+            "J"
+        ],
+        [
+            "Q"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the family needs the car, the teacher finds the school. If the teacher finds the school, the kid buys the table. Thus, does it follow that if the family needs the car, the kid buys the table?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V3",
+            "O8"
+        ],
+        [
+            "S1",
+            "V1",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

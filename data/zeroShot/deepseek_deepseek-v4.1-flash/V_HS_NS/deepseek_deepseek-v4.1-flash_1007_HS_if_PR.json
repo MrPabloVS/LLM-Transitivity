@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the probeller glashes the blorrack, the preggar trelfs the snabrik' together with 'if the preggar trelfs the snabrik, the bruggant gresks the flendop', does 'if the probeller glashes the blorrack, the bruggant gresks the flendop' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V1",
+            "O4"
+        ],
+        [
+            "S2",
+            "V6",
+            "O5"
+        ],
+        [
+            "S5",
+            "V5",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The man hates the paper, if the family sees the computer. The woman reads the book, if the man hates the paper. Thus, does it follow that the woman reads the book, if the family sees the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V4",
+            "O14"
+        ],
+        [
+            "S2",
+            "V10",
+            "O13"
+        ],
+        [
+            "S3",
+            "V6",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

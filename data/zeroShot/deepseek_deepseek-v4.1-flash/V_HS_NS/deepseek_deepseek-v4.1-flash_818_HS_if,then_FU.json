@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the bruggant trelfs the ploodnum, then the probeller will glash the blorrack. If the probeller glashes the blorrack, then the glemtor will blemp the flendop. Thus, does it follow that if the bruggant trelfs the ploodnum, then the glemtor will blemp the flendop?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V6",
+            "O3"
+        ],
+        [
+            "S1",
+            "V1",
+            "O4"
+        ],
+        [
+            "S4",
+            "V2",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

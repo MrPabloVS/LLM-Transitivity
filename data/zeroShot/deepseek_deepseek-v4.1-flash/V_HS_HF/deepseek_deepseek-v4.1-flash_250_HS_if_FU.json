@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The girl will need the food, if the teacher sees the newspaper. The man will read the paper, if the girl needs the food. Thus, does it follow that the man will read the paper, if the teacher sees the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V4",
+            "O12"
+        ],
+        [
+            "S10",
+            "V2",
+            "O16"
+        ],
+        [
+            "S2",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

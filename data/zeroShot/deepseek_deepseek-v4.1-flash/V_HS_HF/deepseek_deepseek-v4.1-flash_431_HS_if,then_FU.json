@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid loves the newspaper, then the officer will hate the school. If the officer hates the school, then the teacher will open the game. Thus, does it follow that if the kid loves the newspaper, then the teacher will open the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V10",
+            "O8"
+        ],
+        [
+            "S6",
+            "V12",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

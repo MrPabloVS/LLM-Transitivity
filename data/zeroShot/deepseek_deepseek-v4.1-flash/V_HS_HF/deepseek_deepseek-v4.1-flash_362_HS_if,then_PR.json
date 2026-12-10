@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the doctor wins the game, then the kid loves the computer. If the kid loves the computer, then the officer sees the money. Thus, does it follow that if the doctor wins the game, then the officer sees the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S7",
+            "V9",
+            "O15"
+        ],
+        [
+            "S1",
+            "V8",
+            "O14"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

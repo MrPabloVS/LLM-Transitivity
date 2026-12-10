@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the bruggant pranted the snabrik, then the glemtor glashed the flendop' together with 'if the glemtor glashed the flendop, then the prackler gresked the ploodnum', does 'if the bruggant pranted the snabrik, then the prackler gresked the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V3",
+            "O5"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ],
+        [
+            "S6",
+            "V5",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

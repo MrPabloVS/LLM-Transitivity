@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the bruggant trelfs the prebart, then the glemtor will prant the ploodnum. If the glemtor prants the ploodnum, then the probeller will frike the blorrack. Thus, does it follow that if the bruggant trelfs the prebart, then the probeller will frike the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V6",
+            "O1"
+        ],
+        [
+            "S4",
+            "V3",
+            "O3"
+        ],
+        [
+            "S1",
+            "V4",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

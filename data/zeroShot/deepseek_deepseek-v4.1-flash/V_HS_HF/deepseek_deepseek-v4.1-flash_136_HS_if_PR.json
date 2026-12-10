@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor hates the book, if the man finds the money. The kid starts the game, if the doctor hates the book. Thus, does it follow that the kid starts the game, if the man finds the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O3"
+        ],
+        [
+            "S7",
+            "V10",
+            "O4"
+        ],
+        [
+            "S1",
+            "V11",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

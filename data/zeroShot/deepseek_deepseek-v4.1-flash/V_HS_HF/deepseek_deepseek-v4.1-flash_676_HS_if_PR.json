@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the kid loves the paper, if the girl needs the sugar' together with 'the student sees the newspaper, if the kid loves the paper', does 'the student sees the newspaper, if the girl needs the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V2",
+            "O7"
+        ],
+        [
+            "S1",
+            "V8",
+            "O13"
+        ],
+        [
+            "S5",
+            "V4",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
