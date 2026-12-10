@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The man opens the newspaper, if the doctor buys the table. The manager starts the program, if the man opens the newspaper. Thus, does it follow that the doctor buys the table, if the manager starts the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V12",
+            "O12"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

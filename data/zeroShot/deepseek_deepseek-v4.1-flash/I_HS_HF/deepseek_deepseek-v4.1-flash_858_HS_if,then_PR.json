@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the family hates the program, then the teacher sees the computer' together with 'if the teacher sees the computer, then the woman starts the car', does 'if the woman starts the car, then the family hates the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V10",
+            "O1"
+        ],
+        [
+            "S6",
+            "V4",
+            "O14"
+        ],
+        [
+            "S3",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the teacher finds the money, then the woman hates the computer' together with 'if the woman hates the computer, then the man starts the car', does 'if the man starts the car, then the teacher finds the money' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S3",
+            "V10",
+            "O14"
+        ],
+        [
+            "S2",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher needed the book, if the girl saw the building. The woman started the computer, if the teacher needed the book. Thus, does it follow that the girl saw the building, if the woman started the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O9"
+        ],
+        [
+            "S6",
+            "V2",
+            "O4"
+        ],
+        [
+            "S3",
+            "V11",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

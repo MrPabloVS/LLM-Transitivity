@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the bruggant trelfed the prebart, then the glemtor glashed the blorrack. If the glemtor glashed the blorrack, then the brettent blemped the snabrik. Thus, does it follow that if the brettent blemped the snabrik, then the bruggant trelfed the prebart?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V6",
+            "O1"
+        ],
+        [
+            "S4",
+            "V1",
+            "O4"
+        ],
+        [
+            "S3",
+            "V2",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "No"
+}

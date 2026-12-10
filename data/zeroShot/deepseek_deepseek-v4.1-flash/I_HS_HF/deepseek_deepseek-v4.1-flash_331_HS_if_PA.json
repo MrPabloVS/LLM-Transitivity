@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor opened the game, if the woman closed the newspaper. The manager saw the computer, if the doctor opened the game. Thus, does it follow that the woman closed the newspaper, if the manager saw the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V13",
+            "O12"
+        ],
+        [
+            "S7",
+            "V12",
+            "O15"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "No"
+}

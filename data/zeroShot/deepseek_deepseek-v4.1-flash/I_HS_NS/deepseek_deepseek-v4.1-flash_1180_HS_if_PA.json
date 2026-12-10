@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the brettent blemped the drambet, the probeller gresked the snabrik' together with 'if the probeller gresked the snabrik, the glemtor glashed the flendop', does 'if the glemtor glashed the flendop, the brettent blemped the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V2",
+            "O2"
+        ],
+        [
+            "S1",
+            "V5",
+            "O5"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "No"
+}

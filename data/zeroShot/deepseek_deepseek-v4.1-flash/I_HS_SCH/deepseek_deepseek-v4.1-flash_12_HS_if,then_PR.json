@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If F, then M. If M, then X. Thus, does it follow that if X, then F?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "F"
+        ],
+        [
+            "M"
+        ],
+        [
+            "X"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

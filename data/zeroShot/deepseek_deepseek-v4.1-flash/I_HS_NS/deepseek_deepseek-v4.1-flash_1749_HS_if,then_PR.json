@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the glemtor frikes the ploodnum, then the prackler glashes the flendop' together with 'if the prackler glashes the flendop, then the probeller blemps the snabrik', does 'if the probeller blemps the snabrik, then the glemtor frikes the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S6",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V2",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "No"
+}

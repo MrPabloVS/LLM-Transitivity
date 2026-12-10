@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman will start the program, if the man loses the game. The family will see the paper, if the woman starts the program. Thus, does it follow that the man will lose the game, if the family sees the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O15"
+        ],
+        [
+            "S3",
+            "V11",
+            "O1"
+        ],
+        [
+            "S4",
+            "V4",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
