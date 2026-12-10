@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The kid starts the computer, therefore the teacher opens the car. The teacher opens the car, therefore the student buys the book. Thus, does it follow that the student buys the book, therefore the kid starts the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S6",
+            "V12",
+            "O11"
+        ],
+        [
+            "S5",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

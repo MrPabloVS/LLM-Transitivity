@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From the inference 'assuming that B, we can infer X' together with the inference 'assuming that X, we can infer L', does the inference 'assuming that L, we can infer B' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "B"
+        ],
+        [
+            "X"
+        ],
+        [
+            "L"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

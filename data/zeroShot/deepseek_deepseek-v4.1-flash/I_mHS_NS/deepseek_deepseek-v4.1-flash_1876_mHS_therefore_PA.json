@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the bruggant gresked the drambet, therefore the prackler blemped the flendop' together with the inference 'the prackler blemped the flendop, therefore the glemtor trelfed the snabrik', does the inference 'the glemtor trelfed the snabrik, therefore the bruggant gresked the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O2"
+        ],
+        [
+            "S6",
+            "V2",
+            "O6"
+        ],
+        [
+            "S4",
+            "V6",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

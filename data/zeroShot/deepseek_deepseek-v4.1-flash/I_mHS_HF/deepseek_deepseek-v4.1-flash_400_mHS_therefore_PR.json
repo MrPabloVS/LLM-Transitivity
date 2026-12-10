@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman opens the car, therefore the teacher starts the program. The teacher starts the program, therefore the manager sees the computer. Thus, does it follow that the manager sees the computer, therefore the woman opens the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V12",
+            "O11"
+        ],
+        [
+            "S6",
+            "V11",
+            "O1"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

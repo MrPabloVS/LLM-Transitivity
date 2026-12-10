@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the glemtor gresked the prebart, assuming that the preggar pranted the drambet. We can infer that the prackler trelfed the snabrik, assuming that the glemtor gresked the prebart. Thus, does it follow that we can infer that the preggar pranted the drambet, assuming that the prackler trelfed the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O2"
+        ],
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S6",
+            "V6",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

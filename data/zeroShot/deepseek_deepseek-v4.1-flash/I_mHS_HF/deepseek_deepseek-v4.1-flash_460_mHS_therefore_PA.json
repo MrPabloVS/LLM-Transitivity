@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family loved the newspaper, therefore the officer lost the book. The officer lost the book, therefore the man bought the sugar. Thus, does it follow that the man bought the sugar, therefore the family loved the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V7",
+            "O4"
+        ],
+        [
+            "S2",
+            "V1",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

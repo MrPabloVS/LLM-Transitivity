@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the bruggant blemps the drambet, assuming that the probeller prants the prebart. We can infer that the glemtor gresks the blorrack, assuming that the bruggant blemps the drambet. Thus, does it follow that we can infer that the probeller prants the prebart, assuming that the glemtor gresks the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V3",
+            "O1"
+        ],
+        [
+            "S5",
+            "V2",
+            "O2"
+        ],
+        [
+            "S4",
+            "V5",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

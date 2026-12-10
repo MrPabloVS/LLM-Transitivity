@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The student opens the game, therefore the girl hates the building. The girl hates the building, therefore the man eats the food. Thus, does it follow that the man eats the food, therefore the student opens the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V12",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O9"
+        ],
+        [
+            "S2",
+            "V5",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "No"
+}

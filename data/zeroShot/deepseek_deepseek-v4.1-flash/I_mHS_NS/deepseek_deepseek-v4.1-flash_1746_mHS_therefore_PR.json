@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the prackler trelfs the flendop, therefore the bruggant glashes the ploodnum' together with the inference 'the bruggant glashes the ploodnum, therefore the preggar gresks the snabrik', does the inference 'the preggar gresks the snabrik, therefore the prackler trelfs the flendop' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V6",
+            "O6"
+        ],
+        [
+            "S5",
+            "V1",
+            "O3"
+        ],
+        [
+            "S2",
+            "V5",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

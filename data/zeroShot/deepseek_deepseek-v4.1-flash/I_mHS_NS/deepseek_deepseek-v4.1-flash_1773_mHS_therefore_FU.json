@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the probeller frikes the ploodnum, therefore the prackler will blemp the blorrack' together with the inference 'the prackler blemps the blorrack, therefore the brettent will gresk the flendop', does the inference 'the brettent gresks the flendop, therefore the probeller will frike the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V4",
+            "O3"
+        ],
+        [
+            "S6",
+            "V2",
+            "O4"
+        ],
+        [
+            "S3",
+            "V5",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

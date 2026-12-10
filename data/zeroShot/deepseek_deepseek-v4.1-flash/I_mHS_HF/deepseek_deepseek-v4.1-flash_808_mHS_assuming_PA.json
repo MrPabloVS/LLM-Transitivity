@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the teacher needed the book, assuming that the girl saw the building' together with the inference 'we can infer the woman started the computer, assuming that the teacher needed the book', does the inference 'we can infer the girl saw the building, assuming that the woman started the computer' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O9"
+        ],
+        [
+            "S6",
+            "V2",
+            "O4"
+        ],
+        [
+            "S3",
+            "V11",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

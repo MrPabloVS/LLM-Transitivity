@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the woman opens the car, we can infer the teacher will start the program' together with the inference 'assuming that the teacher starts the program, we can infer the manager will see the computer', does the inference 'assuming that the manager sees the computer, we can infer the woman will open the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V12",
+            "O11"
+        ],
+        [
+            "S6",
+            "V11",
+            "O1"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

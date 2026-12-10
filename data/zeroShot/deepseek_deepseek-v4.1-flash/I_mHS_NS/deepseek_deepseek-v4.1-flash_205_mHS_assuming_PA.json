@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the probeller blemped the prebart, we can infer that the bruggant gresked the snabrik. Assuming that the bruggant gresked the snabrik, we can infer that the brettent glashed the blorrack. Thus, does it follow that assuming that the brettent glashed the blorrack, we can infer that the probeller blemped the prebart?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V2",
+            "O1"
+        ],
+        [
+            "S5",
+            "V5",
+            "O5"
+        ],
+        [
+            "S3",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

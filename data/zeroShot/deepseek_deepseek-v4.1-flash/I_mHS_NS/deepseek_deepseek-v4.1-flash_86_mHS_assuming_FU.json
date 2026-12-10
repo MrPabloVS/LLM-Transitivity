@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the preggar frikes the blorrack, we can infer that the glemtor will glash the ploodnum. Assuming that the glemtor glashes the ploodnum, we can infer that the prackler will prant the drambet. Thus, does it follow that assuming that the prackler prants the drambet, we can infer that the preggar will frike the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S4",
+            "V1",
+            "O3"
+        ],
+        [
+            "S6",
+            "V3",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the kid reads the book, we can infer that the man will close the program. Assuming that the man closes the program, we can infer that the woman will find the paper. Thus, does it follow that assuming that the woman finds the paper, we can infer that the kid will read the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O4"
+        ],
+        [
+            "S2",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V3",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

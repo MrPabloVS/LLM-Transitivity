@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the brettent gresked the drambet, assuming that the probeller glashed the blorrack. We can infer that the preggar pranted the snabrik, assuming that the brettent gresked the drambet. Thus, does it follow that we can infer that the probeller glashed the blorrack, assuming that the preggar pranted the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V1",
+            "O4"
+        ],
+        [
+            "S3",
+            "V5",
+            "O2"
+        ],
+        [
+            "S2",
+            "V3",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

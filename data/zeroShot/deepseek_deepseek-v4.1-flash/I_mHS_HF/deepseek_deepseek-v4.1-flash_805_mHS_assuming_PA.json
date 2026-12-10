@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the family saw the money, assuming that the manager hated the computer' together with the inference 'we can infer the officer loved the book, assuming that the family saw the money', does the inference 'we can infer the manager hated the computer, assuming that the officer loved the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S8",
+            "V8",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

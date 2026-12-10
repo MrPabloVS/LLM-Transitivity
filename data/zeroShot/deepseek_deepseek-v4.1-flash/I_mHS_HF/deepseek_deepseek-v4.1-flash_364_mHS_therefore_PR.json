@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family starts the program, therefore the doctor loses the newspaper. The doctor loses the newspaper, therefore the kid needs the car. Thus, does it follow that the kid needs the car, therefore the family starts the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S7",
+            "V7",
+            "O12"
+        ],
+        [
+            "S1",
+            "V2",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

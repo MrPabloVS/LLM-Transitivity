@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the teacher finds the food, therefore the student wins the case' together with the inference 'the student wins the case, therefore the girl loses the book', does the inference 'the girl loses the book, therefore the teacher finds the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S10",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

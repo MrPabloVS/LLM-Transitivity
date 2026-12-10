@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the girl hates the car, we can infer the doctor will buy the table' together with the inference 'assuming that the doctor buys the table, we can infer the man will need the computer', does the inference 'assuming that the man needs the computer, we can infer the girl will hate the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O11"
+        ],
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V2",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

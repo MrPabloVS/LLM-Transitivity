@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the alpinist overrates the captaincy, we can infer the clerkship will piggyback the aesthetician' together with the inference 'assuming that the clerkship piggybacks the aesthetician, we can infer the corsican will disarrange the magnetometer', does the inference 'assuming that the corsican disarranges the magnetometer, we can infer the alpinist will overrate the captaincy' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V9",
+            "O11"
+        ],
+        [
+            "S3",
+            "V5",
+            "O7"
+        ],
+        [
+            "S8",
+            "V6",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

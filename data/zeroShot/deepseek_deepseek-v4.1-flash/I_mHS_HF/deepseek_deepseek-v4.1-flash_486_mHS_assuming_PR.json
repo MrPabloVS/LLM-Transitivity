@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the man sees the book, we can infer the manager closes the newspaper' together with the inference 'assuming that the manager closes the newspaper, we can infer the family needs the sugar', does the inference 'assuming that the family needs the sugar, we can infer the man sees the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

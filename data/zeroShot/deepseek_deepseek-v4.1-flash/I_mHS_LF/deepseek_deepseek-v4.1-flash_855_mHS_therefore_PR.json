@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the clerkship prepays the rental-car, therefore the plutocrat overrates the pugilist' together with the inference 'the plutocrat overrates the pugilist, therefore the sumerian upbraids the taxman', does the inference 'the sumerian upbraids the taxman, therefore the clerkship prepays the rental-car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O2"
+        ],
+        [
+            "S1",
+            "V9",
+            "O8"
+        ],
+        [
+            "S2",
+            "V10",
+            "O18"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

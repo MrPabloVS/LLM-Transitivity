@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the probeller will gresk the ploodnum, assuming that the brettent trelfs the drambet. We can infer that the glemtor will frike the snabrik, assuming that the probeller gresks the ploodnum. Thus, does it follow that we can infer that the brettent will trelf the drambet, assuming that the glemtor frikes the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V6",
+            "O2"
+        ],
+        [
+            "S1",
+            "V5",
+            "O3"
+        ],
+        [
+            "S4",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

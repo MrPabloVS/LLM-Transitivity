@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the probeller friked the snabrik, we can infer that the glemtor blemped the prebart. Assuming that the glemtor blemped the prebart, we can infer that the brettent gresked the flendop. Thus, does it follow that assuming that the brettent gresked the flendop, we can infer that the probeller friked the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V4",
+            "O5"
+        ],
+        [
+            "S4",
+            "V2",
+            "O1"
+        ],
+        [
+            "S3",
+            "V5",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the hypnotherapist marinaded the ceviche, therefore the herpetologist indemnified the pugilist' together with the inference 'the herpetologist indemnified the pugilist, therefore the corsican disarranged the coronograph', does the inference 'the corsican disarranged the coronograph, therefore the hypnotherapist marinaded the ceviche' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S7",
+            "V11",
+            "O9"
+        ],
+        [
+            "S4",
+            "V2",
+            "O8"
+        ],
+        [
+            "S8",
+            "V6",
+            "O19"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the teacher found the money, we can infer the woman hated the computer' together with the inference 'assuming that the woman hated the computer, we can infer the man started the car', does the inference 'assuming that the man started the car, we can infer the teacher found the money' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S3",
+            "V10",
+            "O14"
+        ],
+        [
+            "S2",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

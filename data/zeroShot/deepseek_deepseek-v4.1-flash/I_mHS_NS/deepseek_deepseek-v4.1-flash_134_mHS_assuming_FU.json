@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the preggar blemps the ploodnum, we can infer that the glemtor will frike the prebart. Assuming that the glemtor frikes the prebart, we can infer that the brettent will trelf the flendop. Thus, does it follow that assuming that the brettent trelfs the flendop, we can infer that the preggar will blemp the ploodnum?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O3"
+        ],
+        [
+            "S4",
+            "V4",
+            "O1"
+        ],
+        [
+            "S3",
+            "V6",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

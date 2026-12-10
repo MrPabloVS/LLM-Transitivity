@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the glemtor will gresk the prebart, assuming that the probeller blemps the ploodnum' together with the inference 'we can infer the preggar will frike the drambet, assuming that the glemtor gresks the prebart', does the inference 'we can infer the probeller will blemp the ploodnum, assuming that the preggar frikes the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V2",
+            "O3"
+        ],
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S2",
+            "V4",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

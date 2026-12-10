@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the bruggant gresks the drambet, assuming that the probeller prants the blorrack' together with the inference 'we can infer the glemtor blemps the ploodnum, assuming that the bruggant gresks the drambet', does the inference 'we can infer the probeller prants the blorrack, assuming that the glemtor blemps the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V3",
+            "O4"
+        ],
+        [
+            "S5",
+            "V5",
+            "O2"
+        ],
+        [
+            "S4",
+            "V2",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "No"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family found the building, assuming that the kid loved the car. We can infer that the student opened the book, assuming that the family found the building. Thus, does it follow that we can infer that the kid loved the car, assuming that the student opened the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O11"
+        ],
+        [
+            "S4",
+            "V3",
+            "O9"
+        ],
+        [
+            "S5",
+            "V12",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

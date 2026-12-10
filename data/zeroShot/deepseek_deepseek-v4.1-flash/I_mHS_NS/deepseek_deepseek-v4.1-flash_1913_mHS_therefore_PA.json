@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the bruggant blemped the blorrack, therefore the glemtor trelfed the prebart' together with the inference 'the glemtor trelfed the prebart, therefore the probeller friked the ploodnum', does the inference 'the probeller friked the ploodnum, therefore the bruggant blemped the blorrack' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V2",
+            "O4"
+        ],
+        [
+            "S4",
+            "V6",
+            "O1"
+        ],
+        [
+            "S1",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

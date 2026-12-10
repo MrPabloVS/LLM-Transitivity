@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the glemtor will prant the drambet, assuming that the prackler frikes the blorrack. We can infer that the probeller will gresk the snabrik, assuming that the glemtor prants the drambet. Thus, does it follow that we can infer that the prackler will frike the blorrack, assuming that the probeller gresks the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V4",
+            "O4"
+        ],
+        [
+            "S4",
+            "V3",
+            "O2"
+        ],
+        [
+            "S1",
+            "V5",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

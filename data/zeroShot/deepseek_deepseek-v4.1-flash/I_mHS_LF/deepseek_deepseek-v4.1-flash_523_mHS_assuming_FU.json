@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the embryologist marinades the mincemeat, we can infer the clerkship will prepay the coronograph' together with the inference 'assuming that the clerkship prepays the coronograph, we can infer the bibliophile will disarrange the databank', does the inference 'assuming that the bibliophile disarranges the databank, we can infer the embryologist will marinade the mincemeat' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S9",
+            "V11",
+            "O1"
+        ],
+        [
+            "S3",
+            "V3",
+            "O19"
+        ],
+        [
+            "S10",
+            "V6",
+            "O17"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the girl needed the food, assuming that the teacher saw the newspaper' together with the inference 'we can infer the man read the paper, assuming that the girl needed the food', does the inference 'we can infer the teacher saw the newspaper, assuming that the man read the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V4",
+            "O12"
+        ],
+        [
+            "S10",
+            "V2",
+            "O16"
+        ],
+        [
+            "S2",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

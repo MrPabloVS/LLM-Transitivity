@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family started the program, therefore the doctor lost the newspaper. The doctor lost the newspaper, therefore the kid needed the car. Thus, does it follow that the kid needed the car, therefore the family started the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S7",
+            "V7",
+            "O12"
+        ],
+        [
+            "S1",
+            "V2",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

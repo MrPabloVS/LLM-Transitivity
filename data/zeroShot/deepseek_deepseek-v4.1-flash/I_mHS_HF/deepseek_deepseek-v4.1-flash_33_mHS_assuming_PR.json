@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the teacher finds the money, we can infer that the woman hates the computer. Assuming that the woman hates the computer, we can infer that the man starts the car. Thus, does it follow that assuming that the man starts the car, we can infer that the teacher finds the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S3",
+            "V10",
+            "O14"
+        ],
+        [
+            "S2",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

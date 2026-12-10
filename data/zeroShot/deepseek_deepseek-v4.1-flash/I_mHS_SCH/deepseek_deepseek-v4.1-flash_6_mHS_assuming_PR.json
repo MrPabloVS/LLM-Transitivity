@@ -1,0 +1,24 @@
+{
+    "userPrompt": "We can infer that N, assuming that J. We can infer that P, assuming that N. Thus, does it follow that we can infer that J, assuming that P?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "J"
+        ],
+        [
+            "N"
+        ],
+        [
+            "P"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

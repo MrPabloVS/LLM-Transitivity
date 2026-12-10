@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The man sees the book, therefore the manager closes the newspaper. The manager closes the newspaper, therefore the family needs the sugar. Thus, does it follow that the family needs the sugar, therefore the man sees the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "No"
+}

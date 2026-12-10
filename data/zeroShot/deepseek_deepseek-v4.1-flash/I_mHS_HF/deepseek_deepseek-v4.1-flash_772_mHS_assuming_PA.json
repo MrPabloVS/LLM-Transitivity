@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the woman hated the paper, assuming that the teacher found the newspaper' together with the inference 'we can infer the girl saw the school, assuming that the woman hated the paper', does the inference 'we can infer the teacher found the newspaper, assuming that the girl saw the school' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O11"
+        ],
+        [
+            "S3",
+            "V10",
+            "O13"
+        ],
+        [
+            "S10",
+            "V4",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

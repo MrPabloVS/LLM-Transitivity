@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From the inference 'J, therefore N' together with the inference 'N, therefore P', does the inference 'P, therefore J' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "J"
+        ],
+        [
+            "N"
+        ],
+        [
+            "P"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

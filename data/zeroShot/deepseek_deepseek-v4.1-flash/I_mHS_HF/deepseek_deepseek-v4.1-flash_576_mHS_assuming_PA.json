@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the officer lost the paper, we can infer the family found the money' together with the inference 'assuming that the family found the money, we can infer the teacher hated the school', does the inference 'assuming that the teacher hated the school, we can infer the officer lost the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S8",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V10",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

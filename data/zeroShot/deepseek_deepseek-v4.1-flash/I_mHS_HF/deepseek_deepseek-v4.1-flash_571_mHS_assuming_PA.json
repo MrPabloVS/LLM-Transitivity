@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the student hated the book, we can infer the woman found the sugar' together with the inference 'assuming that the woman found the sugar, we can infer the kid saw the chair', does the inference 'assuming that the kid saw the chair, we can infer the student hated the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V10",
+            "O4"
+        ],
+        [
+            "S3",
+            "V3",
+            "O7"
+        ],
+        [
+            "S1",
+            "V4",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

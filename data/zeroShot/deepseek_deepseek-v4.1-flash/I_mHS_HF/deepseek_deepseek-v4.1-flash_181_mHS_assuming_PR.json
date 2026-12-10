@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the officer hates the school, assuming that the kid loves the newspaper. We can infer that the teacher opens the game, assuming that the officer hates the school. Thus, does it follow that we can infer that the kid loves the newspaper, assuming that the teacher opens the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V10",
+            "O8"
+        ],
+        [
+            "S6",
+            "V12",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

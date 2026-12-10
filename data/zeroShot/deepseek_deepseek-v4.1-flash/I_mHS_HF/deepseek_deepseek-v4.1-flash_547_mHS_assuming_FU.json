@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the girl sees the paper, we can infer the student will need the car' together with the inference 'assuming that the student needs the car, we can infer the teacher will love the program', does the inference 'assuming that the teacher loves the program, we can infer the girl will see the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O13"
+        ],
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

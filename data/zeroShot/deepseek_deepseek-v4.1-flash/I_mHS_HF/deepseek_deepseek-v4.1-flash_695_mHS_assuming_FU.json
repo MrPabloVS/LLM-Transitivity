@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the student will win the case, assuming that the teacher finds the food' together with the inference 'we can infer the girl will lose the book, assuming that the student wins the case', does the inference 'we can infer the teacher will find the food, assuming that the girl loses the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S10",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

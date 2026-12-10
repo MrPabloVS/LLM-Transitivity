@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the student needed the car, we can infer that the family saw the money. Assuming that the family saw the money, we can infer that the doctor ate the sugar. Thus, does it follow that assuming that the doctor ate the sugar, we can infer that the student needed the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S7",
+            "V5",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
