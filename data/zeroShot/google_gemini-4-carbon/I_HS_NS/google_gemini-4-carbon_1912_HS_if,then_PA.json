@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the probeller friked the snabrik, then the bruggant trelfed the drambet' together with 'if the bruggant trelfed the drambet, then the prackler blemped the blorrack', does 'if the prackler blemped the blorrack, then the probeller friked the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S1",
+            "V4",
+            "O5"
+        ],
+        [
+            "S5",
+            "V6",
+            "O2"
+        ],
+        [
+            "S6",
+            "V2",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

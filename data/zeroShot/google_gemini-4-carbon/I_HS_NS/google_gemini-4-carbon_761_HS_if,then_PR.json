@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the glemtor frikes the snabrik, then the preggar gresks the drambet. If the preggar gresks the drambet, then the probeller trelfs the blorrack. Thus, does it follow that if the probeller trelfs the blorrack, then the glemtor frikes the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S4",
+            "V4",
+            "O5"
+        ],
+        [
+            "S2",
+            "V5",
+            "O2"
+        ],
+        [
+            "S1",
+            "V6",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

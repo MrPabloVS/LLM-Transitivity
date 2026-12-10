@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If B, then E. If E, then X. Thus, does it follow that if X, then B?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "B"
+        ],
+        [
+            "E"
+        ],
+        [
+            "X"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
