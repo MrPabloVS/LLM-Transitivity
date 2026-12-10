@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the girl hates the computer, assuming that the man buys the table. We can infer that the doctor loses the car, assuming that the girl hates the computer. Thus, does it follow that we can infer that the man buys the table, assuming that the doctor loses the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V1",
+            "O5"
+        ],
+        [
+            "S10",
+            "V10",
+            "O14"
+        ],
+        [
+            "S7",
+            "V7",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

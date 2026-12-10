@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the embryologist will overrate the fumigation, assuming that the herpetologist prepays the rental-car. We can infer that the audiophile will recondition the lightsaber, assuming that the embryologist overrates the fumigation. Thus, does it follow that we can infer that the herpetologist will prepay the rental-car, assuming that the audiophile reconditions the lightsaber?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V3",
+            "O2"
+        ],
+        [
+            "S9",
+            "V9",
+            "O5"
+        ],
+        [
+            "S5",
+            "V13",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

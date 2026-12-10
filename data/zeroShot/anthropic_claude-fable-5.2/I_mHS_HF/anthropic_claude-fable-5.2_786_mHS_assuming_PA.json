@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the woman closed the book, assuming that the girl read the paper' together with the inference 'we can infer the teacher started the car, assuming that the woman closed the book', does the inference 'we can infer the girl read the paper, assuming that the teacher started the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V6",
+            "O13"
+        ],
+        [
+            "S3",
+            "V13",
+            "O4"
+        ],
+        [
+            "S6",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

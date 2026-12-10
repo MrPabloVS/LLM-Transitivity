@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the probeller gresks the drambet, assuming that the brettent frikes the snabrik. We can infer that the bruggant trelfs the prebart, assuming that the probeller gresks the drambet. Thus, does it follow that we can infer that the brettent frikes the snabrik, assuming that the bruggant trelfs the prebart?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S3",
+            "V4",
+            "O5"
+        ],
+        [
+            "S1",
+            "V5",
+            "O2"
+        ],
+        [
+            "S5",
+            "V6",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

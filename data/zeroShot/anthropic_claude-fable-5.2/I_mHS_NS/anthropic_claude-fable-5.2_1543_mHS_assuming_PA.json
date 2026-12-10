@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the glemtor friked the ploodnum, assuming that the preggar pranted the prebart' together with the inference 'we can infer the prackler blemped the drambet, assuming that the glemtor friked the ploodnum', does the inference 'we can infer the preggar pranted the prebart, assuming that the prackler blemped the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O1"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S6",
+            "V2",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

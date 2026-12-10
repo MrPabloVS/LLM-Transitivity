@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the officer will eat the sugar, assuming that the student starts the game. We can infer that the teacher will read the paper, assuming that the officer eats the sugar. Thus, does it follow that we can infer that the student will start the game, assuming that the teacher reads the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O15"
+        ],
+        [
+            "S8",
+            "V5",
+            "O7"
+        ],
+        [
+            "S6",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

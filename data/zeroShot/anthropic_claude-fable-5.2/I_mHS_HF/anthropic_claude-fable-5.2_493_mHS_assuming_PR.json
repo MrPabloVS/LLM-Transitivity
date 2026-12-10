@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the officer sees the newspaper, we can infer the doctor loves the computer' together with the inference 'assuming that the doctor loves the computer, we can infer the girl finds the sugar', does the inference 'assuming that the girl finds the sugar, we can infer the officer sees the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S7",
+            "V8",
+            "O14"
+        ],
+        [
+            "S10",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

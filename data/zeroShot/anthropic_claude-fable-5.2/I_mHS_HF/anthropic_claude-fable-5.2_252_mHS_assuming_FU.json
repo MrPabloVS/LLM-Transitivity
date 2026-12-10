@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher will love the program, assuming that the woman finds the money. We can infer that the manager will lose the car, assuming that the teacher loves the program. Thus, does it follow that we can infer that the woman will find the money, assuming that the manager loses the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ],
+        [
+            "S9",
+            "V7",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

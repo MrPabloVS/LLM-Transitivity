@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the man hates the computer, assuming that the student sees the car. We can infer that the teacher wins the case, assuming that the man hates the computer. Thus, does it follow that we can infer that the student sees the car, assuming that the teacher wins the case?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V4",
+            "O11"
+        ],
+        [
+            "S2",
+            "V10",
+            "O14"
+        ],
+        [
+            "S6",
+            "V9",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

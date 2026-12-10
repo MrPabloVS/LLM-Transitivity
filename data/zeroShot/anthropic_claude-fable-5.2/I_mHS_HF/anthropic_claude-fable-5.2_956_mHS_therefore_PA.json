@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the kid opened the game, therefore the woman needed the book' together with the inference 'the woman needed the book, therefore the officer read the newspaper', does the inference 'the officer read the newspaper, therefore the kid opened the game' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V12",
+            "O15"
+        ],
+        [
+            "S3",
+            "V2",
+            "O4"
+        ],
+        [
+            "S8",
+            "V6",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

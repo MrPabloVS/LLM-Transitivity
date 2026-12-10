@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the family loved the newspaper, we can infer that the officer lost the book. Assuming that the officer lost the book, we can infer that the man bought the sugar. Thus, does it follow that assuming that the man bought the sugar, we can infer that the family loved the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V7",
+            "O4"
+        ],
+        [
+            "S2",
+            "V1",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

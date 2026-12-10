@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the teacher finds the game, assuming that the man opens the game' together with the inference 'we can infer the family buys the chair, assuming that the teacher finds the game', does the inference 'we can infer the man opens the game, assuming that the family buys the chair' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V12",
+            "O15"
+        ],
+        [
+            "S6",
+            "V3",
+            "O13"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the officer closed the program, we can infer that the woman lost the game. Assuming that the woman lost the game, we can infer that the man saw the table. Thus, does it follow that assuming that the man saw the table, we can infer that the officer closed the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V7",
+            "O15"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

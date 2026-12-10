@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the family started the program, assuming that the officer saw the newspaper' together with the inference 'we can infer the kid closed the book, assuming that the family started the program', does the inference 'we can infer the officer saw the newspaper, assuming that the kid closed the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S1",
+            "V13",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

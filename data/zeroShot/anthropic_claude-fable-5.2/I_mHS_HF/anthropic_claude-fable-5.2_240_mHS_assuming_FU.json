@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the officer will find the newspaper, assuming that the teacher reads the paper. We can infer that the man will see the newspaper, assuming that the officer finds the newspaper. Thus, does it follow that we can infer that the teacher will read the paper, assuming that the man sees the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S6",
+            "V6",
+            "O13"
+        ],
+        [
+            "S8",
+            "V3",
+            "O11"
+        ],
+        [
+            "S2",
+            "V4",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

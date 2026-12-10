@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the woman starts the program, assuming that the man loses the game. We can infer that the family sees the paper, assuming that the woman starts the program. Thus, does it follow that we can infer that the man loses the game, assuming that the family sees the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O15"
+        ],
+        [
+            "S3",
+            "V11",
+            "O1"
+        ],
+        [
+            "S4",
+            "V4",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

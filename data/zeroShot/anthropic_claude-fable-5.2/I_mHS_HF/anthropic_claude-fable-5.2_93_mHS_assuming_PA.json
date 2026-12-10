@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the officer saw the newspaper, we can infer that the doctor loved the computer. Assuming that the doctor loved the computer, we can infer that the girl found the sugar. Thus, does it follow that assuming that the girl found the sugar, we can infer that the officer saw the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S7",
+            "V8",
+            "O14"
+        ],
+        [
+            "S10",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

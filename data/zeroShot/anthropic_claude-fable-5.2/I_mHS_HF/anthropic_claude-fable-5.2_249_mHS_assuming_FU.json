@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher will find the school, assuming that the family needs the car. We can infer that the kid will buy the table, assuming that the teacher finds the school. Thus, does it follow that we can infer that the family will need the car, assuming that the kid buys the table?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V3",
+            "O8"
+        ],
+        [
+            "S1",
+            "V1",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

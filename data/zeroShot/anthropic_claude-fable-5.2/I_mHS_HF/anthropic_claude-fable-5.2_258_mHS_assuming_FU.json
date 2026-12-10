@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher will buy the building, assuming that the doctor hates the food. We can infer that the student will love the school, assuming that the teacher buys the building. Thus, does it follow that we can infer that the doctor will hate the food, assuming that the student loves the school?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V10",
+            "O16"
+        ],
+        [
+            "S6",
+            "V1",
+            "O9"
+        ],
+        [
+            "S5",
+            "V8",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

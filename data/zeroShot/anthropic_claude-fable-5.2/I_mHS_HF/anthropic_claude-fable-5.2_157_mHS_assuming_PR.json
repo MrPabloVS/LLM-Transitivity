@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the girl wins the game, assuming that the student eats the sugar. We can infer that the doctor loves the food, assuming that the girl wins the game. Thus, does it follow that we can infer that the student eats the sugar, assuming that the doctor loves the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O7"
+        ],
+        [
+            "S10",
+            "V9",
+            "O15"
+        ],
+        [
+            "S7",
+            "V8",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the student will close the newspaper, assuming that the woman finds the food. We can infer that the teacher will win the game, assuming that the student closes the newspaper. Thus, does it follow that we can infer that the woman will find the food, assuming that the teacher wins the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V13",
+            "O12"
+        ],
+        [
+            "S6",
+            "V9",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

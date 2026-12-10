@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family will start the program, assuming that the officer sees the newspaper. We can infer that the kid will close the book, assuming that the family starts the program. Thus, does it follow that we can infer that the officer will see the newspaper, assuming that the kid closes the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S1",
+            "V13",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

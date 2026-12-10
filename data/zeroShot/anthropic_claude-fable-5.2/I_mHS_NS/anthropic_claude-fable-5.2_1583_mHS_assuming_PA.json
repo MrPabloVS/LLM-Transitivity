@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the brettent friked the blorrack, assuming that the bruggant gresked the drambet' together with the inference 'we can infer the prackler pranted the snabrik, assuming that the brettent friked the blorrack', does the inference 'we can infer the bruggant gresked the drambet, assuming that the prackler pranted the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O2"
+        ],
+        [
+            "S3",
+            "V4",
+            "O4"
+        ],
+        [
+            "S6",
+            "V3",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

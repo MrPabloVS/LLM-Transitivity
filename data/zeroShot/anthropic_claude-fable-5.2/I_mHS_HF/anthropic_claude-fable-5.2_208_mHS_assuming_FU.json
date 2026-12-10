@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the kid will buy the table, assuming that the girl hates the computer. We can infer that the officer will love the food, assuming that the kid buys the table. Thus, does it follow that we can infer that the girl will hate the computer, assuming that the officer loves the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O14"
+        ],
+        [
+            "S1",
+            "V1",
+            "O5"
+        ],
+        [
+            "S8",
+            "V8",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

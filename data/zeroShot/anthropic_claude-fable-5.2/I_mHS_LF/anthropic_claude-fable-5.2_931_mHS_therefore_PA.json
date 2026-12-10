@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the embryologist disarranged the trimaran, therefore the plutocrat piggybacked the aesthetician' together with the inference 'the plutocrat piggybacked the aesthetician, therefore the herpetologist upbraided the taxman', does the inference 'the herpetologist upbraided the taxman, therefore the embryologist disarranged the trimaran' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V6",
+            "O14"
+        ],
+        [
+            "S1",
+            "V5",
+            "O7"
+        ],
+        [
+            "S4",
+            "V10",
+            "O18"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

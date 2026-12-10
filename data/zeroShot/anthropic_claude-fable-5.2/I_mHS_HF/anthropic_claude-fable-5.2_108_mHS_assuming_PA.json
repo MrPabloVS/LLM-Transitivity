@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the officer started the game, we can infer that the girl hated the program. Assuming that the girl hated the program, we can infer that the doctor read the paper. Thus, does it follow that assuming that the doctor read the paper, we can infer that the officer started the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the student started the program, therefore the girl needed the food' together with the inference 'the girl needed the food, therefore the officer saw the money', does the inference 'the officer saw the money, therefore the student started the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O1"
+        ],
+        [
+            "S10",
+            "V2",
+            "O16"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

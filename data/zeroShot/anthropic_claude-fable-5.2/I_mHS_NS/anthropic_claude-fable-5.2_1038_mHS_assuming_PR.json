@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the glemtor trelfs the drambet, we can infer the prackler glashes the prebart' together with the inference 'assuming that the prackler glashes the prebart, we can infer the probeller prants the snabrik', does the inference 'assuming that the probeller prants the snabrik, we can infer the glemtor trelfs the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V6",
+            "O2"
+        ],
+        [
+            "S6",
+            "V1",
+            "O1"
+        ],
+        [
+            "S1",
+            "V3",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

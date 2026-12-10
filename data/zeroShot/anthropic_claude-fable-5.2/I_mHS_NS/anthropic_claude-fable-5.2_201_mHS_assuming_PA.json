@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the glemtor friked the snabrik, we can infer that the preggar gresked the drambet. Assuming that the preggar gresked the drambet, we can infer that the probeller trelfed the blorrack. Thus, does it follow that assuming that the probeller trelfed the blorrack, we can infer that the glemtor friked the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V4",
+            "O5"
+        ],
+        [
+            "S2",
+            "V5",
+            "O2"
+        ],
+        [
+            "S1",
+            "V6",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

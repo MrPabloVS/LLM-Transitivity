@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the officer needs the book, assuming that the manager finds the food. We can infer that the family opens the car, assuming that the officer needs the book. Thus, does it follow that we can infer that the manager finds the food, assuming that the family opens the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V3",
+            "O16"
+        ],
+        [
+            "S8",
+            "V2",
+            "O4"
+        ],
+        [
+            "S4",
+            "V12",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

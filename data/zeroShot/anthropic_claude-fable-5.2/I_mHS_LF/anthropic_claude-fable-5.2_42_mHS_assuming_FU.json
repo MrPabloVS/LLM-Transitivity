@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the herpetologist overrates the fumigation, we can infer that the hypnotherapist will disarrange the palanquin. Assuming that the hypnotherapist disarranges the palanquin, we can infer that the audiophile will marinade the ceviche. Thus, does it follow that assuming that the audiophile marinades the ceviche, we can infer that the herpetologist will overrate the fumigation?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V9",
+            "O5"
+        ],
+        [
+            "S7",
+            "V6",
+            "O15"
+        ],
+        [
+            "S5",
+            "V11",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

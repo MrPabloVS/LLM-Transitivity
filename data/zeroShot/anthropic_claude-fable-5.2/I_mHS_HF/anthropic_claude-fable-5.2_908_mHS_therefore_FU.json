@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the officer starts the game, therefore the girl will hate the program' together with the inference 'the girl hates the program, therefore the doctor will read the paper', does the inference 'the doctor reads the paper, therefore the officer will start the game' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the kid loves the newspaper, we can infer the officer will hate the school' together with the inference 'assuming that the officer hates the school, we can infer the teacher will open the game', does the inference 'assuming that the teacher opens the game, we can infer the kid will love the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V10",
+            "O8"
+        ],
+        [
+            "S6",
+            "V12",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

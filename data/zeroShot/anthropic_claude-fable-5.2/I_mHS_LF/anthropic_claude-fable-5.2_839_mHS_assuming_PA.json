@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the clerkship disarranged the palanquin, assuming that the alpinist prepaid the trimaran' together with the inference 'we can infer the hypnotherapist sassed the aesthetician, assuming that the clerkship disarranged the palanquin', does the inference 'we can infer the alpinist prepaid the trimaran, assuming that the hypnotherapist sassed the aesthetician' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O14"
+        ],
+        [
+            "S3",
+            "V6",
+            "O15"
+        ],
+        [
+            "S7",
+            "V7",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

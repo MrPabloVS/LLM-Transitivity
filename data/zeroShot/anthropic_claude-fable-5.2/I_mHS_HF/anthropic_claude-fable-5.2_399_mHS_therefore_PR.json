@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The kid reads the paper, therefore the family needs the computer. The family needs the computer, therefore the student eats the sugar. Thus, does it follow that the student eats the sugar, therefore the kid reads the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O13"
+        ],
+        [
+            "S4",
+            "V2",
+            "O14"
+        ],
+        [
+            "S5",
+            "V5",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
