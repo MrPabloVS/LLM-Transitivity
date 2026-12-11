@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the preggar pranted the drambet, then the glemtor gresked the prebart' together with 'if the glemtor gresked the prebart, then the prackler trelfed the snabrik', does 'if the preggar pranted the drambet, then the prackler trelfed the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O2"
+        ],
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S6",
+            "V6",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The woman lost the case, if the student bought the newspaper. The man found the sugar, if the woman lost the case. Thus, does it follow that the man found the sugar, if the student bought the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S5",
+            "V1",
+            "O12"
+        ],
+        [
+            "S3",
+            "V7",
+            "O2"
+        ],
+        [
+            "S2",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

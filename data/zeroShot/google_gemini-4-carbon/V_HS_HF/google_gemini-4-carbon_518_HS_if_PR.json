@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the doctor loves the paper, the woman buys the computer' together with 'if the woman buys the computer, the teacher sees the building', does 'if the doctor loves the paper, the teacher sees the building' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

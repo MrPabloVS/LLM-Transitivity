@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The girl hates the program, if the officer starts the game. The doctor reads the paper, if the girl hates the program. Thus, does it follow that the doctor reads the paper, if the officer starts the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

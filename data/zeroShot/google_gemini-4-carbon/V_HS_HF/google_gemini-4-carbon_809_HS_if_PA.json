@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the teacher found the school, if the family needed the car' together with 'the kid bought the table, if the teacher found the school', does 'the kid bought the table, if the family needed the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S4",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V3",
+            "O8"
+        ],
+        [
+            "S1",
+            "V1",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager lost the case, if the officer loved the car. The teacher hated the school, if the manager lost the case. Thus, does it follow that the teacher hated the school, if the officer loved the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S8",
+            "V8",
+            "O11"
+        ],
+        [
+            "S9",
+            "V7",
+            "O2"
+        ],
+        [
+            "S6",
+            "V10",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

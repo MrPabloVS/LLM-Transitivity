@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the officer starts the game, the girl hates the program' together with 'if the girl hates the program, the doctor reads the paper', does 'if the officer starts the game, the doctor reads the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

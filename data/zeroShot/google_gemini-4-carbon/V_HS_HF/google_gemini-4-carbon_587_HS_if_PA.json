@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the girl saw the paper, the student needed the car' together with 'if the student needed the car, the teacher loved the program', does 'if the girl saw the paper, the teacher loved the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O13"
+        ],
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

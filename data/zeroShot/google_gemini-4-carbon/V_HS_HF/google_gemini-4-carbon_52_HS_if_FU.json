@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the student starts the game, the officer will eat the sugar. If the officer eats the sugar, the teacher will read the paper. Thus, does it follow that if the student starts the game, the teacher will read the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O15"
+        ],
+        [
+            "S8",
+            "V5",
+            "O7"
+        ],
+        [
+            "S6",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the teacher will buy the building, if the doctor hates the food' together with 'the student will love the school, if the teacher buys the building', does 'the student will love the school, if the doctor hates the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S7",
+            "V10",
+            "O16"
+        ],
+        [
+            "S6",
+            "V1",
+            "O9"
+        ],
+        [
+            "S5",
+            "V8",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

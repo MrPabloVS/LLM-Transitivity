@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the officer found the newspaper, if the teacher read the paper' together with 'the man saw the newspaper, if the officer found the newspaper', does 'the man saw the newspaper, if the teacher read the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S6",
+            "V6",
+            "O13"
+        ],
+        [
+            "S8",
+            "V3",
+            "O11"
+        ],
+        [
+            "S2",
+            "V4",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

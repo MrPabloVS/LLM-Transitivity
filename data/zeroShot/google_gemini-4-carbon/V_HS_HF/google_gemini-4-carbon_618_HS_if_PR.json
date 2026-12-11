@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the officer finds the book, if the man starts the car' together with 'the girl loves the paper, if the officer finds the book', does 'the girl loves the paper, if the man starts the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V11",
+            "O11"
+        ],
+        [
+            "S8",
+            "V3",
+            "O4"
+        ],
+        [
+            "S10",
+            "V8",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager bought the car, if the man started the game. The family lost the book, if the manager bought the car. Thus, does it follow that the family lost the book, if the man started the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V11",
+            "O15"
+        ],
+        [
+            "S9",
+            "V1",
+            "O11"
+        ],
+        [
+            "S4",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

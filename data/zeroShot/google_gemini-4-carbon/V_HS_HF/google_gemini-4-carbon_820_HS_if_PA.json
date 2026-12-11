@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the girl hated the computer, if the man bought the table' together with 'the doctor lost the car, if the girl hated the computer', does 'the doctor lost the car, if the man bought the table' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S2",
+            "V1",
+            "O5"
+        ],
+        [
+            "S10",
+            "V10",
+            "O14"
+        ],
+        [
+            "S7",
+            "V7",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

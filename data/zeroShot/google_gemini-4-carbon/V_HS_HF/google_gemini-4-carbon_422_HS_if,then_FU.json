@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid starts the computer, then the teacher will open the car. If the teacher opens the car, then the student will buy the book. Thus, does it follow that if the kid starts the computer, then the student will buy the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S6",
+            "V12",
+            "O11"
+        ],
+        [
+            "S5",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

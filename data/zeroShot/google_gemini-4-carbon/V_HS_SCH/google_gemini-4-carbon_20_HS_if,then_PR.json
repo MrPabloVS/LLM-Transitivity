@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If B, then H. If H, then D. Thus, does it follow that if B, then D?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "B"
+        ],
+        [
+            "H"
+        ],
+        [
+            "D"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

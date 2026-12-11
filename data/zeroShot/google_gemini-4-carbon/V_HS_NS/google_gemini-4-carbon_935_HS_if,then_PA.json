@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the bruggant gresked the snabrik, then the brettent glashed the flendop. If the brettent glashed the flendop, then the probeller trelfed the drambet. Thus, does it follow that if the bruggant gresked the snabrik, then the probeller trelfed the drambet?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "google/gemini-4-carbon",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O5"
+        ],
+        [
+            "S3",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V6",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
