@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the student saw the money, assuming that the family found the building' together with the inference 'we can infer the doctor closed the newspaper, assuming that the student saw the money', does the inference 'we can infer the doctor closed the newspaper, assuming that the family found the building' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V3",
+            "O9"
+        ],
+        [
+            "S5",
+            "V4",
+            "O3"
+        ],
+        [
+            "S7",
+            "V13",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

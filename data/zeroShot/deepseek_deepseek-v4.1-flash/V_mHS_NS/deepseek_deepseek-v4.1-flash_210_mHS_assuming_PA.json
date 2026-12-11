@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the bruggant gresked the prebart, we can infer that the glemtor blemped the blorrack. Assuming that the glemtor blemped the blorrack, we can infer that the preggar friked the snabrik. Thus, does it follow that assuming that the bruggant gresked the prebart, we can infer that the preggar friked the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O1"
+        ],
+        [
+            "S4",
+            "V2",
+            "O4"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

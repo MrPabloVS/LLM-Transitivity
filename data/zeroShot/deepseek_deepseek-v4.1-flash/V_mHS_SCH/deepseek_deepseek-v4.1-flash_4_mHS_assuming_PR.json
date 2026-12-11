@@ -1,0 +1,24 @@
+{
+    "userPrompt": "Assuming that T, we can infer that J. Assuming that J, we can infer that Q. Thus, does it follow that assuming that T, we can infer that Q?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "T"
+        ],
+        [
+            "J"
+        ],
+        [
+            "Q"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

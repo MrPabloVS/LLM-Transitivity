@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the embryologist disarranges the databank, assuming that the corsican prepays the palanquin. We can infer that the hypnotherapist piggybacks the pugilist, assuming that the embryologist disarranges the databank. Thus, does it follow that we can infer that the hypnotherapist piggybacks the pugilist, assuming that the corsican prepays the palanquin?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S8",
+            "V3",
+            "O15"
+        ],
+        [
+            "S9",
+            "V6",
+            "O17"
+        ],
+        [
+            "S7",
+            "V5",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

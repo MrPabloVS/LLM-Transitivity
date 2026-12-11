@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the preggar blemps the drambet, assuming that the probeller prants the snabrik' together with the inference 'we can infer the glemtor glashes the prebart, assuming that the preggar blemps the drambet', does the inference 'we can infer the glemtor glashes the prebart, assuming that the probeller prants the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V3",
+            "O5"
+        ],
+        [
+            "S2",
+            "V2",
+            "O2"
+        ],
+        [
+            "S4",
+            "V1",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

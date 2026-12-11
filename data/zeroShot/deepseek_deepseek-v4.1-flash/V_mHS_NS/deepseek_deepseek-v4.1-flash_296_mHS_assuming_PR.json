@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the preggar prants the drambet, assuming that the bruggant blemps the snabrik. We can infer that the glemtor glashes the blorrack, assuming that the preggar prants the drambet. Thus, does it follow that we can infer that the glemtor glashes the blorrack, assuming that the bruggant blemps the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V2",
+            "O5"
+        ],
+        [
+            "S2",
+            "V3",
+            "O2"
+        ],
+        [
+            "S4",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

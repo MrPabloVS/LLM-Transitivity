@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the probeller will gresk the ploodnum, assuming that the brettent trelfs the drambet' together with the inference 'we can infer the glemtor will frike the snabrik, assuming that the probeller gresks the ploodnum', does the inference 'we can infer the glemtor will frike the snabrik, assuming that the brettent trelfs the drambet' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V6",
+            "O2"
+        ],
+        [
+            "S1",
+            "V5",
+            "O3"
+        ],
+        [
+            "S4",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

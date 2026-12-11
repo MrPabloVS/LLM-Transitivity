@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the woman buys the computer, assuming that the doctor loves the paper' together with the inference 'we can infer the teacher sees the building, assuming that the woman buys the computer', does the inference 'we can infer the teacher sees the building, assuming that the doctor loves the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

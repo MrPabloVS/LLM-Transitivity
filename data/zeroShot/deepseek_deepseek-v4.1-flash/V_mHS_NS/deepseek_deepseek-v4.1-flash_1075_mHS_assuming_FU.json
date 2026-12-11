@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the prackler prants the ploodnum, we can infer the bruggant will frike the prebart' together with the inference 'assuming that the bruggant frikes the prebart, we can infer the preggar will gresk the blorrack', does the inference 'assuming that the prackler prants the ploodnum, we can infer the preggar will gresk the blorrack' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S5",
+            "V4",
+            "O1"
+        ],
+        [
+            "S2",
+            "V5",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

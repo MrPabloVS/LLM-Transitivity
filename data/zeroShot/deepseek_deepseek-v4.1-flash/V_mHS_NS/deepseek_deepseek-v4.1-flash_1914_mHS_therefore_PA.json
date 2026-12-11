@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the brettent blemped the flendop, therefore the prackler glashed the prebart' together with the inference 'the prackler glashed the prebart, therefore the glemtor friked the snabrik', does the inference 'the brettent blemped the flendop, therefore the glemtor friked the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V2",
+            "O6"
+        ],
+        [
+            "S6",
+            "V1",
+            "O1"
+        ],
+        [
+            "S4",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

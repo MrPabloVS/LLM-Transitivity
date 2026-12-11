@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the brettent will gresk the snabrik, assuming that the glemtor frikes the blorrack. We can infer that the preggar will trelf the flendop, assuming that the brettent gresks the snabrik. Thus, does it follow that we can infer that the preggar will trelf the flendop, assuming that the glemtor frikes the blorrack?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V4",
+            "O4"
+        ],
+        [
+            "S3",
+            "V5",
+            "O5"
+        ],
+        [
+            "S2",
+            "V6",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

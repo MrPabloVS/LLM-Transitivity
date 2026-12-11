@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the woman opened the car, we can infer that the teacher started the program. Assuming that the teacher started the program, we can infer that the manager saw the computer. Thus, does it follow that assuming that the woman opened the car, we can infer that the manager saw the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V12",
+            "O11"
+        ],
+        [
+            "S6",
+            "V11",
+            "O1"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

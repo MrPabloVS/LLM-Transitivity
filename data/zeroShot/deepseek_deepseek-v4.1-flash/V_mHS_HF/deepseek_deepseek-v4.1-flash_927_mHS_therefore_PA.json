@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the manager hated the car, therefore the woman needed the computer' together with the inference 'the woman needed the computer, therefore the kid opened the program', does the inference 'the manager hated the car, therefore the kid opened the program' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O11"
+        ],
+        [
+            "S3",
+            "V2",
+            "O14"
+        ],
+        [
+            "S1",
+            "V12",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

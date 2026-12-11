@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the embryologist upbraids the metalurgist, assuming that the herpetologist masticates the ceviche' together with the inference 'we can infer the hypnotherapist sasses the pugilist, assuming that the embryologist upbraids the metalurgist', does the inference 'we can infer the hypnotherapist sasses the pugilist, assuming that the herpetologist masticates the ceviche' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V12",
+            "O9"
+        ],
+        [
+            "S9",
+            "V10",
+            "O6"
+        ],
+        [
+            "S7",
+            "V7",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

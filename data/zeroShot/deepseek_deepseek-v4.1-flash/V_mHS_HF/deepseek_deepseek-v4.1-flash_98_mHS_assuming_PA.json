@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the family hated the program, we can infer that the teacher saw the computer. Assuming that the teacher saw the computer, we can infer that the woman started the car. Thus, does it follow that assuming that the family hated the program, we can infer that the woman started the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V10",
+            "O1"
+        ],
+        [
+            "S6",
+            "V4",
+            "O14"
+        ],
+        [
+            "S3",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

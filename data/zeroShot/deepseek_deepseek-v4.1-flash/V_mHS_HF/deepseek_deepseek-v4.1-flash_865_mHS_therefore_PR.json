@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the family needs the car, therefore the teacher finds the school' together with the inference 'the teacher finds the school, therefore the kid buys the table', does the inference 'the family needs the car, therefore the kid buys the table' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V3",
+            "O8"
+        ],
+        [
+            "S1",
+            "V1",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager loses the money, therefore the student wins the case. The student wins the case, therefore the officer buys the food. Thus, does it follow that the manager loses the money, therefore the officer buys the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S9",
+            "V7",
+            "O3"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S8",
+            "V1",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

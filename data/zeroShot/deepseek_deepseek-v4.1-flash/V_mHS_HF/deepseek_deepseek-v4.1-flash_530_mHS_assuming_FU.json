@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the student needs the car, we can infer the family will see the money' together with the inference 'assuming that the family sees the money, we can infer the doctor will eat the sugar', does the inference 'assuming that the student needs the car, we can infer the doctor will eat the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S7",
+            "V5",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

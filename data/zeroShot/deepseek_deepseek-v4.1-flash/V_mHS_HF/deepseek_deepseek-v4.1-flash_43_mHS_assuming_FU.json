@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the student opens the game, we can infer that the girl will hate the building. Assuming that the girl hates the building, we can infer that the man will eat the food. Thus, does it follow that assuming that the student opens the game, we can infer that the man will eat the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V12",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O9"
+        ],
+        [
+            "S2",
+            "V5",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the student opens the game, therefore the girl hates the building' together with the inference 'the girl hates the building, therefore the man eats the food', does the inference 'the student opens the game, therefore the man eats the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V12",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O9"
+        ],
+        [
+            "S2",
+            "V5",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

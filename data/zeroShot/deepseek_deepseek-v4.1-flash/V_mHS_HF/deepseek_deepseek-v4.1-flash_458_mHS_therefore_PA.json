@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family hated the program, therefore the teacher saw the computer. The teacher saw the computer, therefore the woman started the car. Thus, does it follow that the family hated the program, therefore the woman started the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V10",
+            "O1"
+        ],
+        [
+            "S6",
+            "V4",
+            "O14"
+        ],
+        [
+            "S3",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

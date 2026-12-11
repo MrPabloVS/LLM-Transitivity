@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the plutocrat overrates the pugilist, assuming that the clerkship prepays the rental-car. We can infer that the sumerian upbraids the taxman, assuming that the plutocrat overrates the pugilist. Thus, does it follow that we can infer that the sumerian upbraids the taxman, assuming that the clerkship prepays the rental-car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O2"
+        ],
+        [
+            "S1",
+            "V9",
+            "O8"
+        ],
+        [
+            "S2",
+            "V10",
+            "O18"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

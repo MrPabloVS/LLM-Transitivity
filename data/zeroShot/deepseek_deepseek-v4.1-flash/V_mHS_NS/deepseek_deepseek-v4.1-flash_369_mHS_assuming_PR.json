@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the prackler trelfs the drambet, assuming that the glemtor gresks the ploodnum. We can infer that the bruggant frikes the blorrack, assuming that the prackler trelfs the drambet. Thus, does it follow that we can infer that the bruggant frikes the blorrack, assuming that the glemtor gresks the ploodnum?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S4",
+            "V5",
+            "O3"
+        ],
+        [
+            "S6",
+            "V6",
+            "O2"
+        ],
+        [
+            "S5",
+            "V4",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

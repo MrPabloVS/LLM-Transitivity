@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family sees the school, assuming that the kid starts the computer. We can infer that the girl reads the book, assuming that the family sees the school. Thus, does it follow that we can infer that the girl reads the book, assuming that the kid starts the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S4",
+            "V4",
+            "O8"
+        ],
+        [
+            "S10",
+            "V6",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

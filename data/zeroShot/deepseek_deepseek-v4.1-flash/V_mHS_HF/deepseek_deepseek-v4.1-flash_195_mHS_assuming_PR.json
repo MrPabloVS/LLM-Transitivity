@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the woman buys the computer, assuming that the doctor loves the paper. We can infer that the teacher sees the building, assuming that the woman buys the computer. Thus, does it follow that we can infer that the teacher sees the building, assuming that the doctor loves the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

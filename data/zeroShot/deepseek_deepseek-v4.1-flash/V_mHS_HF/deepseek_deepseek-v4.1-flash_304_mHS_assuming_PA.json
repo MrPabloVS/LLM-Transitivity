@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family ate the sugar, assuming that the man lost the paper. We can infer that the manager started the program, assuming that the family ate the sugar. Thus, does it follow that we can infer that the manager started the program, assuming that the man lost the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V5",
+            "O7"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

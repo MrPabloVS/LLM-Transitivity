@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the preggar friked the drambet, therefore the glemtor blemped the flendop' together with the inference 'the glemtor blemped the flendop, therefore the brettent gresked the ploodnum', does the inference 'the preggar friked the drambet, therefore the brettent gresked the ploodnum' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O2"
+        ],
+        [
+            "S4",
+            "V2",
+            "O6"
+        ],
+        [
+            "S3",
+            "V5",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

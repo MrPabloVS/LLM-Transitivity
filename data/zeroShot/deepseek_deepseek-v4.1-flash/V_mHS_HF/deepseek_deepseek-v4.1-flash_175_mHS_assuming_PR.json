@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the girl hates the program, assuming that the officer starts the game. We can infer that the doctor reads the paper, assuming that the girl hates the program. Thus, does it follow that we can infer that the doctor reads the paper, assuming that the officer starts the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

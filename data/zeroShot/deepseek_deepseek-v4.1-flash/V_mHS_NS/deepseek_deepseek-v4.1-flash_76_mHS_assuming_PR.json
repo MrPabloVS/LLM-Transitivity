@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the preggar gresks the ploodnum, we can infer that the glemtor frikes the snabrik. Assuming that the glemtor frikes the snabrik, we can infer that the prackler glashes the flendop. Thus, does it follow that assuming that the preggar gresks the ploodnum, we can infer that the prackler glashes the flendop?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V5",
+            "O3"
+        ],
+        [
+            "S4",
+            "V4",
+            "O5"
+        ],
+        [
+            "S6",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

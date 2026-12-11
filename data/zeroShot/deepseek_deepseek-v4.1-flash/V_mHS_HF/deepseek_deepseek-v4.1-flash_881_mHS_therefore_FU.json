@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the manager loses the money, therefore the student will win the case' together with the inference 'the student wins the case, therefore the officer will buy the food', does the inference 'the manager loses the money, therefore the officer will buy the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S9",
+            "V7",
+            "O3"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S8",
+            "V1",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

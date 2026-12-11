@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the probeller glashed the drambet, assuming that the prackler pranted the ploodnum. We can infer that the bruggant friked the snabrik, assuming that the probeller glashed the drambet. Thus, does it follow that we can infer that the bruggant friked the snabrik, assuming that the prackler pranted the ploodnum?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S1",
+            "V1",
+            "O2"
+        ],
+        [
+            "S5",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the girl hates the car, we can infer that the doctor buys the table. Assuming that the doctor buys the table, we can infer that the man needs the computer. Thus, does it follow that assuming that the girl hates the car, we can infer that the man needs the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O11"
+        ],
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V2",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "Yes"
+}

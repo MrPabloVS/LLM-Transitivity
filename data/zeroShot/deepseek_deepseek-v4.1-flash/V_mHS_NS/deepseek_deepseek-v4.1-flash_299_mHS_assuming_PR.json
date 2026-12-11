@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the glemtor gresks the ploodnum, assuming that the probeller frikes the prebart. We can infer that the prackler trelfs the flendop, assuming that the glemtor gresks the ploodnum. Thus, does it follow that we can infer that the prackler trelfs the flendop, assuming that the probeller frikes the prebart?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S1",
+            "V4",
+            "O1"
+        ],
+        [
+            "S4",
+            "V5",
+            "O3"
+        ],
+        [
+            "S6",
+            "V6",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

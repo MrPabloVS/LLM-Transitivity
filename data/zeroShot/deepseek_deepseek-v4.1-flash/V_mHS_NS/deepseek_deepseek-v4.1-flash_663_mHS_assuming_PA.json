@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the bruggant pranted the ploodnum, assuming that the prackler gresked the drambet. We can infer that the brettent glashed the flendop, assuming that the bruggant pranted the ploodnum. Thus, does it follow that we can infer that the brettent glashed the flendop, assuming that the prackler gresked the drambet?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S6",
+            "V5",
+            "O2"
+        ],
+        [
+            "S5",
+            "V3",
+            "O3"
+        ],
+        [
+            "S3",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

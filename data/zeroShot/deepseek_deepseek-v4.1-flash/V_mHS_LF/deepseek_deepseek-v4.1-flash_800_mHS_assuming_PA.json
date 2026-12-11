@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the plutocrat piggybacked the pugilist, assuming that the bibliophile upbraided the aesthetician' together with the inference 'we can infer the herpetologist reconditioned the databank, assuming that the plutocrat piggybacked the pugilist', does the inference 'we can infer the herpetologist reconditioned the databank, assuming that the bibliophile upbraided the aesthetician' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O7"
+        ],
+        [
+            "S1",
+            "V5",
+            "O8"
+        ],
+        [
+            "S4",
+            "V13",
+            "O17"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

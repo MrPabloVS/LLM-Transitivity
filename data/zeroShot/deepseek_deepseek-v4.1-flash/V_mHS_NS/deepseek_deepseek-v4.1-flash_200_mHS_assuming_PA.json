@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the bruggant blemped the ploodnum, we can infer that the glemtor trelfed the blorrack. Assuming that the glemtor trelfed the blorrack, we can infer that the prackler gresked the drambet. Thus, does it follow that assuming that the bruggant blemped the ploodnum, we can infer that the prackler gresked the drambet?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S5",
+            "V2",
+            "O3"
+        ],
+        [
+            "S4",
+            "V6",
+            "O4"
+        ],
+        [
+            "S6",
+            "V5",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

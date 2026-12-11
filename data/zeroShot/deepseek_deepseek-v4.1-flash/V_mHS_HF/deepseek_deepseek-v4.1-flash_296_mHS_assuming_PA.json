@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the doctor hated the book, assuming that the man found the money. We can infer that the kid started the game, assuming that the doctor hated the book. Thus, does it follow that we can infer that the kid started the game, assuming that the man found the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O3"
+        ],
+        [
+            "S7",
+            "V10",
+            "O4"
+        ],
+        [
+            "S1",
+            "V11",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

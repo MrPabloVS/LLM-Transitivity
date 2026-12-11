@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the probeller will gresk the drambet, assuming that the brettent frikes the snabrik. We can infer that the bruggant will trelf the prebart, assuming that the probeller gresks the drambet. Thus, does it follow that we can infer that the bruggant will trelf the prebart, assuming that the brettent frikes the snabrik?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V4",
+            "O5"
+        ],
+        [
+            "S1",
+            "V5",
+            "O2"
+        ],
+        [
+            "S5",
+            "V6",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

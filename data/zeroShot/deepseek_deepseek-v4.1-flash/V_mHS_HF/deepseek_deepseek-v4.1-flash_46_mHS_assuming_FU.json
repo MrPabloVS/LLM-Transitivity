@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the man sees the book, we can infer that the manager will close the newspaper. Assuming that the manager closes the newspaper, we can infer that the family will need the sugar. Thus, does it follow that assuming that the man sees the book, we can infer that the family will need the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher loves the program, assuming that the woman finds the money. We can infer that the manager loses the car, assuming that the teacher loves the program. Thus, does it follow that we can infer that the manager loses the car, assuming that the woman finds the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ],
+        [
+            "S9",
+            "V7",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
