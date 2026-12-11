@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher saw the book, if the officer lost the newspaper. The family found the sugar, if the teacher saw the book. Thus, does it follow that the family found the sugar, if the officer lost the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S8",
+            "V7",
+            "O12"
+        ],
+        [
+            "S6",
+            "V4",
+            "O4"
+        ],
+        [
+            "S4",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

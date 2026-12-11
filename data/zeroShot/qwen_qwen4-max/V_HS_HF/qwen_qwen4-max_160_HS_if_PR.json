@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The officer finds the newspaper, if the teacher reads the paper. The man sees the newspaper, if the officer finds the newspaper. Thus, does it follow that the man sees the newspaper, if the teacher reads the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S6",
+            "V6",
+            "O13"
+        ],
+        [
+            "S8",
+            "V3",
+            "O11"
+        ],
+        [
+            "S2",
+            "V4",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

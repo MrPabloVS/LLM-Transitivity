@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family will start the program, if the officer sees the newspaper. The kid will close the book, if the family starts the program. Thus, does it follow that the kid will close the book, if the officer sees the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S1",
+            "V13",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

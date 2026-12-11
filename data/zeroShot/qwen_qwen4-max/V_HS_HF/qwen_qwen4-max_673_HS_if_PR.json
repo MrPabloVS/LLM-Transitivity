@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the family loves the car, if the doctor sees the school' together with 'the manager closes the newspaper, if the family loves the car', does 'the manager closes the newspaper, if the doctor sees the school' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S7",
+            "V4",
+            "O8"
+        ],
+        [
+            "S4",
+            "V8",
+            "O11"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

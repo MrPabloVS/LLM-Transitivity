@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the glemtor gresks the prebart, then the prackler trelfs the drambet' together with 'if the prackler trelfs the drambet, then the probeller blemps the snabrik', does 'if the glemtor gresks the prebart, then the probeller blemps the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S6",
+            "V6",
+            "O2"
+        ],
+        [
+            "S1",
+            "V2",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

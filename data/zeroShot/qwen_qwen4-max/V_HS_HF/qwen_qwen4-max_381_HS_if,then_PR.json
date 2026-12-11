@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the manager sees the computer, then the student opens the book. If the student opens the book, then the family buys the food. Thus, does it follow that if the manager sees the computer, then the family buys the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O14"
+        ],
+        [
+            "S5",
+            "V12",
+            "O4"
+        ],
+        [
+            "S4",
+            "V1",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
