@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the woman closes the book, if the girl reads the paper' together with 'the teacher starts the car, if the woman closes the book', does 'the girl reads the paper, if the teacher starts the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S10",
+            "V6",
+            "O13"
+        ],
+        [
+            "S3",
+            "V13",
+            "O4"
+        ],
+        [
+            "S6",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

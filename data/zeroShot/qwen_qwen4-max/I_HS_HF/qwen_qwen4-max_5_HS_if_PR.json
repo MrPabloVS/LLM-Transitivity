@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid reads the book, the man closes the program. If the man closes the program, the woman finds the paper. Thus, does it follow that if the woman finds the paper, the kid reads the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O4"
+        ],
+        [
+            "S2",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V3",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

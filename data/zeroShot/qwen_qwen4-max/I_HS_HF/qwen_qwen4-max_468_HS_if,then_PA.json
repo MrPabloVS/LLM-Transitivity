@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the officer started the game, then the girl hated the program. If the girl hated the program, then the doctor read the paper. Thus, does it follow that if the doctor read the paper, then the officer started the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

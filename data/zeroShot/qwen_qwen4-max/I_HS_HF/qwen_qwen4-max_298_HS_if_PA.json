@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The officer found the book, if the man started the car. The girl loved the paper, if the officer found the book. Thus, does it follow that the man started the car, if the girl loved the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S2",
+            "V11",
+            "O11"
+        ],
+        [
+            "S8",
+            "V3",
+            "O4"
+        ],
+        [
+            "S10",
+            "V8",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the officer sees the newspaper, the doctor loves the computer' together with 'if the doctor loves the computer, the girl finds the sugar', does 'if the girl finds the sugar, the officer sees the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S7",
+            "V8",
+            "O14"
+        ],
+        [
+            "S10",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

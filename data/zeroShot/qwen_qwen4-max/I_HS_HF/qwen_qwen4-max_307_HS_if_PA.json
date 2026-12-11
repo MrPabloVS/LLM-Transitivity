@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher found the game, if the man opened the game. The family bought the chair, if the teacher found the game. Thus, does it follow that the man opened the game, if the family bought the chair?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S2",
+            "V12",
+            "O15"
+        ],
+        [
+            "S6",
+            "V3",
+            "O13"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

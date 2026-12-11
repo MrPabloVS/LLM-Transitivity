@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the girl hated the car, the doctor bought the table. If the doctor bought the table, the man needed the computer. Thus, does it follow that if the man needed the computer, the girl hated the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O11"
+        ],
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V2",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

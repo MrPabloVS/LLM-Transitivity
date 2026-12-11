@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the doctor loves the paper, then the woman will buy the computer. If the woman buys the computer, then the teacher will see the building. Thus, does it follow that if the teacher sees the building, then the doctor will love the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

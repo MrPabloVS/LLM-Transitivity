@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the officer lost the paper, the family found the money' together with 'if the family found the money, the teacher hated the school', does 'if the teacher hated the school, the officer lost the paper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S8",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V10",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

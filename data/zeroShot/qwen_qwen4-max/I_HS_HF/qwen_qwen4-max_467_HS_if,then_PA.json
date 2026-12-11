@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the girl saw the paper, then the student needed the car. If the student needed the car, then the teacher loved the program. Thus, does it follow that if the teacher loved the program, then the girl saw the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O13"
+        ],
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

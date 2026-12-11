@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family finds the building, if the kid loves the car. The student opens the book, if the family finds the building. Thus, does it follow that the kid loves the car, if the student opens the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O11"
+        ],
+        [
+            "S4",
+            "V3",
+            "O9"
+        ],
+        [
+            "S5",
+            "V12",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the teacher started the program, if the woman opened the car' together with 'the manager saw the computer, if the teacher started the program', does 'the woman opened the car, if the manager saw the computer' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S3",
+            "V12",
+            "O11"
+        ],
+        [
+            "S6",
+            "V11",
+            "O1"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

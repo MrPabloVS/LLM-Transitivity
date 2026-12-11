@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the teacher finds the food, then the student will win the case. If the student wins the case, then the girl will lose the book. Thus, does it follow that if the girl loses the book, then the teacher will find the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V9",
+            "O2"
+        ],
+        [
+            "S10",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

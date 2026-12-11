@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the student opens the game, then the girl will hate the building. If the girl hates the building, then the man will eat the food. Thus, does it follow that if the man eats the food, then the student will open the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S5",
+            "V12",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O9"
+        ],
+        [
+            "S2",
+            "V5",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

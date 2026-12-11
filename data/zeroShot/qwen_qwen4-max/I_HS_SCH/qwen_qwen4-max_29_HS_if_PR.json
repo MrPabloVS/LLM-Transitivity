@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From 'J, if T' together with 'Q, if J', does 'T, if Q' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "T"
+        ],
+        [
+            "J"
+        ],
+        [
+            "Q"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

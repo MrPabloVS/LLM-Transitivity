@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor needs the computer, if the student closes the book. The manager finds the money, if the doctor needs the computer. Thus, does it follow that the student closes the book, if the manager finds the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S5",
+            "V13",
+            "O4"
+        ],
+        [
+            "S7",
+            "V2",
+            "O14"
+        ],
+        [
+            "S9",
+            "V3",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

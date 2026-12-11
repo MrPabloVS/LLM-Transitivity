@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The student closed the newspaper, if the woman found the food. The teacher won the game, if the student closed the newspaper. Thus, does it follow that the woman found the food, if the teacher won the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O16"
+        ],
+        [
+            "S5",
+            "V13",
+            "O12"
+        ],
+        [
+            "S6",
+            "V9",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

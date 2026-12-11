@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The family sees the school, if the kid starts the computer. The girl reads the book, if the family sees the school. Thus, does it follow that the kid starts the computer, if the girl reads the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S4",
+            "V4",
+            "O8"
+        ],
+        [
+            "S10",
+            "V6",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

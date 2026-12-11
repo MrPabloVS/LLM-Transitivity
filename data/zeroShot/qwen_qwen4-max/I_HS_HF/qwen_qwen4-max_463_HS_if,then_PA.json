@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the manager hated the computer, then the family saw the money. If the family saw the money, then the officer loved the book. Thus, does it follow that if the officer loved the book, then the manager hated the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S8",
+            "V8",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

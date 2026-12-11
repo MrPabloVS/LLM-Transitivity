@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the probeller blemped the prebart, then the bruggant gresked the snabrik' together with 'if the bruggant gresked the snabrik, then the brettent glashed the blorrack', does 'if the brettent glashed the blorrack, then the probeller blemped the prebart' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S1",
+            "V2",
+            "O1"
+        ],
+        [
+            "S5",
+            "V5",
+            "O5"
+        ],
+        [
+            "S3",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

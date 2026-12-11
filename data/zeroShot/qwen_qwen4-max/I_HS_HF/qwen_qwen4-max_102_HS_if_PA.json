@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the kid started the computer, the teacher opened the car. If the teacher opened the car, the student bought the book. Thus, does it follow that if the student bought the book, the kid started the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S6",
+            "V12",
+            "O11"
+        ],
+        [
+            "S5",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

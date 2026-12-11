@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the officer will open the newspaper, if the man wins the case' together with 'the woman will hate the car, if the officer opens the newspaper', does 'the man will win the case, if the woman hates the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S2",
+            "V9",
+            "O2"
+        ],
+        [
+            "S8",
+            "V12",
+            "O12"
+        ],
+        [
+            "S3",
+            "V10",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

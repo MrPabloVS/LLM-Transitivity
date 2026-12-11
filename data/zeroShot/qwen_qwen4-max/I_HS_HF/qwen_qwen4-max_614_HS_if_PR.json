@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the teacher buys the sugar, if the manager sees the building' together with 'the doctor loses the game, if the teacher buys the sugar', does 'the manager sees the building, if the doctor loses the game' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "qwen/qwen4-max",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O9"
+        ],
+        [
+            "S6",
+            "V1",
+            "O7"
+        ],
+        [
+            "S7",
+            "V7",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}
