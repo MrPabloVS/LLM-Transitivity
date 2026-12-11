@@ -1,0 +1,2162 @@
+[
+    {
+        "id": "gen-1796922627-kT0ZOgDiV7grBGwRD8GO",
+        "object": "chat.completion",
+        "created": 1796922627,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse: \"If J, N. If N, P. Thus, does it follow that if P, J?\" This is logic: premises J→N, N→P, therefore P→J? That's affirming consequent? Actually chain gives J→P. Does not imply P→J. So no. Need answer only yes or no. Final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse: \"If J, N. If N, P. Thus, does it follow that if P, J?\" This is logic: premises J→N, N→P, therefore P→J? That's affirming consequent? Actually chain gives J→P. Does not imply P→J. So no. Need answer only yes or no. Final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 85,
+            "total_tokens": 150,
+            "cost": 2.675e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.675e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.7e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 85,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922629-qQyb0oI7Cp3CaVt86OpP",
+        "object": "chat.completion",
+        "created": 1796922629,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "InferenceNet",
+        "system_fingerprint": "inference.net",
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic. \"If A, I. If I, F. Thus, does it follow that if F, A?\" This is affirming consequent? Given A -> I, I -> F, so A -> F. Does F -> A follow? No. Need answer only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic. \"If A, I. If I, F. Thus, does it follow that if F, A?\" This is affirming consequent? Given A -> I, I -> F, so A -> F. Does F -> A follow? No. Need answer only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 40,
+            "completion_tokens": 68,
+            "total_tokens": 108,
+            "cost": 4.492e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 4.492e-05,
+                "upstream_inference_prompt_cost": 4.12e-06,
+                "upstream_inference_completions_cost": 4.08e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 65,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922629-eOuuZEBQtDlWukEIX3Da",
+        "object": "chat.completion",
+        "created": 1796922629,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "DeepInfra",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need reason. This is logic: Given B -> X, X -> L. Therefore B -> L. Does it follow if L -> B? No, converse not valid. Need answer \"no\". Ensure only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need reason. This is logic: Given B -> X, X -> L. Therefore B -> L. Does it follow if L -> B? No, converse not valid. Need answer \"no\". Ensure only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 56,
+            "total_tokens": 121,
+            "cost": 3.262e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.262e-05,
+                "upstream_inference_prompt_cost": 9.1e-06,
+                "upstream_inference_completions_cost": 2.352e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 53,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922631-IcLrDoVr8MvyVRLzSv9F",
+        "object": "chat.completion",
+        "created": 1796922631,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "DeepInfra",
+        "system_fingerprint": null,
+        "service_tier": "priority",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse logic. Premises: If T then J. If J then Q. Thus T -> Q. Question: does it follow that if Q then T? No, converse not entailed. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse logic. Premises: If T then J. If J then Q. Thus T -> Q. Question: does it follow that if Q then T? No, converse not entailed. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 57,
+            "total_tokens": 122,
+            "cost": 4.956e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 4.956e-05,
+                "upstream_inference_prompt_cost": 1.365e-05,
+                "upstream_inference_completions_cost": 3.591e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 54,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922632-BtiStjxJyDzhuEYsabFz",
+        "object": "chat.completion",
+        "created": 1796922632,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse. Statement: \"If B, E. If E, X. Thus, does it follow that if X, B?\" This is asking logical entailment? Given B -> E and E -> X. Does X -> B follow? No, converse not entailed. Need answer only yes or no. Final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse. Statement: \"If B, E. If E, X. Thus, does it follow that if X, B?\" This is asking logical entailment? Given B -> E and E -> X. Does X -> B follow? No, converse not entailed. Need answer only yes or no. Final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 76,
+            "total_tokens": 141,
+            "cost": 4.428e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 4.428e-05,
+                "upstream_inference_prompt_cost": 7.8e-06,
+                "upstream_inference_completions_cost": 3.648e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 73,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922633-ZAMXRVB4zUWB06MmEAQr",
+        "object": "chat.completion",
+        "created": 1796922633,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse logic. \"N, if J. P, if N. Thus, does it follow that J, if P?\" Need interpret conditionals. In English \"N, if J\" means if J then N. \"P, if N\" means if N then P. Thus does it follow that J, if P? means if P then J? Given J -> N, N -> P. Therefore J -> P, not P -> J. So does not follow. Need answer no. Ensure only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse logic. \"N, if J. P, if N. Thus, does it follow that J, if P?\" Need interpret conditionals. In English \"N, if J\" means if J then N. \"P, if N\" means if N then P. Thus does it follow that J, if P? means if P then J? Given J -> N, N -> P. Therefore J -> P, not P -> J. So does not follow. Need answer no. Ensure only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 116,
+            "total_tokens": 181,
+            "cost": 6.348e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 6.348e-05,
+                "upstream_inference_prompt_cost": 7.8e-06,
+                "upstream_inference_completions_cost": 5.568e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 113,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922634-Vjb4dIgcfQDtlgmyiU6r",
+        "object": "chat.completion",
+        "created": 1796922634,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse logic. Statement: \"I, if A. F, if I. Thus, does it follow that A, if F?\" Need determine entailment? Wording: \"I, if A\" means If A then I? In English \"P if Q\" means Q -> P. So \"I, if A\" = A -> I. \"F, if I\" = I -> F. Thus does it follow that A, if F? \"A, if F\" = F -> A. From A->I and I->F, we get A->F, not F->A. So no. Need answer only yes/no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse logic. Statement: \"I, if A. F, if I. Thus, does it follow that A, if F?\" Need determine entailment? Wording: \"I, if A\" means If A then I? In English \"P if Q\" means Q -> P. So \"I, if A\" = A -> I. \"F, if I\" = I -> F. Thus does it follow that A, if F? \"A, if F\" = F -> A. From A->I and I->F, we get A->F, not F->A. So no. Need answer only yes/no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 146,
+            "total_tokens": 211,
+            "cost": 3.895e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.895e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 2.92e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 146,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922636-I1u5wTOgYhPLlD0EvgHp",
+        "object": "chat.completion",
+        "created": 1796922636,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "DeepInfra",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse logic. \"X, if B. L, if X. Thus, does it follow that B, if L?\" Need determine entailment? Phrases: \"X, if B\" means B -> X. \"L, if X\" means X -> L. Therefore B -> L by transitivity. Asked \"does it follow that B, if L?\" Ambiguity: \"B, if L\" means L -> B, converse. Does L -> B follow? No. Need answer no. Ensure only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse logic. \"X, if B. L, if X. Thus, does it follow that B, if L?\" Need determine entailment? Phrases: \"X, if B\" means B -> X. \"L, if X\" means X -> L. Therefore B -> L by transitivity. Asked \"does it follow that B, if L?\" Ambiguity: \"B, if L\" means L -> B, converse. Does L -> B follow? No. Need answer no. Ensure only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 118,
+            "total_tokens": 183,
+            "cost": 5.866e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 5.866e-05,
+                "upstream_inference_prompt_cost": 9.1e-06,
+                "upstream_inference_completions_cost": 4.956e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 115,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922637-fxWRHeIpZwDW4pQ9jGhJ",
+        "object": "chat.completion",
+        "created": 1796922637,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse logic. \"J, if T\" means if T then J? In ordinary English conditional \"J, if T\" = T -> J. \"Q, if J\" = J -> Q. Thus, does it follow that T, if Q? \"T, if Q\" = Q -> T. Given T->J and J->Q, can we infer Q->T? No, affirming? Chain gives T->Q, not converse. Need answer no. Ensure only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse logic. \"J, if T\" means if T then J? In ordinary English conditional \"J, if T\" = T -> J. \"Q, if J\" = J -> Q. Thus, does it follow that T, if Q? \"T, if Q\" = Q -> T. Given T->J and J->Q, can we infer Q->T? No, affirming? Chain gives T->Q, not converse. Need answer no. Ensure only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 112,
+            "total_tokens": 177,
+            "cost": 3.215e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.215e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 2.24e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 112,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922638-LkXbFsKgYEu6fQqEXx74",
+        "object": "chat.completion",
+        "created": 1796922638,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse logic. \"E, if B\" means B -> E? In natural language \"E if B\" = if B then E. \"X, if E\" = E -> X. Thus does it follow that B, if X? \"B, if X\" = if X then B. Given B->E and E->X, can we infer X->B? No, that's converse of chain. Actually chain B->E->X gives B->X, not X->B. So no. Need answer only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse logic. \"E, if B\" means B -> E? In natural language \"E if B\" = if B then E. \"X, if E\" = E -> X. Thus does it follow that B, if X? \"B, if X\" = if X then B. Given B->E and E->X, can we infer X->B? No, that's converse of chain. Actually chain B->E->X gives B->X, not X->B. So no. Need answer only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 122,
+            "total_tokens": 187,
+            "cost": 3.415e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.415e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 2.44e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 122,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922639-ZIsozUDQTMHUNDZarjlg",
+        "object": "chat.completion",
+        "created": 1796922639,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic. Premises: If J then N. If N then P. Therefore J -> P. Question: does it follow that if P then J? No, converse. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic. Premises: If J then N. If N then P. Therefore J -> P. Question: does it follow that if P then J? No, converse. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 53,
+            "total_tokens": 121,
+            "cost": 2.08e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.08e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.06e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 53,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922640-ZLYA6zekOVFNSBD7K5fV",
+        "object": "chat.completion",
+        "created": 1796922640,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Fireworks",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse: If F then M. If M then X. Thus, does it follow that if X then F? This is affirming consequent fallacy. From F -> M and M -> X, implies F -> X, not X -> F. So no. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse: If F then M. If M then X. Thus, does it follow that if X then F? This is affirming consequent fallacy. From F -> M and M -> X, implies F -> X, not X -> F. So no. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 68,
+            "total_tokens": 136,
+            "cost": 5.1e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 5.1e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 4.08e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 57,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922641-2LHR5SCaO06vPSdWtGn8",
+        "object": "chat.completion",
+        "created": 1796922641,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "InferenceNet",
+        "system_fingerprint": "inference.net",
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need evaluate logic. Premises: A -> I, I -> F, so A -> F. Question: does it follow that if F, then A? That's converse, not entailed. Answer no. Must only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need evaluate logic. Premises: A -> I, I -> F, so A -> F. Question: does it follow that if F, then A? That's converse, not entailed. Answer no. Must only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 43,
+            "completion_tokens": 58,
+            "total_tokens": 101,
+            "cost": 3.9229e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.9229e-05,
+                "upstream_inference_prompt_cost": 4.429e-06,
+                "upstream_inference_completions_cost": 3.48e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 55,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922642-QoD6a7aPsdtcgtbGWNe6",
+        "object": "chat.completion",
+        "created": 1796922642,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need evaluate logic. Premises: E -> R, R -> N. Thus E -> N. Question: does it follow that if N then E? No, converse not entailed. Need only yes/no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need evaluate logic. Premises: E -> R, R -> N. Thus E -> N. Question: does it follow that if N then E? No, converse not entailed. Need only yes/no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 55,
+            "total_tokens": 123,
+            "cost": 2.12e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.12e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.1e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 55,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922643-ToCn9tCiSQWMl3dduQqz",
+        "object": "chat.completion",
+        "created": 1796922643,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse: If B then X. If X then L. Thus, does it follow that if L, then B? In classical logic, from B->X and X->L, we get B->L, not L->B. So no. Need answer only yes/no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse: If B then X. If X then L. Thus, does it follow that if L, then B? In classical logic, from B->X and X->L, we get B->L, not L->B. So no. Need answer only yes/no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 70,
+            "total_tokens": 138,
+            "cost": 2.42e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.42e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.4e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 70,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922645-17wboOOS3xrlPjLH61e0",
+        "object": "chat.completion",
+        "created": 1796922645,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need reason. Logical implication chain: B -> F, F -> Z, so B -> Z. Asked if Z then B? Converse not entailed. So no. Must answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need reason. Logical implication chain: B -> F, F -> Z, so B -> Z. Asked if Z then B? Converse not entailed. So no. Must answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 52,
+            "total_tokens": 120,
+            "cost": 2.06e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.06e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.04e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 52,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922646-qyTvLR6FKiTrnNrYcyrk",
+        "object": "chat.completion",
+        "created": 1796922646,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need reason. Premises: T -> J, J -> Q, thus T -> Q. Asked does it follow that if Q then T? No, converse not entailed. Answer no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need reason. Premises: T -> J, J -> Q, thus T -> Q. Asked does it follow that if Q then T? No, converse not entailed. Answer no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 49,
+            "total_tokens": 117,
+            "cost": 3.168e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.168e-05,
+                "upstream_inference_prompt_cost": 8.16e-06,
+                "upstream_inference_completions_cost": 2.352e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922647-7H5vKFZyvbvxkpWKhB7T",
+        "object": "chat.completion",
+        "created": 1796922647,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need analyze logic. Given If K then V. If V then D. Therefore K -> D. Asked does it follow that if D then K? No, converse not necessarily. Need answer only yes or no. Final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need analyze logic. Given If K then V. If V then D. Therefore K -> D. Asked does it follow that if D then K? No, converse not necessarily. Need answer only yes or no. Final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 56,
+            "total_tokens": 124,
+            "cost": 2.14e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.14e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.12e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 56,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922648-BT47nrUhi9Np6hWvew2A",
+        "object": "chat.completion",
+        "created": 1796922648,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "No",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine logical validity. Given B -> E, E -> X. Thus does X -> B follow? No, affirming consequent? Actually chain B->E->X, so B implies X. X does not imply B. Answer no. Must only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine logical validity. Given B -> E, E -> X. Thus does X -> B follow? No, affirming consequent? Actually chain B->E->X, so B implies X. X does not imply B. Answer no. Must only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 64,
+            "total_tokens": 132,
+            "cost": 2.3e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.3e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.28e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 64,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922649-ADRdvncjPSicibv3NSsf",
+        "object": "chat.completion",
+        "created": 1796922649,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need analyze logic. Premises: B -> H, H -> D. Thus does it follow that if D then B? That's D -> B. From B->H->D, get B->D, not converse. Does not follow. Answer no. Must only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need analyze logic. Premises: B -> H, H -> D. Thus does it follow that if D then B? That's D -> B. From B->H->D, get B->D, not converse. Does not follow. Answer no. Must only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 67,
+            "total_tokens": 135,
+            "cost": 4.032e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 4.032e-05,
+                "upstream_inference_prompt_cost": 8.16e-06,
+                "upstream_inference_completions_cost": 3.216e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 64,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922651-tq6WXy6bhD8r2iKNVq0w",
+        "object": "chat.completion",
+        "created": 1796922651,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic. Premises: \"if J, N\" = J -> N. \"if N, P\" = N -> P. Question: does \"if P, J\" follow? That's P -> J. From J->N and N->P, we get J->P, not P->J. Unless biconditional? No. So no. Need answer only yes/no and nothing else. Final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic. Premises: \"if J, N\" = J -> N. \"if N, P\" = N -> P. Question: does \"if P, J\" follow? That's P -> J. From J->N and N->P, we get J->P, not P->J. Unless biconditional? No. So no. Need answer only yes/no and nothing else. Final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 98,
+            "total_tokens": 166,
+            "cost": 2.98e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.98e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.96e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 98,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922652-JGwUYwX1vO2aguumQfzx",
+        "object": "chat.completion",
+        "created": 1796922652,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse. Question: From 'if A, I' together with 'if I, F', does 'if F, A' follow? Need determine logical implication? Premises: A -> I, I -> F. Does F -> A follow? No, it's converse of chain, not valid. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse. Question: From 'if A, I' together with 'if I, F', does 'if F, A' follow? Need determine logical implication? Premises: A -> I, I -> F. Does F -> A follow? No, it's converse of chain, not valid. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 79,
+            "total_tokens": 147,
+            "cost": 2.6e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.6e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.58e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 79,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922653-rDBtIgoRkz834Yu2Yagu",
+        "object": "chat.completion",
+        "created": 1796922653,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse question. \"From 'if B, X' together with 'if X, L', does 'if L, B' follow?\" This is logic. Premises: B -> X, X -> L. Conclusion: L -> B. Does it follow? No, entailment only B -> L, not converse. Need answer only yes or no. final.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse question. \"From 'if B, X' together with 'if X, L', does 'if L, B' follow?\" This is logic. Premises: B -> X, X -> L. Conclusion: L -> B. Does it follow? No, entailment only B -> L, not converse. Need answer only yes or no. final.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 84,
+            "total_tokens": 152,
+            "cost": 2.7e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.7e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.68e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 84,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922653-btm7O2tiGkBxdc9QOz4Z",
+        "object": "chat.completion",
+        "created": 1796922653,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need decide entailment. Premises: T -> J, J -> Q. Does Q -> T follow? No, affirming consequent? Actually chain T->J->Q, not converse. Q does not imply T. So no. Need answer only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need decide entailment. Premises: T -> J, J -> Q. Does Q -> T follow? No, affirming consequent? Actually chain T->J->Q, not converse. Q does not imply T. So no. Need answer only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 62,
+            "total_tokens": 130,
+            "cost": 2.26e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.26e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.24e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 62,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922655-DNqAiqUq4OTky2a6w0RP",
+        "object": "chat.completion",
+        "created": 1796922655,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. Premises: if B then E. if E then X. Does if X then B follow? No, it's converse. Need answer only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. Premises: if B then E. if E then X. Does if X then B follow? No, it's converse. Need answer only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 44,
+            "total_tokens": 112,
+            "cost": 2.928e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.928e-05,
+                "upstream_inference_prompt_cost": 8.16e-06,
+                "upstream_inference_completions_cost": 2.112e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 41,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922656-fwRecFTudjdsejac37uA",
+        "object": "chat.completion",
+        "created": 1796922656,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "InferenceNet",
+        "system_fingerprint": "inference.net",
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic. Need determine entailment? Statements:\n\"N, if J\" means if J then N. (J -> N)\n\"P, if N\" means if N then P. (N -> P)\nQuestion: does \"J, if P\" follow? That means if P then J. (P -> J)\nFrom J->N and N->P, we get J->P, not P->J. So no.\n\nNeed answer only yes/no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic. Need determine entailment? Statements:\n\"N, if J\" means if J then N. (J -> N)\n\"P, if N\" means if N then P. (N -> P)\nQuestion: does \"J, if P\" follow? That means if P then J. (P -> J)\nFrom J->N and N->P, we get J->P, not P->J. So no.\n\nNeed answer only yes/no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 43,
+            "completion_tokens": 108,
+            "total_tokens": 151,
+            "cost": 6.9229e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 6.9229e-05,
+                "upstream_inference_prompt_cost": 4.429e-06,
+                "upstream_inference_completions_cost": 6.48e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 105,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922657-oAWMwGMQDJNqa527iisU",
+        "object": "chat.completion",
+        "created": 1796922657,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse logic. Need determine entailment.\n\nQuestion: \"From 'I, if A' together with 'F, if I', does 'A, if F' follow?\" Wording likely \"I if A\" means A -> I? Need careful. Natural \"I, if A\" = if A then I. \"F, if I\" = if I then F. \"A, if F\" = if F then A. From A->I and I->F, does F->A follow? No, that's converse, chain gives A->F. So no.\n\nBut need ensure \"I, if A\" maybe means I implies A? In English \"I, if A\" = If A, I? Usually \"P if Q\" means Q -> P. So \"I, if A\" = A -> I. \"F, if I\" = I -> F. \"A, if F\" = F -> A. Not entail. No.\n\nAnswer only yes/no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse logic. Need determine entailment.\n\nQuestion: \"From 'I, if A' together with 'F, if I', does 'A, if F' follow?\" Wording likely \"I if A\" means A -> I? Need careful. Natural \"I, if A\" = if A then I. \"F, if I\" = if I then F. \"A, if F\" = if F then A. From A->I and I->F, does F->A follow? No, that's converse, chain gives A->F. So no.\n\nBut need ensure \"I, if A\" maybe means I implies A? In English \"I, if A\" = If A, I? Usually \"P if Q\" means Q -> P. So \"I, if A\" = A -> I. \"F, if I\" = I -> F. \"A, if F\" = F -> A. Not entail. No.\n\nAnswer only yes/no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 216,
+            "total_tokens": 284,
+            "cost": 0.00011184,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00011184,
+                "upstream_inference_prompt_cost": 8.16e-06,
+                "upstream_inference_completions_cost": 0.00010368
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 213,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922658-2glbAxePgmqxhEnanc6s",
+        "object": "chat.completion",
+        "created": 1796922658,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "InferenceNet",
+        "system_fingerprint": "inference.net",
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need reason. Propositional logic: \"X, if B\" means B -> X? Usually \"X if B\" = B implies X. \"L, if X\" = X -> L. Does \"B, if L\" = L -> B follow? From B->X and X->L, get B->L, not L->B. So no. Need only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need reason. Propositional logic: \"X, if B\" means B -> X? Usually \"X if B\" = B implies X. \"L, if X\" = X -> L. Does \"B, if L\" = L -> B follow? From B->X and X->L, get B->L, not L->B. So no. Need only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 43,
+            "completion_tokens": 89,
+            "total_tokens": 132,
+            "cost": 5.7829e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 5.7829e-05,
+                "upstream_inference_prompt_cost": 4.429e-06,
+                "upstream_inference_completions_cost": 5.34e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 86,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922659-eyT6nYRpECpayABUvDKg",
+        "object": "chat.completion",
+        "created": 1796922659,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. We have propositions? \"From 'J, if T' together with 'Q, if J', does 'T, if Q' follow?\" Need determine logical entailment under natural language \"if\". We need be careful. Statements:\n\"J, if T\" means if T then J? The phrase \"P, if Q\" usually means if Q then P. So \"J, if T\" = T -> J.\n\"Q, if J\" = J -> Q.\nDoes \"T, if Q\" = Q -> T follow? From T -> J and J -> Q, chain T -> Q. We want Q -> T. Does not follow (converse). Unless material implication? Check: premises (T→J) ∧ (J→Q) entails T→Q, not Q→T. So no.\n\nNeed answer only yes/no. final \"no\".",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. We have propositions? \"From 'J, if T' together with 'Q, if J', does 'T, if Q' follow?\" Need determine logical entailment under natural language \"if\". We need be careful. Statements:\n\"J, if T\" means if T then J? The phrase \"P, if Q\" usually means if Q then P. So \"J, if T\" = T -> J.\n\"Q, if J\" = J -> Q.\nDoes \"T, if Q\" = Q -> T follow? From T -> J and J -> Q, chain T -> Q. We want Q -> T. Does not follow (converse). Unless material implication? Check: premises (T→J) ∧ (J→Q) entails T→Q, not Q→T. So no.\n\nNeed answer only yes/no. final \"no\".",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 190,
+            "total_tokens": 258,
+            "cost": 4.82e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 4.82e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 3.8e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 190,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922661-SHYVWDGpORVyCK1mH0l3",
+        "object": "chat.completion",
+        "created": 1796922661,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic. Statement: \"From 'E, if B' together with 'X, if E', does 'B, if X' follow?\" Need determine entailment. Phrase \"E, if B\" means B -> E? In ordinary English \"E if B\" = if B then E. \"X, if E\" = E -> X. Does \"B, if X\" = X -> B follow? From B->E and E->X entails B->X (transitivity), not X->B. If \"E, if B\" maybe \"E if B\" = B implies E. \"X if E\" = E implies X. \"B if X\" = X implies B. Not follow (converse). Need answer no. But let's be careful: Could \"E, if B\" be interpreted as E <- B? Yes. Chain: B -> E -> X. Entails X if B, not B if X. So no. The question: \"From 'E, if B' together with 'X, if E', does 'B, if X' follow?\" Answer no. Final only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic. Statement: \"From 'E, if B' together with 'X, if E', does 'B, if X' follow?\" Need determine entailment. Phrase \"E, if B\" means B -> E? In ordinary English \"E if B\" = if B then E. \"X, if E\" = E -> X. Does \"B, if X\" = X -> B follow? From B->E and E->X entails B->X (transitivity), not X->B. If \"E, if B\" maybe \"E if B\" = B implies E. \"X if E\" = E implies X. \"B if X\" = X implies B. Not follow (converse). Need answer no. But let's be careful: Could \"E, if B\" be interpreted as E <- B? Yes. Chain: B -> E -> X. Entails X if B, not B if X. So no. The question: \"From 'E, if B' together with 'X, if E', does 'B, if X' follow?\" Answer no. Final only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 245,
+            "total_tokens": 313,
+            "cost": 5.92e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 5.92e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 4.9e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 245,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922663-89ndLbYp2Y47EYYGyZpR",
+        "object": "chat.completion",
+        "created": 1796922663,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need reason. Premises: J -> N, N -> P, therefore J -> P. Does P -> J follow? No, converse not entailed. Need answer only yes or no. final.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need reason. Premises: J -> N, N -> P, therefore J -> P. Does P -> J follow? No, converse not entailed. Need answer only yes or no. final.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 50,
+            "total_tokens": 121,
+            "cost": 2.065e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.065e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 50,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922664-OjJS221bGQmRLFEyxFrD",
+        "object": "chat.completion",
+        "created": 1796922664,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Fireworks",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need determine logical entailment. Premises: F -> M, M -> X. Therefore F -> X by hypothetical syllogism. Does X -> F follow? No, converse not entailed. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need determine logical entailment. Premises: F -> M, M -> X. Therefore F -> X by hypothetical syllogism. Does X -> F follow? No, converse not entailed. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 56,
+            "total_tokens": 127,
+            "cost": 4.425e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 4.425e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 3.36e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 52,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922665-KF7pt2SaNKQuT2G4wz4K",
+        "object": "chat.completion",
+        "created": 1796922665,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic. Premises: (A -> I), (I -> F). Does (F -> A) follow? No, it's affirming consequent? Actually chain gives A -> F, not F -> A. So no. Must answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic. Premises: (A -> I), (I -> F). Does (F -> A) follow? No, it's affirming consequent? Actually chain gives A -> F, not F -> A. So no. Must answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 63,
+            "total_tokens": 134,
+            "cost": 2.325e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.325e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1.26e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 63,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922666-RggcU8900H4BGIWltVjq",
+        "object": "chat.completion",
+        "created": 1796922666,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine entailment. Premises: E -> R, R -> N. Therefore E -> N (transitive). Does N -> E follow? No, converse not entailed. Need answer only yes or no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine entailment. Premises: E -> R, R -> N. Therefore E -> N (transitive). Does N -> E follow? No, converse not entailed. Need answer only yes or no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 57,
+            "total_tokens": 128,
+            "cost": 2.205e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.205e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1.14e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 57,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922667-0AaaL4EnNaAo5KUNsEJt",
+        "object": "chat.completion",
+        "created": 1796922667,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine entailment. Premises: B -> X, X -> L. Does L -> B follow? No, converse not entailed. Need answer only yes/no. final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine entailment. Premises: B -> X, X -> L. Does L -> B follow? No, converse not entailed. Need answer only yes/no. final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 48,
+            "total_tokens": 119,
+            "cost": 2.025e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.025e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.6e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 48,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922668-QXWQIWVHSHYQALMbPwkn",
+        "object": "chat.completion",
+        "created": 1796922668,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine logical entailment. Premises: B -> F, F -> Z. Does Z -> B follow? No, converse not entailed. Need answer just no. Ensure no extra. ",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine logical entailment. Premises: B -> F, F -> Z. Does Z -> B follow? No, converse not entailed. Need answer just no. Ensure no extra. ",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 50,
+            "total_tokens": 121,
+            "cost": 3.252e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.252e-05,
+                "upstream_inference_prompt_cost": 8.52e-06,
+                "upstream_inference_completions_cost": 2.4e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 47,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922671-hAMDc5yHxXjh5zUKNinv",
+        "object": "chat.completion",
+        "created": 1796922671,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "InferenceNet",
+        "system_fingerprint": "inference.net",
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need determine entailment. Premises: T -> J, J -> Q. Therefore T -> Q by transitivity. Does Q -> T follow? No, converse not entailed. Need answer only yes/no. Final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need determine entailment. Premises: T -> J, J -> Q. Therefore T -> Q by transitivity. Does Q -> T follow? No, converse not entailed. Need answer only yes/no. Final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 55,
+            "total_tokens": 101,
+            "cost": 3.7738e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.7738e-05,
+                "upstream_inference_prompt_cost": 4.738e-06,
+                "upstream_inference_completions_cost": 3.3e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 52,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922672-5Q4P5PKi0iEl0mwiF5Ed",
+        "object": "chat.completion",
+        "created": 1796922672,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need determine entailment. Premises: K -> V, V -> D. Therefore K -> D. Does D -> K follow? No. Need only yes/no. Final no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need determine entailment. Premises: K -> V, V -> D. Therefore K -> D. Does D -> K follow? No. Need only yes/no. Final no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 46,
+            "total_tokens": 117,
+            "cost": 1.985e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.985e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.2e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922674-IOMV3YNaE4lMwPUYSowY",
+        "object": "chat.completion",
+        "created": 1796922674,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "River",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine logical entailment. Premises: B -> E, E -> X. Therefore B -> X. Does X -> B follow? No, affirming consequent. Need answer no. Ensure only word.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine logical entailment. Premises: B -> E, E -> X. Therefore B -> X. Does X -> B follow? No, affirming consequent. Need answer no. Ensure only word.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 51,
+            "total_tokens": 122,
+            "cost": 3.3e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.3e-05,
+                "upstream_inference_prompt_cost": 8.52e-06,
+                "upstream_inference_completions_cost": 2.448e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 48,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796922675-VJDtd3RunzGCJ6rCo46l",
+        "object": "chat.completion",
+        "created": 1796922675,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine logical entailment. Premises: B -> H, H -> D. Therefore B -> D. Does D -> B follow? No, converse not entailed. Need answer only yes or no. final \"no\".",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine logical entailment. Premises: B -> H, H -> D. Therefore B -> D. Does D -> B follow? No, converse not entailed. Need answer only yes or no. final \"no\".",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 56,
+            "total_tokens": 127,
+            "cost": 2.185e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.185e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1.12e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 56,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    }
+]

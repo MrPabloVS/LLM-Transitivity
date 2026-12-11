@@ -1,0 +1,2162 @@
+[
+    {
+        "id": "gen-1797019665-MyRjz8LWPLlXvLPOVMVH",
+        "object": "chat.completion",
+        "created": 1797019665,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If J then N. If N then P. Does it follow that if P then J? No — affirming the consequent / converse fallacy.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If J then N. If N then P. Does it follow that if P then J? No — affirming the consequent / converse fallacy.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 42,
+            "total_tokens": 104,
+            "cost": 0.0002679,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0002679,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.00017955
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 39,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019667-iCCmlzdAv8dKmtDLfKL4",
+        "object": "chat.completion",
+        "created": 1797019667,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If A then I. If I then F. Does it follow that if F then A? No — affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If A then I. If I then F. Does it follow that if F then A? No — affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 41,
+            "total_tokens": 103,
+            "cost": 0.000263625,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000263625,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000175275
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019669-ucNRQbCMLeEywnt7luuI",
+        "object": "chat.completion",
+        "created": 1797019669,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→X, X→L. Does L→B follow? No, affirming the consequent.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→X, X→L. Does L→B follow? No, affirming the consequent.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 25,
+            "total_tokens": 87,
+            "cost": 0.000195225,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000195225,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000106875
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 22,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019670-lIDJRhhqHadzAEL8yUUc",
+        "object": "chat.completion",
+        "created": 1797019670,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If T then J. If J then Q. Does it follow that if Q then T? No — that's affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If T then J. If J then Q. Does it follow that if Q then T? No — that's affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 43,
+            "total_tokens": 105,
+            "cost": 0.000272175,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000272175,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000183825
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 40,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019672-zcwLTY0fhEqnmovqSsPC",
+        "object": "chat.completion",
+        "created": 1797019672,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We have B → E, E → X. Question: does X → B follow? No, that's affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We have B → E, E → X. Question: does X → B follow? No, that's affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 39,
+            "total_tokens": 101,
+            "cost": 0.000255075,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000255075,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000166725
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 36,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019674-ca7c2OK4pXgI7X1R5XXI",
+        "object": "chat.completion",
+        "created": 1797019674,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse: \"N, if J\" means J → N. \"P, if N\" means N → P. Question: does J → ... wait, \"does it follow that J, if P?\" means P → J. That's the converse, doesn't follow. So answer: no.\n\nCheck: J→N, N→P gives J→P, i.e., \"P, if J\". But asked \"J, if P\" = P→J. Not valid. Answer no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse: \"N, if J\" means J → N. \"P, if N\" means N → P. Question: does J → ... wait, \"does it follow that J, if P?\" means P → J. That's the converse, doesn't follow. So answer: no.\n\nCheck: J→N, N→P gives J→P, i.e., \"P, if J\". But asked \"J, if P\" = P→J. Not valid. Answer no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 110,
+            "total_tokens": 172,
+            "cost": 0.0005586,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0005586,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.00047025
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 107,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019676-88I8o5rILrAYXvaT6Wny",
+        "object": "chat.completion",
+        "created": 1797019676,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse: \"I, if A. F, if I. Thus, does it follow that A, if F?\"\n\nPremise 1: \"I, if A\" = A → I.\nPremise 2: \"F, if I\" = I → F.\nConclusion: \"A, if F\" = F → A.\n\nFrom A→I and I→F we get A→F, not F→A. So it does not follow. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse: \"I, if A. F, if I. Thus, does it follow that A, if F?\"\n\nPremise 1: \"I, if A\" = A → I.\nPremise 2: \"F, if I\" = I → F.\nConclusion: \"A, if F\" = F → A.\n\nFrom A→I and I→F we get A→F, not F→A. So it does not follow. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 108,
+            "total_tokens": 170,
+            "cost": 0.00055005,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00055005,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.0004617
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 105,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019678-ElQvUu7XOjGZzmcqBDlF",
+        "object": "chat.completion",
+        "created": 1797019678,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We have premises: \"X, if B\" means B → X. \"L, if X\" means X → L. Question: does B, if L follow? That is L → B. That's the converse, doesn't follow. So answer: no.\n\nWait, careful: \"does it follow that B, if L?\" means L → B. From B → X → L, we get B → L, not L → B. So no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We have premises: \"X, if B\" means B → X. \"L, if X\" means X → L. Question: does B, if L follow? That is L → B. That's the converse, doesn't follow. So answer: no.\n\nWait, careful: \"does it follow that B, if L?\" means L → B. From B → X → L, we get B → L, not L → B. So no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 99,
+            "total_tokens": 161,
+            "cost": 0.000511575,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000511575,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000423225
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 96,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019681-4vYZdnZ5gY2NUdlqyKhw",
+        "object": "chat.completion",
+        "created": 1797019681,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We have premises: \"J, if T\" means T → J. \"Q, if J\" means J → Q. Conclusion: \"T, if Q\" means Q → T. That's the converse, doesn't follow. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We have premises: \"J, if T\" means T → J. \"Q, if J\" means J → Q. Conclusion: \"T, if Q\" means Q → T. That's the converse, doesn't follow. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 55,
+            "total_tokens": 117,
+            "cost": 0.000323475,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000323475,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000235125
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 52,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019682-FcskljmnRgwFeTajKpTg",
+        "object": "chat.completion",
+        "created": 1797019682,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse: \"E, if B\" means B → E. \"X, if E\" means E → X. Thus B → X, which is \"B, if X\"? \"B, if X\" means X → B. That's the converse, doesn't follow.\n\nSo answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse: \"E, if B\" means B → E. \"X, if E\" means E → X. Thus B → X, which is \"B, if X\"? \"B, if X\" means X → B. That's the converse, doesn't follow.\n\nSo answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 69,
+            "total_tokens": 131,
+            "cost": 0.000383325,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000383325,
+                "upstream_inference_prompt_cost": 8.835e-05,
+                "upstream_inference_completions_cost": 0.000294975
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 66,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019684-3qGLE0zE59n22ct99IQS",
+        "object": "chat.completion",
+        "created": 1797019684,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If J then N, if N then P, therefore if P then J? That's affirming the consequent / converse error. No.\n\nAnswer only 'no'.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If J then N, if N then P, therefore if P then J? That's affirming the consequent / converse error. No.\n\nAnswer only 'no'.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 41,
+            "total_tokens": 106,
+            "cost": 0.0002679,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0002679,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000175275
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019686-a0bD6JHZhyCCu9zPWrSE",
+        "object": "chat.completion",
+        "created": 1797019686,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If F then M, if M then X, does it follow if X then F? No — affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If F then M, if M then X, does it follow if X then F? No — affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 40,
+            "total_tokens": 105,
+            "cost": 0.000263625,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000263625,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000171
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 37,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019689-voy0GlV5OHlo0GznsTOd",
+        "object": "chat.completion",
+        "created": 1797019689,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "A→I, I→F, so A→F. Does F→A follow? No, affirming the consequent.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "A→I, I→F, so A→F. Does F→A follow? No, affirming the consequent.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 30,
+            "total_tokens": 95,
+            "cost": 0.000220875,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000220875,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.00012825
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 27,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019690-QPtEyspsXhfRyHMsbOFE",
+        "object": "chat.completion",
+        "created": 1797019690,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "Chain: E→R, R→N, so E→N. Converse N→E does not follow. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "Chain: E→R, R→N, so E→N. Converse N→E does not follow. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 31,
+            "total_tokens": 96,
+            "cost": 0.00022515,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00022515,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000132525
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 28,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019692-kTF8usXAMAKYf973Fijg",
+        "object": "chat.completion",
+        "created": 1797019692,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→X, X→L, so B→L. Does L→B follow? No, affirming the consequent.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→X, X→L, so B→L. Does L→B follow? No, affirming the consequent.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 30,
+            "total_tokens": 95,
+            "cost": 0.000220875,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000220875,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.00012825
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 27,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019693-JoZ5t22BL45AGQ346PWo",
+        "object": "chat.completion",
+        "created": 1797019693,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If B then F, if F then Z. Does it follow that if Z then B? No — affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If B then F, if F then Z. Does it follow that if Z then B? No — affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 41,
+            "total_tokens": 106,
+            "cost": 0.0002679,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0002679,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000175275
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019695-6NcuoxFExQoupJWRBGMu",
+        "object": "chat.completion",
+        "created": 1797019695,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: If T then J, if J then Q. Does it follow if Q then T? No — that's affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: If T then J, if J then Q. Does it follow if Q then T? No — that's affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 42,
+            "total_tokens": 107,
+            "cost": 0.000272175,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000272175,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.00017955
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 39,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019697-eyk2JnFVa1OhM49I8B78",
+        "object": "chat.completion",
+        "created": 1797019697,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "No, that's affirming the consequent / invalid.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "No, that's affirming the consequent / invalid.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 15,
+            "total_tokens": 80,
+            "cost": 0.00015675,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00015675,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 6.4125e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 12,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019698-cAkja65fk9hooXhPPSXY",
+        "object": "chat.completion",
+        "created": 1797019698,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→E, E→X, so B→X. Does X→B follow? No, affirming the consequent.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→E, E→X, so B→X. Does X→B follow? No, affirming the consequent.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 30,
+            "total_tokens": 95,
+            "cost": 0.000220875,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000220875,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.00012825
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 27,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019699-y2C3NKU7ULqFZIWxW5tw",
+        "object": "chat.completion",
+        "created": 1797019699,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→H, H→D, so B→D. Does D→B follow? No, that's affirming the consequent / converse fallacy.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→H, H→D, so B→D. Does D→B follow? No, that's affirming the consequent / converse fallacy.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 41,
+            "total_tokens": 106,
+            "cost": 0.0002679,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0002679,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000175275
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019700-hXDUnCE82uWh4tlM0qup",
+        "object": "chat.completion",
+        "created": 1797019700,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "J→N, N→P, does P→J follow? No, that's affirming the consequent / converse. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "J→N, N→P, does P→J follow? No, that's affirming the consequent / converse. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 33,
+            "total_tokens": 98,
+            "cost": 0.0002337,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0002337,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000141075
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 30,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019702-VYw94JHWx6EVw3xr9FQV",
+        "object": "chat.completion",
+        "created": 1797019702,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to determine: from A → I and I → F, does F → A follow? No, that's affirming the consequent / converse error.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to determine: from A → I and I → F, does F → A follow? No, that's affirming the consequent / converse error.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 41,
+            "total_tokens": 106,
+            "cost": 0.0002679,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0002679,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000175275
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019704-k6a9nJfNHKEo3JJB78i5",
+        "object": "chat.completion",
+        "created": 1797019704,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to determine: from \"if B, X\" (B → X) and \"if X, L\" (X → L), does \"if L, B\" (L → B) follow? No — that's affirming the consequent / converse error. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to determine: from \"if B, X\" (B → X) and \"if X, L\" (X → L), does \"if L, B\" (L → B) follow? No — that's affirming the consequent / converse error. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 63,
+            "total_tokens": 128,
+            "cost": 0.00036195,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00036195,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000269325
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 60,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019707-gwqapAVmdhUf1jkuLIs2",
+        "object": "chat.completion",
+        "created": 1797019707,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to determine: from T→J and J→Q, does Q→T follow? No, that's affirming the consequent / converse error. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to determine: from T→J and J→Q, does Q→T follow? No, that's affirming the consequent / converse error. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 40,
+            "total_tokens": 105,
+            "cost": 0.000263625,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000263625,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000171
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 37,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019710-hUOsOsBMFz2NjaOrNV3w",
+        "object": "chat.completion",
+        "created": 1797019710,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We have B → E, E → X. Does X → B follow? No, that's affirming the consequent / converse error.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We have B → E, E → X. Does X → B follow? No, that's affirming the consequent / converse error.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 32,
+            "total_tokens": 97,
+            "cost": 0.000229425,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000229425,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.0001368
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 29,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019711-hpbrS1xfXQUJp1AA7fsM",
+        "object": "chat.completion",
+        "created": 1797019711,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We have premises: \"N, if J\" means J → N. \"P, if N\" means N → P. Conclusion: \"J, if P\" means P → J. That's the converse; doesn't follow. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We have premises: \"N, if J\" means J → N. \"P, if N\" means N → P. Conclusion: \"J, if P\" means P → J. That's the converse; doesn't follow. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 55,
+            "total_tokens": 120,
+            "cost": 0.00032775,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00032775,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000235125
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 52,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019713-4US2tzpIsbGTAI8U9UFC",
+        "object": "chat.completion",
+        "created": 1797019713,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse: \"I, if A\" means \"I if A\" = A → I. \"F, if I\" = I → F. Conclusion \"A, if F\" = F → A. From A→I and I→F we get A→F, not F→A. So does F→A follow? No.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse: \"I, if A\" means \"I if A\" = A → I. \"F, if I\" = I → F. Conclusion \"A, if F\" = F → A. From A→I and I→F we get A→F, not F→A. So does F→A follow? No.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 81,
+            "total_tokens": 146,
+            "cost": 0.0004389,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0004389,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000346275
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 78,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019715-uVFCN05eJEdiqK7kppm6",
+        "object": "chat.completion",
+        "created": 1797019715,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse: \"X, if B\" means B → X. \"L, if X\" means X → L. Conclusion \"B, if L\" means L → B. From B→X and X→L we get B→L, not L→B. So no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse: \"X, if B\" means B → X. \"L, if X\" means X → L. Conclusion \"B, if L\" means L → B. From B→X and X→L we get B→L, not L→B. So no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 64,
+            "total_tokens": 129,
+            "cost": 0.000366225,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000366225,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.0002736
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 61,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019718-otVhEp6R52a4Mpio7EdV",
+        "object": "chat.completion",
+        "created": 1797019718,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse \"J, if T\" = T → J. \"Q, if J\" = J → Q. Conclusion \"T, if Q\" = Q → T. That's affirming converse — invalid. So answer: no.\n\nCheck: T→J, J→Q gives T→Q, not Q→T. So no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse \"J, if T\" = T → J. \"Q, if J\" = J → Q. Conclusion \"T, if Q\" = Q → T. That's affirming converse — invalid. So answer: no.\n\nCheck: T→J, J→Q gives T→Q, not Q→T. So no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 77,
+            "total_tokens": 142,
+            "cost": 0.0004218,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0004218,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.000329175
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 74,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019720-BLiQT8fHqsep5VVShIjn",
+        "object": "chat.completion",
+        "created": 1797019720,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to parse \"E, if B\" = B → E. \"X, if E\" = E → X. Conclusion \"B, if X\" = X → B. That's the converse, doesn't follow. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to parse \"E, if B\" = B → E. \"X, if E\" = E → X. Conclusion \"B, if X\" = X → B. That's the converse, doesn't follow. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 54,
+            "total_tokens": 119,
+            "cost": 0.000323475,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000323475,
+                "upstream_inference_prompt_cost": 9.2625e-05,
+                "upstream_inference_completions_cost": 0.00023085
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 51,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019722-iIaE7elyvtad3KtNtlKz",
+        "object": "chat.completion",
+        "created": 1797019722,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "The question: from J→N and N→P, does P→J follow? No, that's affirming the consequent / converse fallacy. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The question: from J→N and N→P, does P→J follow? No, that's affirming the consequent / converse fallacy. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 39,
+            "total_tokens": 107,
+            "cost": 0.000263625,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000263625,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.000166725
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 36,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019723-nGR7srpqohtOH5FvUXMP",
+        "object": "chat.completion",
+        "created": 1797019723,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "No. Chain gives F→X, not X→F. Answer 'no'.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "No. Chain gives F→X, not X→F. Answer 'no'.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 20,
+            "total_tokens": 88,
+            "cost": 0.0001824,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0001824,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 8.55e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 17,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019724-j1e2HJlGHGeOPjAayk5a",
+        "object": "chat.completion",
+        "created": 1797019724,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "A → I, I → F. Does F → A follow? No, that's affirming the consequent / converse error.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "A → I, I → F. Does F → A follow? No, that's affirming the consequent / converse error.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 30,
+            "total_tokens": 98,
+            "cost": 0.00022515,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00022515,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.00012825
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 27,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019726-m4ZRJM8FYCTj53awORvr",
+        "object": "chat.completion",
+        "created": 1797019726,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "Chain: E→R, R→N. Does N→E follow? No, that's affirming the consequent / converse. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "Chain: E→R, R→N. Does N→E follow? No, that's affirming the consequent / converse. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 35,
+            "total_tokens": 103,
+            "cost": 0.000246525,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000246525,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.000149625
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 32,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019727-PCSISKqyuaSMjgxihc28",
+        "object": "chat.completion",
+        "created": 1797019727,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to answer only 'yes' or 'no'. The question: from B→X and X→L, does L→B follow? No, that's affirming the consequent / converse. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to answer only 'yes' or 'no'. The question: from B→X and X→L, does L→B follow? No, that's affirming the consequent / converse. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 49,
+            "total_tokens": 117,
+            "cost": 0.000306375,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000306375,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.000209475
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019729-vfElaMvBf92kACOxS5IP",
+        "object": "chat.completion",
+        "created": 1797019729,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→F, F→Z gives B→Z, not Z→B. So no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→F, F→Z gives B→Z, not Z→B. So no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 23,
+            "total_tokens": 91,
+            "cost": 0.000195225,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000195225,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 9.8325e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019731-CCykXs63VIc48Vy7UOwN",
+        "object": "chat.completion",
+        "created": 1797019731,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "T→J, J→Q. Does Q→T follow? No, that's affirming the consequent / converse error.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "T→J, J→Q. Does Q→T follow? No, that's affirming the consequent / converse error.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 30,
+            "total_tokens": 98,
+            "cost": 0.00022515,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00022515,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.00012825
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 27,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019732-TfbTBenMhsvOWxmt5CHv",
+        "object": "chat.completion",
+        "created": 1797019732,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "We need to answer only 'yes' or 'no'. The question: from K→V and V→D, does D→K follow? No — that's affirming the consequent / converse fallacy.\n\nAnswer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need to answer only 'yes' or 'no'. The question: from K→V and V→D, does D→K follow? No — that's affirming the consequent / converse fallacy.\n\nAnswer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 52,
+            "total_tokens": 120,
+            "cost": 0.0003192,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0003192,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.0002223
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 49,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019733-XqayLYFqnsapjl3IDxvO",
+        "object": "chat.completion",
+        "created": 1797019733,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→E, E→X, so B→X. Does X→B follow? No, that's affirming the consequent / converse. Answer: no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→E, E→X, so B→X. Does X→B follow? No, that's affirming the consequent / converse. Answer: no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 38,
+            "total_tokens": 106,
+            "cost": 0.00025935,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00025935,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.00016245
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 35,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1797019735-wP3ddV67i9vdlaiW0NHW",
+        "object": "chat.completion",
+        "created": 1797019735,
+        "model": "qwen/qwen4-max",
+        "provider": "Alibaba",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "B→H, H→D gives B→D. Does D→B follow? No, that's converse fallacy.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "B→H, H→D gives B→D. Does D→B follow? No, that's converse fallacy.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 29,
+            "total_tokens": 97,
+            "cost": 0.000220875,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000220875,
+                "upstream_inference_prompt_cost": 9.69e-05,
+                "upstream_inference_completions_cost": 0.000123975
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 26,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    }
+]

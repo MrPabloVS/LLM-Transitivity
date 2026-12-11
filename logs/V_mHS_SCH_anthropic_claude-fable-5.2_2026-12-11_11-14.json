@@ -1,0 +1,2184 @@
+[
+    {
+        "id": "gen-1796998491-gMgTd0CgYTHCRw50GE0R",
+        "object": "chat.completion",
+        "created": 1796998491,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking the transitivity step: if J entails N and N entails P, then J entails P by cut. Each premise matches its link, so the conclusion follows.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking the transitivity step: if J entails N and N entails P, then J entails P by cut. Each premise matches its link, so the conclusion follows.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSzgYKEAgUGAI4AUIIdGhpbmtpbmcSDHJLfm7PHVdOQolfpxoME5RqB8AZbAOEuejbIjCwmc35P7tlKarE0UYJcrkWyu3D19GtcLOGlduQ2WmqnTk75d8H206PQVkAAkwCRXQq6wXnd0arWBESJlwzPtfPYKJzzM5HbWpT6pC44CAIJIys2p8I6rEQKuKE4AznofK6nNlKv1EpWlWyhF7c4V2BWU+tz9XeeiwyAGCO8dLsXN7GX0WPU+BR1PUJ6/2cmLEGza7wO8qMX50MWZVfvmG78i5tBrs+bU6Ecr75CGPttepmo4el73oJK72R8EzlRZ7/Samann9lu8m9xUFLOIIJRlYy3lxHKexHH68Ks0H0b7M4/VpATCQYzfbU5wF3V1MBDl5hVo6ojpsHz1hZ7I7H8/OLeb6PFx0vUy87+hd7Ms+qtw6FeKxWcmvxaQkS6pIjLjRC1E9p9DGlH4pcTk/CKydbWE4OmbnGr7USHzbgeGU63QVS4uxBErCHzwG6C9AQgjC6y1PmXFVzDeNwndGzr3AjGt6EacF8FIjGCo6x6+2xhi55sczRZm23hCZ2LcCA3MPTYT79LEqzaGiyAX2bcyuWm4+2L8bYs76SpBF0vwQ7bCRzT464400m7P5fxejbTnlEcn4CuOBdpM3CQOE5LjU0xqUJ6/zex+xCzQxUaR4lG9o4YZ37LnVpjoE/B0R4QOIZBwD+OcxDcuS7oacdSr/27be+PbVFREAZbTScZa0UAXHnRr7/yiPKmyjAIb0PMt+EyR1kGJ+e+ZQibSUYlJf3yT3GnWLUH8Tug7P7hN8fA/U5vfbSFj4bdgLRSjoSI8CPRIjMvT3pCxq4lNBDzpTO4CM4T6fXitcRf4ueGbl8ObPoJguDLP/2VsC6mC9pgGtu4wO8BdNU4v4ijoeSKTAoTc7RlOAJEHof10Fecu4Se1y+G/Qi+qkJsPpDAZYCf366QmNSb+v5GeMI8zAMSYHdoHOwXK0KW9OhpkdtIrYDOq0qmo6HWvbBVjJ6wpTe7C1xrvxTFA7g8pa1xe88A5VGXCT0ddpxUxiQdBGeSQ5rp6+sC4i4pREv4Hiie0ae21RKRJPXQwuxgtywNXHEWOD9g71z4NHk+gKZU60YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 121,
+            "total_tokens": 201,
+            "cost": 0.00548,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00548,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00484
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 117,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998496-8KBIp06jnJHhDJZHWF4Q",
+        "object": "chat.completion",
+        "created": 1796998496,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether entailment chains: A entails I and I entails F, so A entails F by the cut rule.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether entailment chains: A entails I and I entails F, so A entails F by the cut rule.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSvgQKEggUEAIYAjgBQgh0aGlua2luZxIMRFaBjBlzootzGypGGgw8QF0A7hvU3F/crxIiMJ3gbUrsmVZelxdWnGN/Rn15bcYKMHFH0k8lHnFWdwhIRETuRLnWq+lCB2x2TgT6oirZA62OvijSlyxPNlSBqjd9B7DIXA0ISNdNd20Lwwk6j31AaqUFFGJkwmRPIRo60TdfDabeAQ3Dw2h5yLN6WURHC0JXjjcCTHhpO4uDzrhN/gvRePO7c2H6rqqPl20S1QIMjxqDvCqNK87uFiDcGALSJMXUXr9+f2fKNaO5gIiGWLjMWptjTzVKFBK3QxzNZiyfD2a1DVITNGu14RpIDosx9KKr4aVC94WMKt/89UOfIbG9r+GMlzcJqFF4VxB7jKwIxclWx59GPxggZnKqnD/sLtCbotqN/0ObDJnpaAMI42kWBrXNCuNVhwgKQoNsJBEP3jsZZuLZaOFpBSWQdtCuPirIR2e2uTQ0zAjlV40sYC2G8JnFlcR8Bd1+zi2IXaLonk0hFGqrobCcoSnAh14AgQNv5OG4CATOnE9GalPDN7+j6mY4CwPRi/USyuw86/f6Frdga9eFS+LxdH2cFsLohtBUzoGpkL+3579CGFTCzIcukQG7KDjlzjZ0LhWSDX7JzESo7OQ7SyZx69o6Efi/H4BIl8pP1LT2SA5Ojv35hiCN+4WZNNmEWcoQu04+GLnDGMwTnY/Z6VyX1qhTwlIemBOfAvwZV58H/V3lVvQPAapXfzN2+vxYvpBsGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 50,
+            "total_tokens": 130,
+            "cost": 0.00264,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00264,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.002
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998499-7tbyBdhnPKukbWbxBQWG",
+        "object": "chat.completion",
+        "created": 1796998499,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": null
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 4,
+            "total_tokens": 84,
+            "cost": 0.0008,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0008,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00016
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998501-1ue3zwuMzDhHozJN9k55",
+        "object": "chat.completion",
+        "created": 1796998501,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": null
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 82,
+            "completion_tokens": 4,
+            "total_tokens": 86,
+            "cost": 0.000816,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000816,
+                "upstream_inference_prompt_cost": 0.000656,
+                "upstream_inference_completions_cost": 0.00016
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998504-EGqJADriW10aaJQIosgM",
+        "object": "chat.completion",
+        "created": 1796998504,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm reading this as a question about whether defeasible inference is non-transitive. If B supports E and E supports X, I'm checking whether B then supports X by cut, and I think it does, so I'm leaning toward yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm reading this as a question about whether defeasible inference is non-transitive. If B supports E and E supports X, I'm checking whether B then supports X by cut, and I think it does, so I'm leaning toward yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSvgYKEAgUGAI4AUIIdGhpbmtpbmcSDPkoo1oapWmTDgFlWBoM8+AsVmLYRnFX1BWFIjBMXjr8kT6MGD9VOvq9/zVkAPno+SoutvSfgSIeEm3BKkmOE/1lEAKl6D8u2cenDNAq2wVRexxojqkcTx0p6tNAJ6WGM7CnQLFsvit0KNLlSDHrm58BWq6Gl8Ng7Fyfksl5XwmfBBrJWfh2F+orV2UuUPNAsLbpV7CLvW5PPvggz0dK8Uut9w9DwEGUzUYRUtrRmDMa/OhrXBUJ3hcftmcNLgbzzZ4pf/wYVUxd+/A/AeHYuhR+fWUsghbBl5sU34vZUBXwaJSsjsvA6KJMgVO/XHUVGoXYzTj15t+LBdyDbR2S/Ljgqzq1eK8H1czcmxEXJ9Bks6AwN3PdB526V/hzCfwDkiZ6RTN3xJIyimmoRlguYTZabQER9hr6n9ogBPeAoaAnF8vfsMeIfvqUhmA8u6ImgA7IUO2gAAwLGAdSI64fkZf9Dh5bRa+geWBINw/e41Pa2t0cND0bHibIiKy8b75QKtrXElborvuY/OjoF4cYZiISSZAPLhQSxgJKGqaIJupGfetr5NToQcnlNTFMVpq6rUIp2/p7c4ctPWK+yvFxzIycikMgyXXB0Ws5SLaLIRJzbG71oiXLxz0y4sjsA2hlo0w26c46jVgUjVQY/nXExN+QctOhNFXy/4k7rb3bStU2wlnKWwyWKTQ4xldmLp8FyFTjxmu86AQmwf4jk1NvwdF3pTyFlPQ3wnRjkf1iB90lcZt1qCO8aR8mzdL082qi1T6shYorNMFmOa8MePDOfDCLbyZee6luoZWb1/JyBkFHHG68tdQ1LPoMdLpKxUTAxIhFXMElDwtDqriUUC4UNnno+RLiD178xYd4XQvpfBDsuyOxMkW447kG4fhuxAAlwpnyt8dIEUgcRek0zi7GzQJ3i6uVFUvHgis2m80CKXRZkMYe+8v0HUyu1kKqSOJ7k7pQXrXBVkoPwfVM/DIqlVaMqaRftJMq8sGuAgm2UMqgJ0zEtgChCut6LccUn6mS42arW2rkknfdVrEZGa6B0DQ8ZYkQqetfigHBWsxLW9GKgX8HcthVWUB/dRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 82,
+            "total_tokens": 162,
+            "cost": 0.00392,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00392,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00328
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 78,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998507-UlsUk5irKR0Bm5UFbZkF",
+        "object": "chat.completion",
+        "created": 1796998507,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "This is a transitivity (cut) question: if J entails N and N entails P, then J entails P. That holds in classical logic, though some non-transitive logics would reject it, so the standard answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "This is a transitivity (cut) question: if J entails N and N entails P, then J entails P. That holds in classical logic, though some non-transitive logics would reject it, so the standard answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSmAYKEAgUGAI4AUIIdGhpbmtpbmcSDOFrtL4nxTDpxarKuBoMA668RZw2JMm7I1DnIjCEnvaeaqXg4SgS39Xm/fvoKv3tB3rSQ/xFbGrjIm8jSc1C+JszDsrR7v/pwUCNxlAqtQXGk2mOE/tCaullIZFV6i3BE4ycR12VXqNNh7GC14aQIrxF7F53xHSLjn5NlDou7vOu6O70Aeq1gV+YgxTA3cMQAmCsmPJJReg5uPjOQYLCTUAuqdbyCv7riPrTQ+nQROtFAuXzDAokVa+6ue4+GT8JlMWyaQzLorKqmFMYByfDoHTaZRuREElJYWcgnDyeYV4QTI25MYbS1KDIDpwGNxgYaLn8Dgn+acJ3V7wR0A54tdQO2TxPOFY5gEmmvGCD8m4PZkkkb4MPFjMUe+b+oyuFEMeebJCwIuoYHrzVE7xByrHnFKkmygjnWgdgNO/QxsPnAwI7MP33YPvMorzeYuTNtd5WjIq8UohjSH+2dvi9Dok6DfQg/qVNmf9I2vOggIDqnPUbGfXNW7wcX1zSJx3au3odGR03nSoz6v43uNKv+ZzNcE5qpyeDCQAgG1PoXJ1P2VUgH193t/9JXecRT7m4vyVAEYPfg58DvdULk4vnviEPMVpatV0eczhm4skzF7ZS8rIUX9BWHsADT/u1Pa2pxekQ6I589YpUHpyQASEN+/s0+FY08x5ndUNoBVqYRWrU4I3klzCQdTCLD8C++Ok8LskNzAUwmhnSpQenOLta1vKXthIsqNwkz24hJmLl6J3FLCz4Fx7b4j5WPFzsL1/Zau1r3ELxeBddS/iD2YNaug6w3pN+XvfTU/xvHg1RH/hSwNOIQOzK+XRwdAPe1Jt6eELO844jcpq25yod9FlZJWy7qqYTSL9TYrD4T9O0UDMvUIliTp8UB13oCE2SV7b4A4dJijjlFRoto/dhRi7Trx4A8wpWbURf4VJ02ywexzCvYFs/T6MU8IA8+VxgIavNacJQyVYLYCUl5ONLBFIe6Zir86VwTP/z9IkJmQ1It1Ta62Qpq5FdjLIvD/TrGPeOW1s84MYYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 83,
+            "total_tokens": 161,
+            "cost": 0.003944,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.003944,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.00332
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 79,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998511-HL3Fmgaoym8x1yQJJDiz",
+        "object": "chat.completion",
+        "created": 1796998511,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether A ⊢ F follows from A ⊢ I and I ⊢ F. Chaining them through the intermediate I, the cut rule gives transitivity, so yes, A ⊢ F holds.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether A ⊢ F follows from A ⊢ I and I ⊢ F. Chaining them through the intermediate I, the cut rule gives transitivity, so yes, A ⊢ F holds.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSzQUKEAgUGAI4AUIIdGhpbmtpbmcSDKD8MQCVawex3ZTA0BoMBlH73miH8o0wxJurIjCMEjHyCvvehblsWYMuPY7+LTy3KEwdx04eDEOvr16hAxmO0VJTHIkctETeXn8z+v0q6gSy9buWDtRnh0t/lTuehNEsSQPpEkmGWvHFnsTOjkX4buSupFiY3aNxQQTNgJNmlJ4OE8H+myXPMhMD+F0sfWHcar3soHGUXO2N5/iIf/5lREwQTaJ9gu1ejGXc5CNDDx0OEgTYD4U6A6br42fmDYkr1taQqmQyKkO6d5eOM7UKHcOeiWKJzhdF5WYunfxWLv9qgY8p9Y/FiO/PNrQT+v7XwVASWxNM+AIupXNKYMoJ4/TDU9kf9x5RZ7v2mmIVR/N0wKzAWhqX7XWRd2I2HOrA+EigwoV8Nfp1DJWL4gJvogngA6ElLVT5QUl5iV8rEb3JoGiS4pcB1GwBZwQALAx8jAB+nUlLYsGxJSA4kbea1xPUUxcRnXA8XF2JX6DqYWHCrOeAurFwzIHEOEoZKn3uRsvWvKt1zWcMUz77XHH0u4lyePVf293BrOTAgJr3QBNhTOqEvdvUVhIa4txMB/ldEG1Y1rWQuxtbYE7Web8bOtDLys44tRbD0KvTOc/duDhHqyd3g2Lu1ipGE37SZP4YgJLyiUExGv7JKf9hmVW/B/vh+LvU9s9N74OLNe647sqiZ4bj+yvO+UlOtQrTp0/sqHM0O0gxXEit3lWPOK86UTHUAf8gJ3utL6ViWQh871A/0wO175xOJdRnXTyAyCiF47UzVFTeCezCy7PWHOrwh6WcYQAGOegSwSFn/YqyxUZNgLjLG5mQI2hvD1WGQLoFLbBf28nZ0JqvfPwVZAT7A0ZQspPGCfFNCTxNoeWz2LArLk541HFj2O9Ux0HxofMszO3PjPQH3EeEJXLi2JaeWTarMG6cgO62nqIYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 46,
+            "total_tokens": 124,
+            "cost": 0.002464,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002464,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.00184
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 42,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998514-xmYxx1Uos1RZBscFrost",
+        "object": "chat.completion",
+        "created": 1796998514,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether B ⊢ X and X ⊢ L give B ⊢ L by transitivity, which looks right. The phrasing \"assuming that B\" also points to hypothetical syllogism, so I'm confirming the same conclusion from that angle.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether B ⊢ X and X ⊢ L give B ⊢ L by transitivity, which looks right. The phrasing \"assuming that B\" also points to hypothetical syllogism, so I'm confirming the same conclusion from that angle.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSxQYKEAgUGAI4AUIIdGhpbmtpbmcSDEcpYU46CnT8jhDhyxoMVqFeENbHV3V9y0QNIjD5l91Ti0/usPbZbfDtXTWIh4ABPBCNsQebfZNb8djzoDmy0BjvWjMsS/SN/Q41JOwq4gWA8l4i+neAf+SYhSmcpwLZ3Wm/z4x/TesheO7EMHWsqXRiNuYqbg6ZtnU1p05plHdW9CLaeVqYnS7Wpu3QZgbYBaouOlbOropTWBZJzd2JcqeCLw35bsl02ASgW95ei03+YDF4rCUITSpq+mrCCK3gZmsqIhw3bd5bqVMtbdZ04CvHwrHzjQ0pDnkCwAEePy3xRcrYooVWz2gTVUsj0G5A/T0S67qn3w3nyPUSAKWsW+lroLlQqa8mQD83JYgbDqtSw7yn+PV4qTYgWye/0rHLWyAQLB5yb4sYP+XIdZgyn1kxp+kTd+iuMALBkuttm1tdbiSsZtZYJlTaJcIozAeZHguYKGwtYXLCANs+QUJQoCXqq0FMZUZHIFxYGxq6IdVDn7+b6UQFiXxpTs2f+AEF91DHgrKb/nHro8VXdYcyu2gWMnKdawAIlioYDU8Ki0KZExfIkQpNfpvyk5KTv//Xil7IddSC+OEORrCcZXjMqYc/tRx8wkW7nd0lGFr0BaPe6XzWZ3r5sujlu9TLVi+FE/yue4hS7glYv/zHJ/JB2M3wqP7XQqkzkZGLaoYbB/uMVwffXyfvjH72/XrnFyGXzJIEgxx/xvBtzWsKlJAamH+RN/xcoiN030YpS97VNkw+ZBBurnYwBtR/f1XretCQCSUj8UmVUTj9hzrb92IRUxu9mHWg5A2YIE2WqlMYILvAuy8+sJpvg2bfz99Fvn9SlKVFrqVDU9TE/QbAyk8f09LZcUJ7BaA/Q+Mc71t4bQBId0yJ93RtvGMxUB0sDpKIsF/HUI9Ep3GbljBjeGPXldAc9v/5cF+Fksw4bZP1JZj0mUkm6e2afstbyISrmnWz4MnyK/jfhKZsqDx0foXN8Lp1IaXYK2GvkZelhYHt2Sbsvx+H2XmRsGalNIHsDxbriLqld0xPfiBWsh6x6xuzxVRUMvmcj62WxbPWhgz/b3VOy4DE+B5SBSmPqicRZFF+3RYYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 90,
+            "total_tokens": 168,
+            "cost": 0.004224,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004224,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.0036
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 86,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998518-EGPzrxCRDgeepy4sT0Dy",
+        "object": "chat.completion",
+        "created": 1796998518,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether entailment is transitive here: T entails J and J entails Q, so T entails Q. That holds for standard consequence, though I'm wondering whether the \"assuming J\" phrasing brings in nonmonotonic reasoning, where transitivity can fail.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether entailment is transitive here: T entails J and J entails Q, so T entails Q. That holds for standard consequence, though I'm wondering whether the \"assuming J\" phrasing brings in nonmonotonic reasoning, where transitivity can fail.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS6wYKEAgUGAI4AUIIdGhpbmtpbmcSDLFjrTBQNd2Uf5bztBoM5/LqA1cFJc0yANtxIjCgJyxL35r4V3hqhKrt91AWAx1f5JUKlCXXW4lZA5EygUs95pxpsY7VN7cUJJWXYTIqiAaRY/MjS16Up27gV5V0eEMqcGYlWth9YJ1Zw2kF9wwEcco3q+0CcNBinhghEnEBzA9c8prV5UQeqqH/17WCbqiBwCctmZs3FfcALqDtfYH+WKhcXZL4YqNfjpFBLLTkdUr/GIzIAqFLipnHcUPfKcIa0ceWJbSQ5V8Tzf1z/2bQLkP1JHReWlIxH86n5qmzCneJus76lCqo9cn5J0U750ElCq2uAmpaJG69SjoywqIW6VA5OQgBS858yLWH6+UtO7r4U3Wj/JruryWmHu9hZ01uOO0oQFvhLuBNqYOKTVCYTF8u6e7Y5B++1ArqUKrC32UNf2bevnV8F/nxDiRVXbQBcJQJCHEj3k7FzNckFOMPwt4tIiPd+JfxBrddpWcQAyuawCJZ0B2lOObRcx1EhlbpP+nfhV93P615zaFO5Qex5aD+8OcI7VrQjIPfxRZCMSxTYG2Fyrn7M2VoAs3wpU3hfnF/r/zxYKv70+4hUOEXVmBt1GfXAqGFJMvYBaf9cdkOKsrFIMAy//Di1qynIMXQAy+yoy6Nnqrj7CB+YWP560/1q9SptAOCUWZalFGPWfPTH7PkbKq6WA+pds7fGAnxT7yP5CLPlVvpqUwe0UHMZR+K524goVVVLHu84Kr7N8nNgteUXotBG1ECBWTCGWtgdSMFLG8nO9lvexn143o4IazGUf/lRJOYA+32NtgLIlnmw7Sul0SPh48SQSa4T2Hkx0K5Rg2yCCE/Y+9FmgRywaa/Coo6HGbmioPrns8Od/+eZREi8NekacgwaHusqjCLwXvAib31AJvBCOCgByZ1lq3ryipQIifxdCbdwHPKwskOSJhieEC4K2gswq5L7SVWj9fe/xRVXNaDi3aAFBAg/5Pq+Pwc7g8ffosM1q2ikN3OaYAVauaSk+xuLvr7V6pC+Xtbjf2S23uFE0NMfTHbkd/2VtgcSh4lw0oT916J2pVibxtKYRSBC4nMru1GwQi+OyjaUNq0mYoKfnve/BFUu9PL93fZhoHH7XqvDFj8kEC3AYJDdAmx8BgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 108,
+            "total_tokens": 188,
+            "cost": 0.00496,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00496,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00432
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 104,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998522-RJfbBvs137ofparS9Kk8",
+        "object": "chat.completion",
+        "created": 1796998522,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "This is a cut-style transitivity step: B entails E and E entails X, so B entails X. That holds, though I want to check whether \"we can infer\" here means defeasible inference, since that could change things. The standard reading says yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "This is a cut-style transitivity step: B entails E and E entails X, so B entails X. That holds, though I want to check whether \"we can infer\" here means defeasible inference, since that could change things. The standard reading says yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSiAYKEAgUGAI4AUIIdGhpbmtpbmcSDCz5XgaSB8cegwWYohoMI1oIgD4lnUzgKN3PIjAj5Jyei9X3XP4U3UYJp/cDFL5Q5hrjmnn/BUlumKLz4/n+23K6SHktbOu8OdvFEKQqpQWE8gT0nCFMv//fQmR+sjnX3hDppc+Os6jNWXgMBb0vhAZrlhP2powT77Dd1SmQZjUBL/RbIZaSHmuJ4CSCoHJ1mVHRvn3d0NGqrbC+JFakEfnvc3ZIayVrmjwny35zdf60COSjiQnej1A3b3BqAMd6GtEFUE3ByuSyECsnoI1ypR1039BfN0X9NEGmsgDr3slModZ0ja6dI0KyVzHtG0OyIzs5d1YQAIv8lVVngpM+cuJMxQC5XuNiSmcavLkf0L8x6VES9rNJO38ExZf/MPvDewX1hvq3ReiNdShiHHID5s1BH416yzHGyt3LseyzoVief2rcFZ6RaWMjHwwsun7NbxyJOB6765fCaLmstL0iYTmA2zl9Zytbb9CqJklG5/Q9G2qSysRLZr7dO3meURJ2i+O1N1sdjiTlfYDO0j3wi19KOs7ThcMTStzzsFpv4j2QaieC0fsp3nUw1oQ4UMhr55MlyOK6XVgDft9LZ3yX9GLMeqkI4C00lC6Jl0kMCOheTO9L+hbznkPp/esWwg0Od6JoXCKqYPhR23n7L1+Wqd1wwo9UcCF48NVGnCzxF2akRXLUhiVkayOAJjruT0ti30dDRl9NO0c8b64e6FZgeiHCZfqdo3Oiqk2HBuBX+r1m+L8GRpQbdSW8Fe6RcV57klHAwWlSNXnUeT7Xrculr5Wk81MmbNY3Zqxn+OQ7h3R3GJcZKNvtSXpNg7LuqukDKsm6Yj8reIbf815+04mM1FhNK/VXgl95i36gNlZnlUI4+2adYZSvbIU1BrSR2nQrmrmRmYATf/XJ8yXbz2av+eyAhpzL5PMdxzwFzduPr/yLB8iE4s32kG79pDAUeD+Ckf98m8arLDPGCu41zZ9eS8aEWTeQ7L5cSTNIjv424MyttBEGhBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 77,
+            "total_tokens": 155,
+            "cost": 0.003704,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.003704,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.00308
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 73,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998525-mL50yNGzv0MrLtVVPxDv",
+        "object": "chat.completion",
+        "created": 1796998525,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether \"J therefore N\" and \"N therefore P\" chain together to give \"J therefore P.\" Since each step is entailment, and entailment is transitive, J should entail P.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether \"J therefore N\" and \"N therefore P\" chain together to give \"J therefore P.\" Since each step is entailment, and entailment is transitive, J should entail P.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSlgcKEAgUGAI4AUIIdGhpbmtpbmcSDHnHLKYBa3jf1AeMKBoMehRaRHva0WDEGCXVIjA/mQNsadgv+gmjWVwOsi6X+gkIkj/wVt9o9z6O0HNklIt6I+Bp5OG0NI3CQVpn8DIqswYH6Os2+PYn70hHcHtzkvsroGTs1vuAya2ilv7twMwqO8HFsBthO8Yrr17ex2ctdU3BrCgy3ve4c8VkykVK7YM+y49B89EglwgarnoxAdGiBG9jFHFe2GaZef6IVxDQ5tX1GoG64FKZ2GSrxRFNDSh88+o29XPfglDMyfukKnHA8ytAjfcYlK+7HfsVYK7E2OJYHnQNg2p2DTj9hF7/Ng5vj6U0X9wrNIHMwPWJk//Oz4IGxZW0jqhTC60NbfVCVpQSqecwANFVPJvoyMCoTFqqXQZnKGdtM1o/k8M9Us5ZABUQpAXR8xewMRpN5rXMzKoLbzI12B4bZAi4gAp/Ja9j1yP5yVC3NQR3OMIGKnnaYgQ/lJNOzEtcYVbxmSaEqtiA4T/8XpaaaRspqm0Oat4sCKpUe6hbiFuzk22yGPVCHtKQiRrqZbyYnDEyTUpMHGddnhfcfjUSSgJSs5fWkRWsrpIVRZ3h8x6b+AmatxFgKSdaOZpAL9PLf88dsNG9kG81RJhlFC/Tnste22VVVNZyRMClFKQZxpOFg2gj4YvBD2W9Kw4DXFL77Pvnpw+iPmLNnVAToRhc2OJaHDK9BSIr71fZMytazfmuPDhfVLDnfksR4XbYm/nEysHIwIBjNO2XhK/rNQAoh35MVuVisiiqyHw1xUm1UAODaOnd/6IooUCraWv2jf969fer5lm2UxEMSi1oGV0idAd0ELCRXc+a/XxXHuiKxsdDQh4vUxywu8sYNMqKeTW7YQoDxkiqlU3oW3v34VAC0uLQtSdkxb2ZVGAfraBaoklqzCWWswzrQl4G+MpD/oGiI8HPUrwiP1uYOq5EEUZO3yBLkuzI7I2yVffBq9kYicEQm+nJP91Y4kZl5ObGlZTmtiHtTtD+P68OmlPg3xJT8yow4/lvG0JEhZEjxx190Qw+fbOHiLdXvBH+RZgWvRkl4piO25msmswiDwdj5lvVRnjH3NfOmD/Ez+a1oG26Hw3983uLgBE/giubpviYD4Hnv/sfprSRJ321CsNO5UlHMd/xABEmduybWVM3Ls+Niit2ZW8knhCpCI1IZiXbw2EPHQXDWBjLspgEKDoYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 104,
+            "total_tokens": 164,
+            "cost": 0.00464,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00464,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00416
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 100,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998529-VK70nsvI1bBQwxpHfGTz",
+        "object": "chat.completion",
+        "created": 1796998529,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows from the chain: F implies M, M implies X, so F implies X by transitivity, and the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows from the chain: F implies M, M implies X, so F implies X by transitivity, and the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS6gUKEggUEAIYAjgBQgh0aGlua2luZxIMuM4sOANF8ZJRT0PlGgzZ74qlu7DHHaEiHAEiMIIV4Ygv5ewZ6bU6dZxPO5jy0pAVUdUUt6Dhkw9iHv8U7WseAtS+ym/vorFl8mMxzSqFBRe1XRYPtZolLfRrhhuond8tASwWYCoE94vC7G5AptZ1sk0UstVH92YRCoTslA2YJ1NDCdS1vEbSxk64qqMuac306QjbyANDY+odHfNYhamZoC3NoX1Aq9D2wOo/jIo71yUZlmRRl7hC9n0qx6eO+FWLI7gt3nOcS1EO9rToX1XAGPIZ8jBvw3WXID+gPkqqxAx1yjC8VMGM5uAXZ+Azd9oYBbOPvJPz1OVicgMKAHEu6tJjteJtJSc9uXP9VVOogEvDzbCv4Rv11N60B3hqHgMvJYHCt0tN2AEQD5Jz62bhSninFp2/t4yI65IHeFJDixOu5/MLtWiPpJ/aZzBwAq/UGq4Uxfxcko9RqLAVtrh7oLaSRr1728xsr3rrleWnD3paSFg9OcbqnKPD9+N9m2DAUNNEY/kw/SL2al1cK2PUYPW1RxhmKe+ZwUS36zg1UEIHtu6/vBSygHBCKNEGVCxpDELtAKYTfcgbV3bWOSZvhACAo5LBE31ZYlZAJUc0pHWSUeIQlpXld4mPGid5+Ve4wS/SX6o2amb/yc9KNm5yZda5Ujp5vOEb/bDXZbKt3kBRgsNXwZmusaJs8jOjWtN93KnmnBmebmgiYv5qiSDG8+fCC/cUpazqJVgyhz8FdHbcX6DwWs3luj+I0VQ5hOWBL0bVxhg0V+VXRvY8n2jKDnHxIHjCsWCpgGLc2H5/G7Jj1zNSGt3Syv9Hg8eh2A/bDgHE2AtLGis4EhQo4GvzBOXXnGpLSqfMa2Qx+etau1m+hddxTU0yVRFTchudTJUoZsRO96jrONYozW9qf8rLUFTYNWTGD038d0NxpYv3J07kUyUpRGgmxIfcwjsR4KFLvbzUMxgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 110,
+            "total_tokens": 170,
+            "cost": 0.00488,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00488,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.0044
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 106,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998532-hi5TFEeGtdU6179tD0t2",
+        "object": "chat.completion",
+        "created": 1796998532,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the two conditionals chain: if A then I, and if I then F. Under the hypothetical syllogism rule, that does yield \"if A then F,\" so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the two conditionals chain: if A then I, and if I then F. Under the hypothetical syllogism rule, that does yield \"if A then F,\" so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQShgYKEAgUGAI4AUIIdGhpbmtpbmcSDHJEHGRbnSxxaKI3RhoMv5Oaoyg0InqV7BgvIjDpmDqpDbFQ14cnlsqs57BkQjzpmbN5+uEsZkwsM/ZZlM0ZQ1C+bg91eqACFJozx3kqowXa2NXyLCvIkwEKw1tCx/3V8RoS+8S7qsGSoHUN9DybkNGPuWSp/N3FNaD9DmPz260pkIk7Nud8FTMJbX6+MRLkDSkfHi6ESN3G+gRjAgL45zwpphJzlbW47NrJ8dL/4lBF5D0USPkNDS24JSD2UfE7/XT5P3ipdZ8rxmV9dmXSSEFanxe3JL/rpRDt+lvkimpl05ZlZA/6v/x4ta/iAijWGBUzqSXj7+dp8Vb1BnUQSQDTDm9baDNB16LD08MO0PR76DfeFxTtp9jQZNJGcW6vaRs6+idLySOKs4o7U3qeOWj18cRvPeJqQtGRIiN8aRxHWpUld7wmoCGAwUU+iZmLU+YCcEMWf8RM/talLYcNy3cKcDzff6QwoWNdEvOeGoYnKgo/ghSgfZyBJ4p5V6Fh5TxwArctO0wLV44HCJaf/C7zL4F2QrIgQSQmD+aoPoWwiisz6YCOy4ClYHTUJy5KR8hTbz1ccXHh5bptLMi6yhXEfwkHkJgWG4LAl4aVj8vt2Kcxwz7sTfiLFoC8sLXNx+7JiYo8vtWay/rbCZqyYcYNsE7QR58jDKIEUAqLJZGQrf9H1ZLu2GcgBT3XmlHpSkOrAbJsHNXEIeFkjU6yk6WWSjtWaS6NndhJ+RnT3P156mzbfLokzO9VqFeYuwd9lpoZE1bFqIIP6u/YFX7wnJQI2g6BQaR81oR5VO0MQLKh6gZdEf6ywgv/Z4TeKkztBujNlD8Pyc2EQrnvU/lWVBRQ+cp1qa8xuuSBfEpKkc2XAol23IQzPRtyaTc0xpS7kLGaNFLuKaQAMhJphvoBJ7VYJs6+avKEp7QOZlvtVqMjFE6NOL4kcSq9Vhi6Ptb3GM9UM5V1nIo+DV9vtcNQFGTHt+PKr+7oJFQttb4wy/Z4wE4YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 57,
+            "total_tokens": 117,
+            "cost": 0.00276,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00276,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00228
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 53,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998536-1KbfJbGXvXPlVsoYkBwt",
+        "object": "chat.completion",
+        "created": 1796998536,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether \"E therefore R\" and \"R therefore N\" chain into \"E therefore N,\" and they do: hypothetical syllogism holds, so I'm confident the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether \"E therefore R\" and \"R therefore N\" chain into \"E therefore N,\" and they do: hypothetical syllogism holds, so I'm confident the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSoQcKEAgUGAI4AUIIdGhpbmtpbmcSDLg7HYprR18KnvOBsxoMjGzXCdWm3J7w7fqjIjC+67UWbtylGXwepxxmTs9Jc4QLDRy83G/oqoWsL+d+pZPAekslu+EGrusHYEkxMIoqvgbPGEOTuzSWJLF3CZUdKk4tN0eCfABlzvZMJUi/mZPfqPWkWVv3N4wD4XT6zpgDqZqEoRKqndhZI5GWAHfnwnig3on0B8NTKK5ZwHCPOU5S4QDv6oppdXarX58XOeZ6zS8fBfhg26YQ+RdnNK1XaUrhu14mhEyT0oF74xsAqoRcei8loaZWu+F4+RhhgPkzoRisZWduElzIRbba6xE7tiHfU/1OxCHOp7PWkCH2yRY/2aLbeWfhL6kqCTqoWNrYdOmO9IeHpWGvSffUTPUf6lptPazTPIxPIobB6XMqq7LmTlnS3CGBemLo3OvsXutDyhe7+ai2UC7KmXpwTefe868IInIVMyaWX04Nzh6PVAeOUMXJOGY7AhxwvgsSpaDsVw5l10qZhrDubo7e1J0ae6V0MlQyR/S3cbmOzsSsOK3BgZJFIhPpKAZ625aKnVBvyRsSqOIbE+bOtBYCRdKNwOSQTRfK3m43ZuFb2emGgcD7ehmkJXyi4i7c2djEEvq8Ry0k5KMT41sW0EIfzhZjW6dHyG79/Iyz0nthL2EhT+hndnW+pbJB1kwCKylJydyBA6NEaxHJhHOpL1JK2rCAQ5CAys70CNPXWYRFlCtJR1xkzV846KPMwn1Ieuf+bx+MbaP4+7cgpnzcQUDHOcZt55w5oRE2DQCzjFT38CiUQOKZqnG+2QPo4FY2sY2Z+yuDrGRQNyGt27EMFvpQ/LWGR+BgjNeE12ac/S1utH/beEP5xSuWXVE+WTBWslP4xIgKdLUzXrDu/GwYLL2g+0sUZ5lUGmsqLF/kfEc/kWr9I7GczTwcxcVxNiiI/KNYiNer0CfRaTS/rbMbLd2NTaLxpGqVgoZQSLygY6pVOw/kuMqC6RmCn90dCH1NeXt61ZylWLNLLEVejYf95SkbsrRnEwJaYwr3l9QhQ/TWvaRUT6k08L3iTdQMGWzT+ZcgrSVL03XVTx6WvnWNOeycF9AjdlJFafRT8zKEsd7ajurFV2vDptA6ZIFZMbh81i9AsCL1wq0nudnAl63UHHUHhhpu6zuEzJSvFRzzXWLf2qqFF0mIG4gwDrCaAgDDWwZijluiqFlsVRNhxII9BGwl0eemwBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 115,
+            "total_tokens": 175,
+            "cost": 0.00508,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00508,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.0046
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 111,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998539-JNXcmN7Vy46yl865vSRt",
+        "object": "chat.completion",
+        "created": 1796998539,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows from the two chained premises. It's a hypothetical syllogism, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows from the two chained premises. It's a hypothetical syllogism, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS9gUKEAgUGAI4AUIIdGhpbmtpbmcSDAOMIPnvAHaa04zzrRoM9Sz2BAAQWQN0HvrpIjDBmDyHBpw9tDz/X/HGBv8PZiY44Q3y8CKgxdaaeb4HU8rrEvLwZUZY9rSp6U05M1cqkwX9sdfqI+0EwN/uqU9m027Qe5AblagZCo82NRD1Pewt+MwFfzaEFDUXnLMyg3Nu5lBBpYx7lXJB9KUl1xrUMhnhIhH3ZWdYqCkGIKkQ9vknpJafCG3XhDPXqiNTr4i7fHvu+QRQHmMzIyTdC1CDV9X9UQyI/0rNlEun/XEegladNCDAr8Do2MctdejXHGIj8xLhci5yj/LgyxK3wQzX7kwIOaP94/V4T8zsIUMZspOFL0i6SJV7JZJ/w11YwLn3ny2RLB9FhWnoqFGSiPCw09JzXgGyzZiJN7am3bH/H+K0+DxmBFRRm17nmXIYyt63fYeCpRDdppfOal0bnNbqX79o49ylB7ZkVJLZT0xmm57iZgLB4DNcFjdZXZ68dXgXnrwfX4krUnOJyp9RrZ2BtQ1dRhRTAIHbhrmLAcstO48rIaFJNYdYJSNMBYq7h0Bp3USym6lRtzTG9Q/55YmyFjFg8RkRbrsmiuj1nyWWY3hNkkOC3K8oQcWTX10Pmu0PQAufo9vsxoXr9wFo7Z44JJtrvr8MzErtwBnUwde8ftLvanig3//lwNI5vDiuCIL1DFyGWHxRiYXUWSRlqPfv4kanlZFBrkiWywfwV2Jn3wx6+ZY/4aOKm+5QWkJvGbGD2s7pDyjK+otVW2JKADZSL31nwW2+96tJTCAKBC7wmyQBi9XqkVcXMnlLps9u4f+BLMp7i/SoSHGamnL9+LTj337Nlfbq8WFYeJICaOTwHlLb0S1ZvUgnKM3vATN8q3kvlrCyaY4CEB+bTZWLRM81Y9lmGLrgoGtFmh3/kyhqhrTVhiYMi/PCk5YzvAqP3nD/1cObAT3PJz8S+mWzayNQa1h2q+sm3uSycj7E6/Z1QrdYO2UVKxgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 62,
+            "total_tokens": 122,
+            "cost": 0.00296,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00296,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00248
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 58,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998542-JV9MP9XzntnQK3T4M4un",
+        "object": "chat.completion",
+        "created": 1796998542,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "The user is asking whether B implies Z, given that B implies F and F implies Z. This is hypothetical syllogism, so the chain works through transitivity and the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "The user is asking whether B implies Z, given that B implies F and F implies Z. This is hypothetical syllogism, so the chain works through transitivity and the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS5wUKEggUEAIYAjgBQgh0aGlua2luZxIM6zV+Zk3gS5nLs0kEGgzYzx0u/3j8swN5+jgiMDPEuKscLUPoo6hDWs32Ztz5BzXvBvQ2I84XHLBRWHbO0cxlMVpIMcL+HbQ3L7k3+CqCBQ5upKEq2bs5mHNuklSJAXVuRXqSH8YI6wrI6yIavIoArPsNMgQJFKqfWUQND3/V3X9+mdmJh6TyzRxLlMAeATVO4MIbqYqVOhJh7P+eLUwTNJOfLSRfdZXdINofw2i0/1dC6n9P1sehBRQ23Kmy7a//oM5VYbqMzVJYjXQ+/czmuO08uuy8ka3kUzxjtyFeZc9hf2p0Jzbk+TeCKw10v6pfpHMgYbcbex/74hmNrumPPok0BQAi1yJd5GRvsF995YcbqArlyIGQC9z0KkkNIJKo+1WI5jJCYrDb44xih2PxHMLs5ksDxkEuNiYGXlQjBd7TfOxxOwUCRVWBmS/6nKQjIN6HqWGRjZfLhcZcB+MnsTxMtGpPigfWzJGBN0cAQ++1Im1aCLnvUqoUT4rbC1X/ZvfAAvzyJ50/MvOodin4mOU/4W+CEDrrDAb6HOgpWR+SVtW1XjY4O0lf27VUP6sVZ4aS03m+171B0eeE2p8Zf40PMQ6cAuBw1fIJ7AFpvGgq0q30AfadXUtWzIeXPiSbN72nka84/WlW9ab9ItqpnBvP0lxH+gw4MmBOB16SA5Z/cJAQ7Up9pDNtihFSIOtZP416X9/VGmKqrIUXCmvJsWbidbmBBf9AnOnk+fVySta3BHnKE4JOf5ij70xcGjyE2LHwapnvHkBE0qcdY9nWDgbLxyDwMgJXx7mKHG3oohTCix8j8i3VU61kvImf5P0opgYgT7bp87YvCocQiuZLvPqCSVtYV0s4y8JuXPsLrcnqzWFxdNIRaJcq7RVGSBOYj88u0Dr1jGsJoXDx49YyQwsEcj/m3JrUSX8fPHa8Mf/rmSzCDnIqWFGTZvTF2AvwwBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 102,
+            "total_tokens": 164,
+            "cost": 0.004576,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004576,
+                "upstream_inference_prompt_cost": 0.000496,
+                "upstream_inference_completions_cost": 0.00408
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 98,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998545-p6XIl6MwkisyZx2lMD9X",
+        "object": "chat.completion",
+        "created": 1796998545,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows by chaining the two arguments: if T leads to J and J leads to Q, then T leading to Q is a valid hypothetical syllogism, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows by chaining the two arguments: if T leads to J and J leads to Q, then T leading to Q is a valid hypothetical syllogism, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS7wUKEggUEAIYAjgBQgh0aGlua2luZxIMlkFVdKzcpM8EDfUiGgznU6rfrVxhbJioxhgiMKOU8cIY297ZyHfhagOlIhUSMJ+bYxLM4GY8kRBqXwfDdja4HzES+DhkaS3h9eEu/CqKBXek+h1wSJafaCarlm9UGeE8h4Ca1r9I5x1D80EQuI3g/RqamEggUBW/xLUPYQBwHOpz4eLlCvha/OreYc8HshCspXwX8w4DpMejNYKAZ2Acnd2ayGITdjxkYxZEph7iF72OYM/vMghXlImMCadpWCHxgQ1mRD7Sx4tD2vByKGX26CGAvwr6fjZx2/XeRC8W5JI6JNsSqHaIMHpRohvKtOQjLgsuo3cLWAVDv8uFaHhvD2ablDEZ6RYTv2lzOcBVudLCI852Rf3hl5ovmnoKgV/xSjwdY0gGwjU4MbU9CIfqdpApv+kwCHEiitj14GZbjxPqdZgaAV+XthSTuWKr+HPWI9o8d1ZKKw9mF93Zj049zAmijUbO+c/rAdaG27HKi4O7uLZQkgAGZ3VQ1YM4iNoaa91GU8UdvPnQBUUXlcK2znb1eTNDQKkq1BNnAgpwuUW/tbcuqftnZ8k8Hr1j9n7fBP6pT8SW/7UupwgO0oh9zKpGbJlkjObG3IedEpXRL3H8M93dGOqqGt8e2tQmdwOS/s3dKGYIH3EeuRK1lb1zCcTgfiLUTocIq5NPYJa5D2zKC2ApChYTL4SA6vkmjIX208ubEH25f/lCrGx7CrUZb9K6bjM7M1dZrwwXHqi5G86Hf/rstmcnTfQCs0kTd7Tvoz8fDVePrN3aP8ThTjwsIzqm6NtnJHIjgGVZ6UbQdax42JZywD1woiwufEoS+fl8+en8f7WIuPGjeGjbbd0q88ZE6rmKjVtGA+q/qfKM/OwGtbQb/BHuWoPZONbxjT6nPEGLzkICpC3+IQBv8dJ4rhvpx9gVQjYuAZbLeJ9xViSmqbEkiKC3OomzSgVYCA/owS8NNYQvxAnqGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 110,
+            "total_tokens": 172,
+            "cost": 0.004896,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004896,
+                "upstream_inference_prompt_cost": 0.000496,
+                "upstream_inference_completions_cost": 0.0044
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 106,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998549-qi2W3QN3R3UdXxNOKxis",
+        "object": "chat.completion",
+        "created": 1796998549,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the chain K→V, V→D gives K→D by hypothetical syllogism. It does, and I'm noting that the argument framing doesn't change that conclusion.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the chain K→V, V→D gives K→D by hypothetical syllogism. It does, and I'm noting that the argument framing doesn't change that conclusion.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS4wYKEAgUGAI4AUIIdGhpbmtpbmcSDOqZCTHKCritJff+QxoMacXqTsFcXdKj7yulIjDJLVQ75lYCpCx2qKurbJaY7HqcJEgVuES6rN2Vsn/Wu/VpxWMd4S3OeJUKtTEjI94qgAahOTORYtAjccrrCq9YgTb2XGK6JieIvdjnMLjwx0JfmMNm5H92UIcz39AQPPXYNtAKiqYqnP4Et1UDajG+ojTG1gbStStO3B+ZkFUGoHIMSxzurjSDSmSVPWBxy6af8sVJwfygLhnqgw3Pj05V8aFZIhSW5JHj6aOGYcgFO1ACcwsp0ari0TgYbnZYPgcWL49ChjZlzsEQGd5NzNBdVGL245C3S0Z81WsWTuzS2gTQbgXzwlYyFBd/JGWscDyWcAXVokRtklwJdM0Pqe0H3tgYWRWkKze80fBGkEFp1jPWSD/SF/BTJeJB6fG2i/0tprqphI30PuyHFpvcRqgmMhSfs8QPVrn/p/qx9zjSs2Y/JWWQFTHEVRxCJGrPAmK+a+2SYtZuK6hhdLwUTtyRtZgAWmaIMl0Xhr6byEHBw7Lse/ssBTzZZBkw+p4JB2WFlxnzXpyGZLcdSkg1NhAWMuIDKjgzrkIBXQtSmMLTncJx9OTSBhLP+CDIZSKSpT9Owril23a2R2nW1fkxIIcGA6OxlxPQ+TbwHYjpmYe1SnBTryDaMVS8QfwPX0wc9Nc4V5Ypn+fUExg9Ru0WRHnWf/ZxOqqAKuC5ikYNl69X+26zEa4b+a7naWDbSK0iF1/JOGF4m7xjCxkALjzG5Rjo5VTB24xrdIAqrQnTN21oZe7ZC2lrNUJ5wCKIGw7ZAib66Gc9p3F23Ozs1fR3dGErXucBzc84NL+8oueYe1SQ+CoOG05EyXn369pMbYNOV9K+CgJc7N/4ns5JR1LHlxVryq/0JRXSPC1mSgEGykB6KIxmd+7xpdExc3cFLTkWdqxBmB8V957/ic7no+UOf2C4UvWppLztosQmEGOYxTvcyJ+SbDKAMy+v1wBhzmZ0y/6k56sLGQu6Z3PSWJG3NL0wTAq3QTHbybwrECJ1HghjcC0i6bCHKaheFRZcE5I+GpYuifkRs6RGo2dRzAMRnpbVMerPQIg5TbNP3cLhWT8azXkxgH3hzgb3kTzRbvRbB0nMsdoYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 110,
+            "total_tokens": 170,
+            "cost": 0.00488,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00488,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.0044
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 106,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998553-ITjTGNB2sqD0ghHCKFmM",
+        "object": "chat.completion",
+        "created": 1796998553,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows from the two conditionals: if B then E, and if E then X. That's a hypothetical syllogism, so B leads to X. The wording about asserting both premises doesn't change that.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows from the two conditionals: if B then E, and if E then X. That's a hypothetical syllogism, so B leads to X. The wording about asserting both premises doesn't change that.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSrwYKEAgUGAI4AUIIdGhpbmtpbmcSDNRmIF65FFMBStjEThoMZLFp8wmhWJxTggrMIjDHzGoPMO+LjRuQPU0S0FLt/SldlLB1nCnpAqg8zf8aLOtCjQppLm1gYoLI9t6e8gcqzAVy1eLxLnRp/o70rRs8o2qADZreYTAqFexUJwMCaab2vU5YhC1cFll+oewY2ueTOgIV4Tck7kvpfvaXuEbHxrtQn7jz84uRMw5f1Uf6+Vr3LlOUsOzNKXlwa+4uOG41RlWPrBWi+EcsORD0xQq1n1ZKBnG1xu0uuRWiFGwf3b/LlUBqfvHhhReX5hckb01eyx0Ih+ZVU/DciDeUUje1uVeuaEwHKaCVpkrscso8OWb/pK3S6oYRZpAkPhMM1xYTopVjWPkBn6JwbJ7UTzY8FPqDQsyueR+JyPMzQzd7zFQTKu2AsLgXdlHez4GtMxWNlVJZGxOU5uRRLtef1BWtfSQwX27vP44EzWlymfL/M6U0aNL2h63mwiGUELck1Nvk5NhzVfL6tJNqOR9QrUWP9J5J1zyqMvsU2L8rZq4Bms5kTx0enua+8sZBvNG4ChbBOKOlphE0pqQPmktCUa3V+TNXYKICDu3gcZtVZowJShFcZibc+ot1OEgJ4gXqoEQibDDKRfJk+dKrw6+C/SguOKNo20a+/AbEj8ZsWBBR4jT1zMQvFpUra5lXfs0Hc+L+OY5PiQ/ODrL0J4C27c8qSargy4RDNlFt6MkH6c1W5PllzAtwibF9IKsRVmivP/M9BUFeU6QRxYrSNHFai8ZaIRvz9WB0Rq1GGAcCxIh9Z+EjdhveHo+HoiunlNwt0HDy5HwVlhfZhGhCWoLgRqUp2fjAkC4jjh29072L7Mhgoq6MbgCPxtmbtanbRXyrzObbwUerL6Aq29UK1A7+Xt6iCkq0FdR8tyHzDaaMsL6UEOWGANVvAuiMahUIkn7/3f+TfbNMzIoflvZ7C4oqFXWMQ+Hpbjwz+pdeKtzxPw8CyoLgavUraDNNgeuyTyVIc4H94/xKu/PPNx2oML0Utkm5juGMGbJ/1kcV4TKl4MWPkkV1KVqWsUj0zvrEyR93ehgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 83,
+            "total_tokens": 143,
+            "cost": 0.0038,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0038,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00332
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 79,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998557-JPBA9UMnk2SwPycvyAr4",
+        "object": "chat.completion",
+        "created": 1796998557,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows by hypothetical syllogism: B implies H, and H implies D, so B implies D. Treating both premises as valid, the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows by hypothetical syllogism: B implies H, and H implies D, so B implies D. Treating both premises as valid, the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSyAYKEAgUGAI4AUIIdGhpbmtpbmcSDK78+3RjbJ3NagryChoM34vTB09VYeJUudtZIjCJbc5rxj19nE7iEIfln0QR5Qcf6qChl2DyCFJ/sgnqR1UNaDaYfunWHY+7OfsB0Mcq5QWvmEfhgbrbG7kHWVA3GhRKXdsVRMD7PG13oeE6HomYSTfMqdcp5H8/8XdlAG+3Lpy5Wq0cPFiylg61k5XI7fIlqjrCe7E0L1RxHBSQE8rjcdjQtNiYRPb0EkPLB4tDWxTBMhvMOfeLu3CidumZrP6e5IMHblLhb646FY8+PGyise7HOa8J4UAH8qIHGPJCUua/d3LQjxdLqFEXJG/MJRgAv1+ZZj9nM/5fc4mFo20+2XlaPFtb+TNMElW9S54v40QLUMo6uezXEPHW2DNLHKwb7ex0gfPpQK1v9JSNEMrltbxHZOpHqySZgx3ohz/3YRTHXJM+1cS31m09S925O6E6MTRRNg4iMzQLm+/AymKYQHRiMVYRI9fZVKTgnxzAjsluVwlkKEmxF7IIvV8CLwyKdcuD6HBNKEZ0YmGgVxYgCId3e7PjIl1Y/BaqJgzq4vfjU4/8UyIaq74lw6reR71uDi3/SSYTSAWW8Oh+eEnORwydLWfA/fXuaIKkK37lsuctCqiBwayw99ME0cP52+caF4b7XFRDH3rAnW2nGea1XTyIgDMQt7dSRcedYEkUcEgcQSOPbvkqsQ3JdC4eFviPxrNTyAY/cKeTeZFonLEAuVoWuuQ3EsFk6r2MaxMFJ02fm16/eD5fPjaWxt14pm3VfLNiRmU3n5NzO8gyZacNEnN1+2WyVPH0VOaf9n2zazag2qktPir4cT/56EWXLqdKi4Fdhahp+bq1dII+DpQnjcb1V2exX13vIk6CH0tdbCbiQa3eNZTlRAp34iYLyUJIDq5uY4QlEzMlZP3pI27EBo2r4NsDMsjh6zdIAQIVG4Nyc9wJdQrfqJxtIJfcihY3ivJ81GvbioDwV9yLapjq8PJuqIlH6xoPMi/w1PNPr8gF/8uCSZI42P7McH0IbBU6ReqUuvqjtw5gxOMq2qOSYkt5djYNUy7I8VXx5r8tf+rH/jCpdS8tP7bSi1XCMENr8PH6RfgYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 94,
+            "total_tokens": 154,
+            "cost": 0.00424,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00424,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00376
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 90,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998560-uHYFjxhixyuaFTb7NpGw",
+        "object": "chat.completion",
+        "created": 1796998560,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "This is the cut rule, transitivity of entailment: if J entails N and N entails P, then J entails P. That holds in classical logic and most others, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "This is the cut rule, transitivity of entailment: if J entails N and N entails P, then J entails P. That holds in classical logic and most others, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSgAUKEggUEAIYAjgBQgh0aGlua2luZxIMWnoinIiEbQEW+mCiGgwBd5SWmY6i3Yx5nEIiMCb5Yjv+I3RukL0PbKKkdCyhu5HP+OppFRmXaaJILOsbNGWD+5A50ZOVahVIA+DYiSqbBHYhmPHJhRUId0M1SqtBVartP1n7HgCRaGcZjfX7peaC9BMYSt5NzRqhPWI/uXZ3sQ4VXuptJuse7a2m1PDx0X51nBHSSxry8Lj8pDLmMnGSWMVkYfUzRi1vCTXY7oFGl51IWiJBuX2vMLSi+SGCQtvsIE9XEsWSbWSoqBVoXSSrLRXIZWiMDOJLDnk4OOhmCb6VlS5YI5NE9uWTTYiQl3/dFAL3piQera0Xgf3DxuIrqjjF++dBtUJLA9JtGAE0zl89ryt2CsMZll9o2OrW4TVLyRxIni8sUGOCdHEeHoTQNYv3BFf+Rz38vvhy9QMFUmAqSSY6Lv7vBFQzn9FKLhhi4edO6rVKUJ4jmVss9lD4VLxtaVfJSNAAGiMoGYYpvWOBPYyqlvh6rYBiKZIS2f4WLYqDkJiZJ9UsbBombJ8Acp0GHTsy+15RuEvLK+PsN0Y0xzQj7VwdmayKK9r3B/SiA47SiR+v6UhG04RzgHd6zvVxATF476gJFodzxw29DqBJHShtDCnvfai1lyjuRzsYpNoR3FUV/IcieZ7dgAFVGFOktrM1V8o7ErQzl8z+py1e5hl9hoNNjywGp7SIpaZRGGyfwBaXAIsH2+3lIkLIe1S183xlGHYufALFXq6vfcEhPqeNm70VKBOYY8BuBanj8DVVAVs4kdEV4yWBqwPrt7BffzhFPgh2DrQVx9hy6vsInueqA0eXBNT5GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 70,
+            "total_tokens": 158,
+            "cost": 0.003504,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.003504,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.0028
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 66,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998563-SOzqSEs9ZEV1ujOwa21j",
+        "object": "chat.completion",
+        "created": 1796998563,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm seeing this as a transitivity case: if A yields I and I yields F, then A yields F, which is the cut rule.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm seeing this as a transitivity case: if A yields I and I yields F, then A yields F, which is the cut rule.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS8gUKEAgUGAI4AUIIdGhpbmtpbmcSDKuYiE7svhbf3hNCMRoMHbuniWlDPCsJp6UAIjC7Fg3m1XgGKo6Dbl1CrNUxqW0Ayp+SbZruAaXuLZhQuqtzLNYH60LLWRbE5zNNOMUqjwV3EYrWrPBEjvjWfoSfybzjspiltMad+yvgYuH1qBFXt5DOH+H8+IncOl9jes2o6ceQ6pth0sjYaPPLALXB3GI5YkCfkc8RRseny8PqjtDeceSywLLjaT2Of2Z5OXVadpqXcmBng3SVE9iZB3d1uN2QlnNYnbRBkf4WJ8P7miRrbcLi5JtI1ZoaUmlIQ2H8mlGvw08H9H3CV0GzFZKkhp8JGSPFfCs7Ql46aLOc3mdGZYD9edX4XfZAptk6P8y4OFzuMqL8rJqQZ563NNzTDelMjDcT3BPgwjrrhRU35vjcKI0Ndzu4OBKvPC3o71SoEHwWn8PEpVWv2/gsf/DqSAy5yyKk2nVKJyKDG5OyHq/7zLC90lymZ8GsuNYKigPbMpZFgWyPBBAbvL4U/5puXONNbVbPcoDvmYNTr5iPffptQcjCmk99H6oNu1slqu3Nt+xr69WdG3dT9KgJJKcpy7JQaA62KnG7pEe2lE2zS1tesfWZBB3YOgDfYqzLPUsO0gydGUSHzShe0LXxDWo6wEdfZutI4fm6ixw3Gh6YoCF21TAc5QrJ8gsrlx7Sp4KZb/EDRjFP3wjAYKkT5ZpJQi5Yx4DHK/lI2uX7JJK1PJEPVmTwsSR4rUApozGJjMzDcwH0jNnN6AFPmPLuvVN5dxBRuYAsWajBH/Yr7kE7tNE32RuO+tJTj+HYXo14B8ooTGWzkp5S18ubuwYVOvD+U2EoOVXeRvPi2IBTukjCek7qT0dds0oYxyIsS5pNuU0oTWn2mPAUeJ+lJpNwhp4dvterScyvQ9VjoNlNXa+IXwpuLXUs7HecRm7vmaAakZXLwH3f+VIiw+glphWohmsCi7lj8wncpeKYI42duj5mty7YGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 59,
+            "total_tokens": 147,
+            "cost": 0.003064,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.003064,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00236
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 55,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998566-rxmuAG6mEtR8mpcReOYx",
+        "object": "chat.completion",
+        "created": 1796998566,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether inference is transitive: from B ⊢ X and X ⊢ L it follows that B ⊢ L, which holds by the cut rule. I'm noting that some nonmonotonic logics break this, but the default answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether inference is transitive: from B ⊢ X and X ⊢ L it follows that B ⊢ L, which holds by the cut rule. I'm noting that some nonmonotonic logics break this, but the default answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQShgUKEggUEAIYAjgBQgh0aGlua2luZxIMBDSznVISv0UyQklRGgzVN1KbucEP4hNOMXMiMIxUums2ZhYz7U/EyIxPoHF1MFm8L4Nn5zmN6NMaxznHKzBbYKQNSLvEVBuxaIwKsyqhBOWUVxLV1NlqwaGWWlUnddejm39eZYxZvlNBCsZsYoNSip+9aPbNIv46Rg8Vo7IM35jwoTUeHDJgL4JC+3GZu8XMNMeyRib5c/39ua+Ynb1VAd6gJJVDrabWKt6QdwRcrN/So6CvIxj7B1PgZJFvbZrYWMkTp8UKm4xJU3XbMVi2BrzJTyKKUGEd9JtRzg+n9lYKmM7KIgH9FdZgf7N1fvCe2OPhclLJ3Qfs1rsSatnYnk7w/zg+vUQKPXPCs2wPZE2Rn8Fa8fRJbeV6R95gCv5zo6bcPHRHjq3LWYR9cpGJ/V1zJ/GYk22whqi0uzD06Z/sydZKym/JMlPyN69S1nF4doGr8K/DAXG/cRRUoMM0QaAeJ0X8Dpg96nG0nvJ9IM0hBRZYrrsbVpNlO372lUZC+euGrzFy5ZGDh0CHROiyIn6BmOKTNfP5yWvv1nksq9SZMd2H40EE2qsZJ+hQSeAk9MCpQEGhzPqyzIksh1TAGMwc3VGPYAwle2LFx1cgG137JvoqBBiQJW6WPiBkiQDy8YZVrjURbG0oScBR5+wtk8wGuXs7MJiZB2x7mOK2qliufQDN1fKq73TMJzLB3v5RoQmg6/UQh9Hl61ewj0blFEHIoExkNjWfSE4Jcz4xX0VYJXhzxbuYs98Kn56GpaRxHNAqdb4VURopqH9AO5Ld2AAxawxPtXo3viawn3m6Z2MOz4RxOvxyA2V1nokg1jluGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 76,
+            "total_tokens": 164,
+            "cost": 0.003744,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.003744,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00304
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 72,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998570-dBGImGx2l0oO2LZDLJUd",
+        "object": "chat.completion",
+        "created": 1796998570,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether inference chains transitively here: if T leads to J and J leads to Q, does T lead to Q? In standard logic it does, though I'm wondering whether T, J, and Q stand for something that changes that. In non-monotonic logics transitivity can fail, but the usual reading gives yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether inference chains transitively here: if T leads to J and J leads to Q, does T lead to Q? In standard logic it does, though I'm wondering whether T, J, and Q stand for something that changes that. In non-monotonic logics transitivity can fail, but the usual reading gives yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQShQgKEAgUGAI4AUIIdGhpbmtpbmcSDLYkBR+fGLkKbsmSgBoMCE0gs6mwixp0AbS5IjDP5aoT7O+4CfEZe56b6LA/VpTNVGuJVsNFYCKhDv0hxW7Cy+dkB9rLhjeXdZcoLecqogd2qDqPk6hUKH+xjpRFeFo6o/I8fTyCRoo/9moNOl2VSCYI2+LUTya6fQJvF45CXvKyWzeTKYYSwPjqKS4ZK9UZhRLaCNLFx02zaKKLARg8aGMcbNcuxAF1y0zuhM7WJc6GFoUCncoIbhxR0urEVzVsd8ILpj+fdCT2PpYd9f+1gBO+CHaJGhvq5Qn384d7gXCwx+HJJnUixKg0onWuMa5eQiDL8kEsqz4twY5o24NMWAww93UNJJeStqiWbwfbrpVeIDi7I1+Y43ZTOweqzQYPlMfC46y9H7aOq38nbvdscAFa6BsYMSx0N83+YGg+WgPd88Cb9BY+YUQ2mqpJmcKq6cdzX5c3NcIG2zXmlpnDF+k0LfZE9hjSj8/4YjhsqeHUpJidO/AMurdW6S93Brjwkc4RzzDu6k9Y8eJM9J8ihohdP4CNQFqtPUedYCHRa7WwUFx8ZDXyuelKET0hoYXyqZ4AzDXbFpPYL8qMSF9sZYSYqCJtwg9qvXLgkNaJrNe6ec3tKO33gAoXOI8fXnyJ0qUSb6GCrN/rKYtplNhHbqHTQZ9fe/rBdnpeaVDQ0vEZVUq/utSIerJK8nME9rsk67Ba18CB3txK8LQGyB8BYsco6mIlmGthclUnxCrLtBMz2h9kDQgfBhdtwYMNTThtlZttkCiBVJ/YtmJBBQpm2/yar+sQ+UXvZe3d4TScs9OaCO3CwfOQ+jFS9LTcFcFW2XhdQHnJDzqpqUqqcguedqfirmJ/zIBfydVh3Cz4lyeJIEoi55SM3xxKXC/iShAq5BHOz9aDtGkOX/yWTsTxYDXL95ozBwMRLOh1nd2hI02kaLrJ9cnvPLm08IcTgY5vQKoTOe1XhWvi9eQK/cMtsrmtNsSZehz3aahTf1d4EGSQbmNmrLCGLMmxAirF6uboxCqX2raf6CVMf9f+vgh55ZxXyY51guUkWZVvnM5vRI97R49dgqd13pJA0LuA6ZH6E3/1F9xuMD+HF9E4BCdvVzt7TxQf7TXfsFUoaUs5RpVrXNInAcBlq1b1571bIQ6pgrCGmRU9nMe+/2WMq61Iu0VxFeBfK1UwS2/7jaI3+LJK2UaMHc+cxZXWBgMal4A8RM4EYmXWNvA+9MGfTpBS1bfW9NEZXVE0+WU5kr2414D2AP0xAN8L1Ofa/gvTok2w20+dlDgj/82XFLsuZ1b8u7V4DtqO4s2e2QDT8j9jVcEaxlgDhKc1wfIP8KJ/iGnL+zMYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 90,
+            "completion_tokens": 140,
+            "total_tokens": 230,
+            "cost": 0.00632,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00632,
+                "upstream_inference_prompt_cost": 0.00072,
+                "upstream_inference_completions_cost": 0.0056
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 136,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998574-EI2liz48X5q2MbyR5f7I",
+        "object": "chat.completion",
+        "created": 1796998574,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the entailment chain holds: from B ⊢ E and E ⊢ X, B ⊢ X follows by cut. Transitivity of entailment is fine in classical logic, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the entailment chain holds: from B ⊢ E and E ⊢ X, B ⊢ X follows by cut. Transitivity of entailment is fine in classical logic, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS1wUKEggUEAIYAjgBQgh0aGlua2luZxIMxV/UEWBIrSbCPD80Ggyvdw8WOw+HqtiR6AUiME2+eEtuWRxD1yM7LQ36KEfy+tsLgrM4wvD8n+dUKAbSfFLNIrFeK4n8vi4VeRZRDiryBCQZwnBOoFwfV2K7XcPaTgeAubrXb6jdHe4oAeDjzKhJTTNJB9M+DAqLNFPIfI+7cHHKDdG/q5ZuigskOK/yLISs22zvys2YZrfnj0QNWEcXJXxAUxi7OpnwIjxGwg9FVdAFcyO7FlGl8y5OyL79UWhiwcJXHMG143s0YcUwVy9uRCZfpCKYDFyCw1zqY6qCzebMLYxTc8tceXNZeoqJfMtdyakPhAf/J57/I0MuA2xtZDR+qHSApqSN1yRIfunWDk+Xy3TjMRi3jmWJg6CA4ZTyugFtWizrak9UScdnSlFf8ImK9qXcJONn1Ga0bEgomQVRWwu6v8fnrLYwBNmAFxc7nUvUveSModOJmMOovxhQVRSUadCcTEARdAS3B89qHAREFZWJXLbIonKmxa/ck7Dh4T0hVoHJy1N0njoqsiOsK5qfJNcc67jVS5dowZRqKj0bjf8xMebn0ZTFeLlqhkYup8nf19eZJZNb/AnVinK9mSEJBvJQlJncdgE8HMPOxcvrjpD5GfdbM/M94124+arUO3bj3sr+E3rePHs8jTVW1hvGanbd93Wsw5YbnvnJg1IvSuGuOE+FrEFpuPDmkj8ZbliM12/xaA7Rh4hsoXcjD9UpmkOLL2qnqLTrtGena1Dz7w27x4psdDAd82P8VdTo1xbGsQgV4M0yqL3n0E6jP254E0RUOT0p7dlqAhEUtR8IKNBGp7td+pSNM3wEVu86eudA2n/Ti22G3DIgEcwM5kSSl6dl1tgXy9+OSycAvLojaK/jX+UesX52bBsg4hGLWRZTCH8JvPfnwOFDRQvPvBgowSvQkYRoMYKWFHjBRmi/GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 101,
+            "total_tokens": 189,
+            "cost": 0.004744,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004744,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00404
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 97,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998578-19KzbOExhuJ0eSJc4hvk",
+        "object": "chat.completion",
+        "created": 1796998578,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "This is the cut rule, transitivity of deduction: from J ⊢ N and N ⊢ P, J ⊢ P follows. I'm also wondering whether \"we can infer\" might be non-monotonic, though in standard logic it isn't.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "This is the cut rule, transitivity of deduction: from J ⊢ N and N ⊢ P, J ⊢ P follows. I'm also wondering whether \"we can infer\" might be non-monotonic, though in standard logic it isn't.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSoAYKEAgUGAI4AUIIdGhpbmtpbmcSDMtnD1FeyLQQMA4aBhoMRXCGf+N1wdp5C/L3IjCYbx94murlZYQevP5VADDjO2YKsphLU1NN2Yi2nrAQrKRlH3Patsb06YuxLHshM5sqvQXi5Yvcicu75Gl1eCVoBupxZSlaG0eJQJBpyTJ2yA3A/wOc9irByIhzTKnIFQgIziiWCvVTBxiLU+wNFhO18pSTv28XksCd/eJ+kx76sPmXUkq8z2+6r+VkaW22LPI4QtUkWhlnHUVHwMxlE6VbEr/Vo5CzV6qFcHWXwk9lCKsMylGXUernboQ4Jd91U8p7DdhsVRiOG8R6eQi5A0IFuD+2zXyciLibr/6LBW2LdlggYfOk7mUeFHjSad/Th+WCj7rr4zEvCODbcuyIlKyNaUvD+i7MIttzniK5cKs5rGWqstRO7spMqZoeb8P944V/rHFXz/ahKU43WOGAvi5ZXwxlv8CZp86L+CpkxfQWvQP15VtJAx/cXRLhBzgulm7JE3raehscz60L74TyVbRXBPmzLVJzPTWxv4zrJpUFgXL8uytyvXpGj+A4FdpMGkYtsc4Tzb0UMolrnKSxf2IIs++ZYmN5ryr9vDJ38dMSjntcFNuZj+uE3w6iqa55SaXaqgA3qjo01VGakKQpDj7/c9piLfm1rIJd5cRUjB3JFgS89rApiwytk8ZUqFIn9wIF3BXDTlRU+lLVe+2rKOv6pvowrlWcZrtPeOJ57OTANo3FQ4yP/mvn/G2fHQrMDX5oEq2x8R6TfWnb84bJbzM1ygvpySkcN2sF68idpy08vudLqsCMyiY38pVqOxq/qKrixSEaFKHff3OdEk0VAMNeuijmbel25dso4mN7CCdRa0U5p6qDRmEpK/ATA+dv5SWDhJgvrrHA3qYDBdMn+Esnbz2ZDO1Br7t6eyw7KOQk2AP6EhnGp/VIJK8Qg8SUSpNFUod4+Emx1AZTVBYIeN8PhiI0yVzTJmr4ECqUEEGwn/vgXOxRDHjdQBHO7seXBs72sbljeLgBGVvqdKknL/9cymiV9AJ85ZkVruaxDg0E1hgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 87,
+            "total_tokens": 175,
+            "cost": 0.004184,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004184,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00348
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 83,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998581-QWoKgrDrjQJqZntHf3Ol",
+        "object": "chat.completion",
+        "created": 1796998581,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm noting that this is the cut rule, which is transitivity: from A ⊢ I and I ⊢ F, I can conclude A ⊢ F.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm noting that this is the cut rule, which is transitivity: from A ⊢ I and I ⊢ F, I can conclude A ⊢ F.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQStgUKEAgUGAI4AUIIdGhpbmtpbmcSDLTo1FTpEqJynyN6dxoM3bmVNPwuXM6qyAXzIjDStkIRUagiyPCwgBYoXwwIxAobOVeE5yOO5l+8fU/5iygHAhqqnOh/jErWh8+Zlboq0wRDZdqGVWQ+gI6LmmQNyXXrWXlHm/kaQx5PHB0l2DvCe4nixsMlWMAAsIc0VYJfC3FwVLOZ1co3Bp/+/orBkbIJvBlcBfOoQjM4nkvfFpdDAh48RJMdw9/A2J2ir2hYoX2kli5zN+dxzQu2FF5Oh31lKKNF0/8/Cv7Jiqxr71fl32wcCjBCWq8CROfg8ABOR9wf9IkycWAJQVAgiFhNXCIeBZ8tWm1EdXsbA9/sRpECKIPt9avcCEM6LgIYlClpTP4FTmt+rHgpZPPl5XvJqfYIgOK4msECfP72fCumGh9q8wLE7pM3iexrrYBXfXI7G31JgkCQ6Tv2l32+OMm6gWyrI0d2BOt3VQ1wTPGqUnYnTqwfYrdCszogszFrK7ppEzfIWjiZtdLBnIty5avwFYokValTedY702jx2L4irIExgULH83vnMEwoQVpLNUbv5VBeXZSHg1aYJcyK2k85h4N/yH/XDz/e9vBkaLnqFjGvjYrQvHzurcOKkdZM6/0GlqDB0YcNtS0GNaz+928z4/ctgQ+KkgOtos7gwbIgFL6PkvWwOrgx/4y+USqLebeInBhwsMPIWEbXqoyXKz0WY0sZOLHbzsdqueK/6gFayq4fRUecu5hEpEgbBk5AodgSd2BAKb5zKcguJlGwWN2DdaeFW4WHgkUG38LEENJcq0RTpRzUr5A9/58512KRRfoToyb1Ey4vehWagyYc3LOB5TDwe52pvMQvCgeP0Ox4GxPyROEQErECEqi5XqqrUCjPjQA0eDiqe6mRylUwF/uz8tByH7qrGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 50,
+            "total_tokens": 138,
+            "cost": 0.002704,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002704,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.002
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998584-5UFzkNmWjLlYk8STmuIS",
+        "object": "chat.completion",
+        "created": 1796998584,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "This is the cut rule, or transitivity: since B entails X and X entails L, B must entail L. That checks out.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "This is the cut rule, or transitivity: since B entails X and X entails L, B must entail L. That checks out.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS2QUKEAgUGAI4AUIIdGhpbmtpbmcSDPGsXENsp70HsyZAkxoMLD6kp/gRhQ+w75n1IjCjv9L5T2uvPOBhRiTX36hM0B3yI9WxzQGh4rc7osF73RMMvSHN1ctIJyQX67nIrigq9gSNq6Jgmpw+nuW4pgwKht/jVYd5gUN8xw5vYtWvGx5zns5cEkOI9Vmgoq2bEUFWZgkcBI13/TtrhGbi/OGOB1rPqMWyO2oVyaG7VWULAWIEsf2Ha8beWAvodI1wL+XiTDz6mm6yel3pQJjPf2tUF956+g+mSgEhzqynMXP1P2y37lEQ4hPFRk0QKgMe9/aoMqzB1zESvWRUSpMrbkMlMezvwb/sk99ksilT+D5jqqceBKdOe08Fy2uRJg5fiZBRBNjs2LTAkNvE8Hm6n1FOBBsjHUfQu6JeEHwhYGhAFhBaXJOTDlNwcjd2hsH0GdYk3aX74fsOUFsrhqEFWIvOIfijHwCbMTPBUuxSBKmrIBIr7+KB6aD1+hD1r/s7f7xnpKFjhHCAi5t0oEsrLQTPVsOx8XcwIIbb2UREYmyrIE+2pAcfy08D512vbOikyxZrb8wnMp+PmYaKqAU5XiFGdGvfSlOzh4eFK8auVteYIBFhiuHn+BZ6bUHTlW3iBBRrhsAVL8bAzmT0Nbrsjqs3kZGeUDmF0WVBE/YJv0PmNLH/6goG4zJIDA3w8nckYIFGOXgy6XpOFqjGI2pA0st2VMRv9/zpC5P8d2CtpPQfj0IyN4dAKvzhoqAjnsRxCPV2R6vmrLBmKO2mgKwxZatM79FNExYWGSfHm6MPo+M6KgaoCholcfuZIcU9rqpZB1ZwesBXlzvVA+jkb7aFqGNlw2csu4vxhjVNqMxngHvAaLTbjHB2b3Vsqq7yC4/qzbvcy7N8nxsqZ5k9p/3zufWh/hqrEIY38MsDwR2Pwm1lC1iuArMUjvuNW5Opy4bWwAnF9Yci/1R3ohoYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 48,
+            "total_tokens": 136,
+            "cost": 0.002624,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002624,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00192
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 44,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998587-iJkOpTmZ38fpYWhQQ5t6",
+        "object": "chat.completion",
+        "created": 1796998587,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the chain holds: if T entails J and J entails Q, then T entails Q. That's the transitivity (cut) property, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the chain holds: if T entails J and J entails Q, then T entails Q. That's the transitivity (cut) property, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS5AUKEAgUGAI4AUIIdGhpbmtpbmcSDIUXmfzKYzUrY3IdERoME/HlHWB7L3g9sBwlIjC/evjZmxygbU2tJRhFSkkgXWHmTXnsbMYK35xCeL2UhigvKsBzfcFuRIc/61txC3sqgQVPUXXezPAc1kqgNr/rP+BCMRiUNV9hLyw19ZZSOpm9AhEURKwrTmD/EohnkfdXQroZxknXH/HLp6plyxk2NNDqGmEg8FUVIOr23NM+NPWK/vkKzP4DMDpxBvMBOOL0gpZfdM14YpT9TacnXUqYa0xyd3ipa5Gxa9qWllKGMp3ncxR3djL2DVtophya0LVEmQZylqqnzlw107fKrK6rRIJ08+zWrNpwDsJzYKo4OeoMSwwkzeFGkMj/VIr+zE0zMqAIv3HQPKwpAiC/sShpxtbOGWeprz2axJ3jvtj9XpyryPz0ORifWPoc3OvkcPgGDrLPwLu8TpYQiM5BUTIOpcANPVADoEL1Mw7upYpGvxPrEuoobOjfke89SeIfoKzu9IPvFOo61b8Ts5txiuHHMy/oH+1xVpZHA4I+FoJAfP12ZPHxU+xZ2nsfzc42aCYuKKo+BF38raTUbTJfZcqQ8ngQrN6liCDvfSRnODuLrjyeYb5bOFa33EI588p24rM9GHhcQ9lar3dSnD+bqjddi2uJPwgT5+1enlNLur9tSX4MujHvLkyML0j2qGJiklt6XlQowIegoa46JNhx6eEFumMX7yvCDqaWBbOFKv2Y68eya/xx4/Fgx/Cd5INUH8RIXh3iPKLB45t7ycAvUpH2T8Ej6NVTEsHSgVMN3MM6QkQyLC2kWvPe8V/NrucZxw7FG7PCgr2Pp5DcP6nLbdmolqMGHoX6U7+L30HLOYIw9SX5TI5jeVu0/KDy99MvpiuJ/+edALwZrBcC5LRESyKfKdFya4MTA6cpVpUS2i25G+GCeom3mouhvMA7N6dPu/eshlAu3CbHxsovP93tu5T9VRpVCRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 90,
+            "completion_tokens": 52,
+            "total_tokens": 142,
+            "cost": 0.0028,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0028,
+                "upstream_inference_prompt_cost": 0.00072,
+                "upstream_inference_completions_cost": 0.00208
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 48,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998590-gB0szRybSAXR2Uwlm6iM",
+        "object": "chat.completion",
+        "created": 1796998590,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "This is a cut-style transitivity step: B gives E, and E gives X, so B gives X. That checks out, so the chain is valid.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "This is a cut-style transitivity step: B gives E, and E gives X, so B gives X. That checks out, so the chain is valid.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSvQUKEggUEAIYAjgBQgh0aGlua2luZxIMYMBwShyFPZtFikHQGgyuyUkeQu727BDs8UMiMOI8jFjG7TCD3RfCQkvUrWIKpaMNvYksChhfTCFvCQQ/6WzVJ4TFeVMEJrqK6WIsCyrYBMYK4iAapgxF9gKPBcUKkIBW4c3SE0jRICpy10HJxZVzGwPkdjQODqbGVtcR8Gz7WHfEK0elHKMN5khiLYyr+dfO6Ie6yWWrdND1kaG33GGij8AEBUCEROBWOr2XufznMV58qAPZmZErUvowKhMTCx+0cfVPYwvV6Ohnd9g9kgighhhskG78TiuVl8qlsDt6Q6T/KLbxbjVMKwcGl5M5hnhzV7IPRSoSqE7TAkZtqLfQQNGkhYOnqW7VB59xRjDHos3/dygd1ekgjk272USyIoq7npuDK5kpqyjq7o7GruEfZFwmkAmJvwXnChOfITZbO6jNV2tbvYpRz3jAi5VWbE8kQ1ENAyJ2RbOv0/8/b7a/qj6kZGgF7+A7HZRPRfsW2+X3I9P/HLCjnrTV2NE6uXD2dK6HBrIftW7h0CpErRVSMdxV4fFJ13z03GLUdEH3bNkerAM4jzQUc6/zaDh1ADn6VnHkdHHuSO0YITnTwaOCcK9ph6gVVj/qSfRIq+Xx+idyMJFNmS271ieMlaG50tmI6Cq3+0p20MPG2/Rm75Rp6AiKd99RVkWOqDIw9O4pQL44v9LkySF7DbGSHLhBosMvjT3qwJdzbIKpgaQuCcZSRZfBu9bHGzcxQO8Jz2BegKCtke5gKLqVrJVoYIcT/BNmCDi8YEy5ncVaHj86kvbmIQsjzQ1DvR0mP8pV8Tr6M/T2FhcOGJR18SmZzhN+TO2OdkvihYxCgE09IoVkRTURSY8rPdY12Aq+K49P8P1knJu+Lu3ri1htZLo858jx07uUvMLev0axLBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 113,
+            "total_tokens": 201,
+            "cost": 0.005224,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.005224,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00452
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 109,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998593-uQAdnJuYyivivsrrUdwO",
+        "object": "chat.completion",
+        "created": 1796998593,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether chaining two valid inferences, J to N and N to P, gives a valid inference from J to P. It does: this is transitivity of inference, which holds in classical logic, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether chaining two valid inferences, J to N and N to P, gives a valid inference from J to P. It does: this is transitivity of inference, which holds in classical logic, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS8AYKEAgUGAI4AUIIdGhpbmtpbmcSDLDosdk5cYYOi+ULYRoMhqCzjZLchar6SHemIjCNEniEbuTrBzrYhlcSts6aCh+ZO7xgXuwfaU17ZWaM9J3lX+SSf4lilrS61G3jGroqjQYCKQ9QP9XqbBOWNWjyHWuk8ehXBR1vjLueY4KqjXQ8g+ytnn+6nBGyyvyRT1B3slESdu7xLkDK7yq4SD1+tqzIVNzcDBzXMpr13sMEGsioDz5CisMx6q3mR9pXzeMofmydX/ucQj9PrSihpxAcHavmPm+Md9bO/zVAQFo0x9BJBH74+BVw4e83jCo4TqqDZQ+12B4/ZwMGom6aBEWoBHFhbHJdci/jSzWVQrP/i4Vgc14bvqw9QM+XV6YreSPPlFucTPWq653bWynDk4OA7KGtVdFbsNCBQPaZA9GG3wRgx3oopS8a3gIHT3xFDGferZNNgANfIEyK5IyVevwvfiObGqLMhqmC/AkYZSjPy3WOC2kClRUU8PtP/GI7B7h0jrJPICthuGZr/qyXTkcGuEVcsyHNc8PHHnZWB6Qcbi6PTrIAH+oWqBnTo7x+hJjO2CUuP92om0EJwmKrJcrBzvP9XCt+m7UCopufwAEws0QqeCGK+jHBrn6vr5jgD636dCA3l1gLcFcq7UtAreNcOITce1SeYzap7yn78Hd13X+5KOVJhn8WQefR31q3Ku+Vl5DFPpmFcvkrm/WpoZbgJHKrAX1JOAkMzwVYHtnAlVhUuRONOA/10f9C1HgjJFJzrwcf1uyoI+xkBvOimYrTa1DcudxneG+37Ey2JBJhmMuRUS7gjsAY0MoDx3x1nrwayIFwZ35P/kIFagNmoaWYoHyk4ATeYx6jayuGsqEsckTJG4mbrShLI1QY5QCkt8j5e67U6msyNpEPYddkTEhIwUNX4EJ71vdPSmIYzMX0hk91UzPtGUjCkpsjlOkonR1tsHVpx7GRh3WMiNzMAwhDQYc5DesCuLciI5/5KKfIu7l2r0Jx3FACfrsm4p6h2nMW6BwNouFDAt22SCsv0dPk9WzHA4EIt5srQNhfrvwt72yRPKwTAyQEu1Lluw+h4RFKDvGGJYvvKLPcDd6jAQXCNOjYvEkZzIflYeCdy0DC7an6IVCLUOuA36HT7GUtEhWT7wzqT1Uf+CFsN2EzFRYxGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 88,
+            "total_tokens": 161,
+            "cost": 0.004104,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004104,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00352
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 84,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998596-cZ4l9oQwQRYV0prEfxIg",
+        "object": "chat.completion",
+        "created": 1796998596,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether \"F, therefore X\" follows from the two inferences, which is just transitivity of entailment. In classical logic it does, and the question seems to be testing the difference between inference and conditional, but with arguments read as inferences, F gives M and M gives X, so the conclusion holds.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether \"F, therefore X\" follows from the two inferences, which is just transitivity of entailment. In classical logic it does, and the question seems to be testing the difference between inference and conditional, but with arguments read as inferences, F gives M and M gives X, so the conclusion holds.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSiQcKEggUEAIYAjgBQgh0aGlua2luZxIMToQpDsbPHLomsbLpGgypfhMbKOJLQzSjJ7ciMI6zzn911U8Wr0i2mIlOAZQk8VqsA2EdktbP52YGOSDWgvg6cQVhFObHokv7BmWslSqkBq/SQbYMXlOq3Bg8Z7skGASqcP5/egJ9gW+PY7bgvBQIGJmC05ezhpR0tv8LFJwHaHYIk68cAevJTLPSvnS9oX2N+h4fGwZzE1tUm5ikEKlYG31W14cSuX4JW6S+cJHPGU7AsK81Pc1cSkqdndUtwyD2f47yzT+v4F4p4mRCT4Eox/vCrjjMWZ7XDJhEmZhj/9KbIRQReA1p/9ELZDL8VJAMbOsOHX/XCVCHxNXxIkMYhqYs8o8zR5wbpgmu8wgpc/Xa41aNvVyDtDBQjWVtttHT7R3ZgPWn6MzvTGKHHDgfEuyvUOQl880OINmBD8gE/AuMXZnD9mGw98xoh7Cs/JOy0iKwMjH1iR2mtUAIEUPM79mQEGihp99imbZ4llL3INyCBpH6nLtwevdIJAiwZYDboPjf2B0ZehIjU81FIXGdHOtHm5VjA8wlNpjXcd2dhxQqvQtxjoCpnUp5UX5Oop2siO441bi1e/tx8I6uy8OrdXYH2F+uiXbgRUroIPZ238yZp5JgUPxuRZz2aQx/eiAiSBT07Qz3/lB/R/iTyvFRlfGAP0HWwPwXabKYFX1fcshxwdk+b5wGiOIFyncRYPtgEyv+oogB6vknArRWpDYcGnfA6U9AlA/S604rz3KKcIevUrcT8c00GKbvzyUrpINED9tXnyJhJt0KD2uBaoMddCuLEzOg0rHjKf5yud90psmCd901jVcF+pe8UzMywwDy6MZunVUPbXsBxrisLRgsfFaA05XEnWQORWfPnOf//AHuxEgzOs32gMSJCUKOZid2Vm0oHDrx8zoHAyBJQpdVhWltwflU2VSy8YE6GQZ1zVDLT0Tjh0wslcIL3kY92c5y2V9wGkdNZrzi3PWrZ92l37s9AZMUi34/idbnNbPwT4LhGEvHGfABPUYueXPUTzJv9xaaWuPkqYjGbjMPeiEZgF+g3rJtW1HSVU8FUCK8tjO1smh3TtqU3tS71vbzO+oq4WAT4uCS9kElLB31ODdHHZMgGEp1BCt7fJ6e2ekTePtMBaG6wmb+KGM4WINmN5lKHldrUO0Hez7SW6QF8SSZzInSQBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 152,
+            "total_tokens": 225,
+            "cost": 0.006664,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.006664,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00608
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 148,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998600-LwoHu2KF1rQ5ZGAM16Er",
+        "object": "chat.completion",
+        "created": 1796998600,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion \"A, therefore F\" follows from the two premises \"A, therefore I\" and \"I, therefore F\". This looks like transitivity of entailment, which holds in classical logic, though I'm briefly wondering whether a syllogistic trick is hiding in the A/I/F labels. It seems not, so the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion \"A, therefore F\" follows from the two premises \"A, therefore I\" and \"I, therefore F\". This looks like transitivity of entailment, which holds in classical logic, though I'm briefly wondering whether a syllogistic trick is hiding in the A/I/F labels. It seems not, so the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSyAcKEAgUGAI4AUIIdGhpbmtpbmcSDMlpmb4bFat2rnSsXxoMPnOGsB4qRmfip8xLIjBwd5SCbERewgjP9Bdw4YDlRH0TXBDzHdvTWim5MPQmKICFY7e5jvgcn+jaBl786/sq5QYoAyXqvYFtsOnshhoNDvuWDl2zkk/lpkeTO10ZExCIkTVSww9lpz27G2OT/fp9gwWo3zpUQtH1b1UHFhAzCkkz6U4pCejEci2/fy9cFlcsdU7JSWfk6GagIsoOwITQG2nUlffPTUNR5sAbscgH38OsWz/5D/4FpfKSrix0TJlpxdbLU5pxoJsHTP2uZ8GXfTLgvlFXpIe5xA5SH42fEMOMax+LH/Nv2kgl2n0+gyCqt+4P3cC8CfwdPi9vYMRwXHEb/niRZ7jNEOajjv1W8K+KZNQCOBgjyWrHSqbHM6tCiyhiwAJhEDvIRtnzQkWTZi947VqNpThMTzNqvhlPJehtWQDasYeqCiEeQ1vJD95b3tbu06N2sOuxsbSKSTMC9hWST7WJAo1fFNi6XvPg0d4Dr7ufZgV0wLLFS7NUgv7k20asbVYzoQMcRwRjoL//rw4zgfnHtXSRwncMsONNp5BpXvuy1VgcfncpmZlVwGT47FyU72acJQZA73AI++7BVVsLh0HwBhvp4NrCuN6WRnefO0vtX0+b+CF8AIHAGWz6G14/rnh9twWy71Yi+dYcTFkCLz2Zses1c8oWE9rZJkP38cdeS26jvVncJUb5ydCEL5U9kyQLAXQn2P+/yHvH0nHkI8NW5ebNxQEyS0qcs369CuHyn7X5ES6SKc3HLCzGYZCNOhW8stUq10vEokb2INfmDX7e6Yt38pqxGTn19cswt16GDRyiOoOIsLLbue33CjJ7Mjlg70k69piAzmVtdP2G+8ePzbAWPfjl30XBZvfBtWo3uKJGcmHBhyNFWL1FtMK2I+zDLPZwIxk6vJSIvi1nU9W8jBfhe9xvW0rSls94FHj7o6oKzYGW+2Hn5ICcfKEe9S2eUA3aCo+ygnM0JMjzQ63oNola2P/HMevouuBP/gwAS0sBQ/DWAIXlvXoRso4GG9kfulzI22W6nCiJcBGfhvhaVFizShqLpzwTgvi7urBmZ/ehx/wMH81NEJPwHc22tIKLqENHmGpaPVssrldajCnsK2ou6ttS22KQzCXc49ZXI9gyKk7sIegAESP1MpLgcnrB56h8XLcpE6YswBUQ7ozwxt27Har9asNPFB0RHOPqJqaYCGX/vNabiov0+fb9fYKtxujD3+OTOROyoDTNxWpqhBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 144,
+            "total_tokens": 217,
+            "cost": 0.006344,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.006344,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00576
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 140,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998604-bPrw2eRkt2fSyLCRmJbw",
+        "object": "chat.completion",
+        "created": 1796998604,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether chaining two valid inferences, E to R and R to N, gives E to N. That's transitivity of entailment, the cut rule, which holds in classical logic, so the answer is yes. I'm also considering whether meta-inference could complicate this, but in standard logic it doesn't.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether chaining two valid inferences, E to R and R to N, gives E to N. That's transitivity of entailment, the cut rule, which holds in classical logic, so the answer is yes. I'm also considering whether meta-inference could complicate this, but in standard logic it doesn't.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS0QcKEAgUGAI4AUIIdGhpbmtpbmcSDEuWVJi7XOQFVz/h3hoM6lEWLlZONMsy8zTjIjCRBixaoGpvIMloMh3T7nIzDnwe5ab/mWUVeRUQm1+bSkX5bQ0Xg8g5P8v+iaFg/mgq7gb0v0QYGY9wL7pz3cdJspnQhtlPk+anNza5YxsCXPunnSHC6DpGVIuu3IgiBLa3XJNW/hF1BaRCPj6A+b6M6pUb9WAeoBzypvYMVj3ZQ6lX82kAlIIhPL288+HOc/TEjxkmY2vjbCVDhjV27QRSVFuYlWV8xPs3QVeb54C1VZevq1j8uIIvfT2l160/YZyurNQQzMEKy4KpdYn8vM3oQ4Ta2iAtGWNlFXRUi9MqHnRihuqYhiOkziaMnzCEODw8RsV5BuhIRqjxWHYdAQHAzrBr5C1sM9v6vCzV8u53o73Tldy91TzX0xdiFmN0BjZhMOJCcb+lgccd1eruAMszDTUxcb4lcjEZUVBBY4ucBPKybq8zJk39qfJcjA/PL4+UwO+xS+U2nugloYbwGdnPhwtuC10eUo3q1J12vJTOCOKDGl7zr4GcAi7M4NUEuuf1Ili2DeZG4UTDwAbN3+R6bGTcboQtJs2ChnAMbdFOeHBL34+XkQCB9Z7LQCF/EnTEKG2fw67/lftYY9yIe2pOQwkzviroeDAXxLkZ5NajB0IsbnUxc9T0Hnh3A9qxAohSHFYLKHoNumuMy6+rloDV8FPz2nUis35bvSW68RTovFXWZtzD2Yj7VGSbnBuchPbUhCVIRgu7vwbtZ+Hho2tA/YTxZPQa+J7tdbiZO0ACC79YnBuZ798w/EzvHSFUOFAw9Wq/HzTlHdr+51Xv4NjvaxOv/47BD57347EMwB5mnPLVMAoMmZW4Cf9OVbQjYeKYz65EeEHWm4VEyKng+dP5Ba8NN61mu0znwfEOXeMMuxKzETffVz3c6ld9ggJGFlwVoUMUqxSGWzYNliuHJ9jcYr1lmYrXqXqELY2JUqsv8/9C3QqCVqDC0nRCoqFBjs0mkKG9avhC0VME8BDj3yAqn2dWEklcrrnLQBqo/MTcZPyaH8ignv5g3vPgUCFw1sHDpNtUca0I2UsAbsW6XAbqPH8+MHtEzvhQcwjEHTP3bT6T4qPUI5z1/TnlFbsRFUy6CDJnysXuxNlBnKhsrxtK6LtOAy9SbKqrgHLvCOiAnBBgpflE8InAkFtpQxoMEhJ74o9psUyJef/hLMvP2L24w9ZJxwe/mUYtXWmUh/H4NCwce+tjkqwyLwrugDgtwK2Wn4hLCl/btU3ReokB03tw1xgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 119,
+            "total_tokens": 192,
+            "cost": 0.005344,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.005344,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00476
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 115,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998608-7uS7mWIB2DL69fSFG8HF",
+        "object": "chat.completion",
+        "created": 1796998608,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows by transitivity: if \"B, therefore X\" and \"X, therefore L\" are both valid, then \"B, therefore L\" should be too. If both inferences are entailments, the answer is yes.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows by transitivity: if \"B, therefore X\" and \"X, therefore L\" are both valid, then \"B, therefore L\" should be too. If both inferences are entailments, the answer is yes.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSrwYKEAgUGAI4AUIIdGhpbmtpbmcSDJcowBXUeSFnqBXmKxoMoATmiJoCb24IGTqDIjC7AscBxw4wgJ0tmKMpQqml71TS11AIjRX7666faZHc0y/KeIaqx6ZxgJh4iwdcjLUqzAWoCuMNUPtda30Q6hcghWs4m1pKjZdhxT7QDmYYrdorwhsXHmsvJ1A1vN5aok3YJ4Tthwi/C/L99ECTAMzetwIKmn7l5r7JseODTzpx3x6Gpro71P8YfYlV4R3iEtESONNo1R6oWg37pB/iKqtRrLgqG+YtSrFMRvfW9Q6OV634zZJghhSxwMnUoMauwh5jYY8R0wpR7P8UK5PZBSD4r4PDlRKCmwwtJ6HtZpCB3wQ0MZHS1pjMVSSD+ph26Km59v7pDKRZM/T5Qq1S4+9ECf7yY09PNDLoZTOdiSuEdm4sL5qZNPoFDrOZbqGbWCzMlo98hVyCBZkfGiHwnJxsL8SL9Le4s8JLeiHrtTWnTIdz8r3PYz2f6dVmyEijNli3mJZPGpDZrtkRFRlPStHNiA4FMthUgCfDjNmODn7SrCvUI9ansWWuBNQXLQpAWZ+1Zc1KuoDSbzkSucmJn25l+cFogf4qLHIBvPudIM1dRD1b6QTLywH9QYno3kNiR7vKpDrKhaRzZZpVlCbETNm+e1RyTi7wH537vH4VIQT3KwklREG+q5sPFK4SRKDnFYJSyZ2lAEOp4ssKIg6qYedQ+b/DRIfJLaVkgHG7+tXkN96i7Pc2S2o8SkVdzHM0rTzredVjoRvvxSuoSc3lvs/zilXRdv34CImU6BHlDvCjnpSQjlFIqNuHU0PrfhlyJXlRwowpUzpImHTkaEROqzxOdyOLIBr5wYRBnk4ZaMjUHPggE5c0fWYXnoEY3owmSZwDYoKRH9SooYRWX7c0Ld1VrIAyR5BwvXbd6jO2lCEYhJyACB+MPNj3fHpYhjJFDoBmuvdZiMzR+/r2Omt20PUN03N+DnPRxB4Vnx1cwuk1GyjVMOUGNJt6uFq8CSbckg4kiHcnWnKleVOqeHHhctEbINap821n/b0qV3nvFlKCJVOdgMB5gJMdUt73pavdpBgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 77,
+            "total_tokens": 150,
+            "cost": 0.003664,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.003664,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00308
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 73,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998612-Bwfi0S9XmCB74vzSw8hh",
+        "object": "chat.completion",
+        "created": 1796998612,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion 'B, therefore Z' follows from two chained inferences, 'B, therefore F' and 'F, therefore Z'. It looks like the transitivity (cut) pattern, so I think it does, as long as both inferences are valid.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion 'B, therefore Z' follows from two chained inferences, 'B, therefore F' and 'F, therefore Z'. It looks like the transitivity (cut) pattern, so I think it does, as long as both inferences are valid.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSggcKEAgUGAI4AUIIdGhpbmtpbmcSDIo5To4PBjR5Zj/ncBoMvm8ZebLpiBvroy7tIjCHnB150KteKtZ3saXDushZhxFMsb22h/ji4uyXH6M5VBCqO/Md4fAELp1Jh4iSLgEqnwb80/nj++nMo9DrSyAjKbn5XMlBR4OkQECONEoXrNzplUBSzUr3XFn0IJ66qaaK767gY3At2pfAttbXf+J9/akiEoFaSc7kx1pcnb+yxU+fIsGiBzgSqIL41W/8gw/1nKCAz+Em09LwNSsh6t1PU4U0E77QqjQ+tfK2EginQKc0TDf739uO9vDLdqJYGV1eMoQCJAW3mZJfts9k+XAe2wOICiC4RLgIAvuicdQoklQVHY9AzBKFLITqzbLNDHjLkUTAQtQiYYlJl2iWg7eCG5WaatgA8ayAaNngkfjqxJQuH8psdN0REMAwT5W97MftykD6E/6YHuyuAhGpko9bHE6VPSaPcOnQblAU2MVzsT6YYnkHbaNsRJj+eksQU6g8mE2N/LejKfVZcX28vUXp9VmndmnmJB6oMJR+aTnfOq+zQYucs1cK27K/u8jOF7OUr0SWVwwjd5ulnnywtUitMKaOBhZrmGQ0NrbpNm8SnDjMMOhCdgP5XHLFrhr2sTEoxHdRwIrCgz5vvREO2C8voOQYIbD4SFZCXanDSrBANo63/A+Jdcpc2y3FuPKlgbTODF4LbpK7Gbt96Qn7HlBrWPEDRqTUSgtEBTbVfH5kUH+epGGrIgpuraVd9e8GzD8mKWKR7/ofTr5GNZsNxDLtDHd+CLvMQuK43nlkTp7sydkzOV8jSeFatwq7vdbd7qq1PilNdLwMejUqmf0x7pSQuxeOE6Jq5x610pFd97OOF/fi8cj3mJBe8QaDyFVZP0NUaD5Q8Qix7Q2+K/FVLi5JW1xcma0m6CFznq5bS6nwyLFL+X25RjhOTW2x4000ECD05LYSv6EEbXRhvY8LyuffUtu9NncnPh5hFykj7t/BZdXxrMifG+caE0l+TiRU64c5Ot9fjk0eKibrYfPeEyeMc2gLASgt/4vW8NjQlaGhL9ta5nbIE4L2/UfsbBsqURHU3nkOwHzxBY47z6QvxFyKEQKgEt6L/fA8zYth+c1dJuyj7Ap8CVgkVeIO7ZfXQAO15hVsJj/0OLPhUQGWCQvEurBDGCqyN5NKzQhfyr9yV9xlGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 75,
+            "completion_tokens": 103,
+            "total_tokens": 178,
+            "cost": 0.00472,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00472,
+                "upstream_inference_prompt_cost": 0.0006,
+                "upstream_inference_completions_cost": 0.00412
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 99,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998615-tk9L4LhmRiYxPzbR1N52",
+        "object": "chat.completion",
+        "created": 1796998615,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether chaining two valid inferences, T to J and J to Q, gives T to Q, which is transitivity of entailment, and it holds. I'm also looking for a catch in how the inferences are stated, but if both are valid then the chained one is too.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether chaining two valid inferences, T to J and J to Q, gives T to Q, which is transitivity of entailment, and it holds. I'm also looking for a catch in how the inferences are stated, but if both are valid then the chained one is too.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSmwcKEAgUGAI4AUIIdGhpbmtpbmcSDGvyLK12k+xUD7vD7hoMJX0fSKafkzS+RRXDIjCSdaekpZqPXiZcyl75LznMvSMt4DDt++i6Tc9DwRQDtDR7V/kXlBjne8qt5W7SL5QquAZGo7/yLw7qo480mSVJYaUK20IHGPY4mx6fNaJ3bUSaYqSGKChxJBOC350+vl9FocprmniQz7WdHn940MEWLCbOCk5tLjzR7B/8LXJiFDdDasL9oXnB+CYUj7O/c2e/DL4pCBCNS3/mt38ixWQc+FIgmELTl9EOjYUfLyXr7WWrBkap8TEIbhT6hxeTvOV4axyxNXujhEcpb+XCIuasSIDubondzuxLcNQU+pK9S5VYABG+9y1VfOewucoWtjH/WATfAbOYN71TSh4by8XNuRyy/rrp8+WOCJHhigZn8E+CK3L2K8duYCzeJZHRigidgd7/sw9wQlhzHoI+9eWIYrc9n1snPjFKKI3+ekYdh1+++k9ZjGDyc5F//3zeCgvURATENs/FGknYPOdfcVF/f6whINf1mWNg3ne4UNbs+1VC9nM8HnW/uVi8xBPYEve9vMeAfj0oLCzl66holrrw2LVEf1q2yzZ1M8XbU98P3avfvyTQl686k1O1hRwZVvVXOnVMBtI2rlibgQs1gj+FBXTcM8kjrEHK0nrSge2mGpj8PTSskjpAxNNGHwCA78kXIK30C5xT9CthvRn1NdEySPC0ljeQjIQ6T+jKzeJFD79cuDNtlilugA3dm6Eawb4s4y8laFs2C6NIgcORaqVVKw1Yne6GKFcm8RQ5nc/J67rhKSp7VJApETu3cgXmnKoaxS522xR5/8qauuIy0VOuVmbNwk2j8vtrHMEWowT+2a8yiSc1MDAUN1al/qSagSvlMpLynVjFm6YqDrief7Qxx5Ms6lU+jyozs4hH5D4/70l5wKdkqRTFQ43Ww7UZoHtPlCWOy6nXHVVjhvfBT7Hcix6j5436i1Vv9AVUtNS2A9fTMKR3FNHGnKvV2cMsmu6vryDe8HpyLB9TIQEpBb7DiaAMmxfuleuuL2j4hdrhDcy4YNYtRnZEUlR3+lTo7wjEe+FOsJPS9SzFW1Z/G5Oa1jMqySfiAUsnAH3mxqmGF6GLmZW4KrRKl/cgvfSejmmF6Cwk0FQOL8ytMQAm4gQAk+DoMBKbFfBXz4uvGfrBtB6OWw7DJB07Rtjjk3027oc3DxuzvPQuGwrCuhgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 75,
+            "completion_tokens": 111,
+            "total_tokens": 186,
+            "cost": 0.00504,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00504,
+                "upstream_inference_prompt_cost": 0.0006,
+                "upstream_inference_completions_cost": 0.00444
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 107,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998619-wXeuHDmLqiuiVwCzwXsR",
+        "object": "chat.completion",
+        "created": 1796998619,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether chaining the two inferences gives 'K, therefore D'. It's a transitivity-of-inference (cut) question, and my initial lean is yes. Treating valid inferences as entailments, K entails V and V entails D, so K entails D.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether chaining the two inferences gives 'K, therefore D'. It's a transitivity-of-inference (cut) question, and my initial lean is yes. Treating valid inferences as entailments, K entails V and V entails D, so K entails D.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSgAcKEAgUGAI4AUIIdGhpbmtpbmcSDIPikXgEelv5xjbe2RoMcYWKgPlp/Dvmg0wuIjDtPxBbzppMo2h/NS3VrFfI1By+lfSTokuOnzLHM7JbwkK4t+72Cb1lsTqJxKGUPPsqnQZDUgUEQ1KXvQwKHp7Vt7CAsmKVesx7NCPcTmg8uOkNaNZnsv7luaUxfPEL7turc+04j2wYMXhAtjRIBMSvk5aZs3tXfL2OEXtNd7d8CpQqQ/NA4ybBXeQndaPGTBoTok/UTkvgDlTVHRK648NbrKEm43FwsJLD+ox8deRq6U3Y7p/IZXHLNLnAP8AsTtMh97zTdtWpeaFcgKuXyMgiYckknzlzC/ijgJJK9HAwAtf6A63HFlGa39W1Enmam+u1DlhXUkRWVDjLUjm47fuWyepwPCczsWN2Fc1Gy0dh51soO8QVUKzm336D6QlQAmPdvCTIBOkvW3JU06SdQE895QVklaD740TJGtIL5KtaMaToJKGX0aGvMTquRDM2f9Ai41SZCB6qnap5hAsIcXKjICiyDXbo7X7Tr7DezyaVRGfeasndOdNw2Z9DsjfDPnUxN2zpbSA8h9MwXVQrEiJJXvUyl8Er6kdZ5A/wR20RBdpwh4b19IrBZBzqG567xKBHeATEthJrWRMm2BAZUHk1zhntqLUngcdVVXZ821za/4tzimVNLyOPc6r06UndNtLj5czz7oSpGZgFgKSBqLrTXwxWOHXckrBRUlXyoJKdQ7J3qYLvtBF96GaEIkolDaO3I1ZqqYVaarcGGp4+rG4lCvpN1SWbG/prUPdAiLnylKTWygx8Rqyskiwx8Bn15bFpmi41zNPTVa/VI/5gpooHZkBVPFh5+bcmRVoeOGOXJjzjtoTz3HJdRd/UoV1bS/4XNgOf1feEDAXgBbebWV5bEJPt0w8xgAtWGFfOOsKtETd1QJg1Lxhgb+CNXf0aTwneV0uZqYSU/7LL3hqZ62ireDVziBaUMJ3ynLscYv3GNSqifOpEGfuuoixiC3UBB2WhEqgFDEQHDxX/e7YdsjSJ2n/pa3FupITUwGTsaaRVh8+CGqgHhY6RIYA71NHYfSCsTXMgqeq5WdqsIrnIJuI0VhlzpDYpt3+0DE4fOGth7A/4waLyrtZwfm+NoHJbtN/P4sW9Ho4axS1sT6Qz9lJU3DNxTUbt+qdMWh5/W17rdRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 104,
+            "total_tokens": 177,
+            "cost": 0.004744,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004744,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00416
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 100,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998622-sT3Nq2kLHZhlcPs4M0ma",
+        "object": "chat.completion",
+        "created": 1796998622,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether chaining the two inferences, B to E and then E to X, gives B to X. That's transitivity of entailment, so it holds, and I think there's no catch here.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether chaining the two inferences, B to E and then E to X, gives B to X. That's transitivity of entailment, so it holds, and I think there's no catch here.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS9AYKEAgUGAI4AUIIdGhpbmtpbmcSDJVAtkAb/KFZXfjQXhoMrpxWXcGA+Jyx7JBAIjAVr1l6eqxRF75P8LVeXStd/6nx+73XD0o5XbNh8/2wDZqSxTY7D0SETZvhqc7nzYQqkQZCfniMEbNQwMi9BNJEsLB80G9dbI4NmTLQZ5PrL5KDCGXE9k88MqNlz40gEcUx/6GGb1mg5XQKWP/OyZq1LMiqPfjVlG8wg4EErLg5SEiUj8D5WhrMKCuh3/EcVvFhdWNHoFka3RHHYhyQEXMWyuFdtZt0eKzqWc1cJLsHEDszelWwh6qemlS41qCR/UsrdXiTDfRHoxl6JszznDQUt4l3nCmGbH33brecAhU8ZGliide4nUjX2DKkdYAsjU96VMIhWZf72jowrfn42pTjiNTCXQ8VPRQrGEJwX+e8MdpATbTrTs2o5FILTl3uSwFovIVHrAgpmwf+E4Blk5iYoQWRzdgG/WQLAKk8SAIPf0eSe+GiKI4r3LsXUxu0HbsLH2kqaSta40r/rse7VzsLWJ2zHh0fF4yVGIzR+91/ZsvUS5EEhFsFno6X589R50l44JjggOLSGqWYjaEPOTi5eheNOceCE6TMhs/GuZ5f4FlNGwiEduwznFzXjhvll7Uv1bSwtaSG0NtVphVn7gPVprA4KvzXTCvVLAR2Nqf74nR3NV+h5L82IX7JVGHtZBqkCr7n1jhfV81X5NGR6CIzJgjcWkxYD2XErnm68RjZr/gApubP8V7xGGx5fM4QQwq9e0K8h+vts/L86RqIX1iqv0ZRJpBPLDIfbxBgRU36f+6QnWM2GQlpFTz1ruV0ZRBOaWM4UmtdRT2mYIQrava5mgafbJM7w6vghgeR4oIeEbKmHMeUbIxc1xkwY2Sn/opzXHZWcdUg//+DSiaHeMXpron0HyZHCKD6xY7xYu39yckJmx/9pnYKpwuCQEeQnZQFzNoZgyMrNcgQTVHo/hKdFd6nw0dSXg7YY8SxYMvu0rykuXgWmhXqIdhiYSNBNwtRmvDDgVcMdMIGVllrjR0varU1tCShruDnZo0c+925czi4Ft34ZXhQr2LYwJpG6du7w/k9tts7mNgVQ7pc+FQkzEVdtg9caINAiXaX8nCTO8C/UMVWlpFNFkuLoTwdbpA0SIj/zOiSpcj/l3B/AAK86Ii9zRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 103,
+            "total_tokens": 176,
+            "cost": 0.004704,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.004704,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00412
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 99,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796998626-IERE61c670mC3L1GRnzl",
+        "object": "chat.completion",
+        "created": 1796998626,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether \"B, therefore D\" follows from the two chained inferences. It's transitivity of inference, which holds in classical logic, though defeasible inferences could break it. I'm also wondering whether the question is really about nonmonotonic reasoning.\n\nSo the answer comes down to yes, since the short \"yes\" settles it.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether \"B, therefore D\" follows from the two chained inferences. It's transitivity of inference, which holds in classical logic, though defeasible inferences could break it. I'm also wondering whether the question is really about nonmonotonic reasoning.\n\nSo the answer comes down to yes, since the short \"yes\" settles it.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSmAgKEAgUGAI4AUIIdGhpbmtpbmcSDLjDHErodmIkNyujFhoMgyUMXwGTfgSZgSBqIjBto+pYwKLfeBYr/9ZOaRZa3tBCRyvo46qmThIX/zfDhdVJv04FbWOsEufNXDsMIR4qtQc3+6+cCidvnd/GhZ5VuoLPhbNUCjVmuwy6zfme0d/3HD5u9WYNO2WuZNkRJu/UdBeM9UxlMXEBV/wc/6Sldon94tNhXwJnveNN9vSWRQbckSFbTXU6doY4NIYZw6+/HfLf5GVeHvHRBKXyHU43chFr85vH7r+NnCUnu5EJ3PF6Yhn0UqAjitUiWBQqq2N9VEzeD6d3hORY5K/7IBtKHEFBmkaUkIplxHw5mnUus7sccuM9s/SctGV0klnEYik7Y4gyXb635L4dVDIxZauPvScsJzZoQ9W7sCREuDukIr5BlKbq1eOrlu+kqwp/Pl0acu2LftwI05Ea6ffqwg9t1IjJlLC35zhGJ0FAi59kD7bUChzge8bq6uLjFXdMM6Iqi+dupKjz4OMNV29NHOCEx0uPrSKgr9Adu//ZQ2hpv9RN131sU2e1WIohAFu87ovh1PSsI/TE4CZiFfx7Waf5B/6r7hsdzwjwBaFO+pKuJ9k0YIKzTRjYglsu0HvE8q/8e7WVHXlT7WZgz+XFupHYMgLi+8Ur2hQNnWMOesInXyuaGI+7sVGTHaMcj1us4fxnIX75qa+MHcVouqPoz9M1FBT/f+JL9vi2ESMXa8iyK4g5Wtr3QEnBIQSumQZtI2jYeH82Umn7Y28uoMNe4qHvymeVN1ZK+ZhnPIk6WKnECh0FCMuR/tYVzNND1cLMU2WaldyojGU3Dkrt6EYQ7B+5dw3kwIW0O6xhBY14I4l7GktFNJPTfJ/9uUAgZAAlj49mKQ5hlUYfa7mfykuTJyNf6L4oZe3McRI5zVX6byzEfRfUKf0zgp69sDdAogMw0ZcmnSWjBZM3xLK2BTKyl5eG2YFI/wcWbIy+NFN1pQM1WHMiN0m55nV2H0ZHjRwoDnTIS4WcDI4LM9TPUZz8xPw08lBXFm8Xs7PGsE+jQOjmKYnIZ1l46liBjbEY/sIyybBkhgx/lZEQnPbqpdYA5FXHWnbr9ph2Ni/Wvl5axJKwyo+xSK8u3sWn3M3TfG6j/jFxXLNeEFZKlu3zC2EPRRVNhh2Yyh8jK0qdvQlnFtHwmgrXO3AFc/tPp5xxfVRXyKnUwKxExqJ71zxm+ro9ZA5xW+ttOUCfPeAE5kFiGChpmJIt0t8Dd4wMSGYWQNrXeEfAKQMekeHFOUm3BoFN6A/5NBwhmi/6wrlVh04K5X/7wU4rWvMyEBRvfFOyRjSSCRebYPRKhTJ5NPdDOkuvjqHtzUh3CyoC+kuiDN8n236mioHynezMS7LTGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 158,
+            "total_tokens": 231,
+            "cost": 0.006904,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.006904,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00632
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 154,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    }
+]

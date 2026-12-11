@@ -1,0 +1,2162 @@
+[
+    {
+        "id": "gen-1796927831-gdfPvmselbTqxqnG07B1",
+        "object": "chat.completion",
+        "created": 1796927831,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "Yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. We need determine if propositional logic: If J then N, If N then P, thus if J then P. Hypothetical syllogism. Yes. Final only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. We need determine if propositional logic: If J then N, If N then P, thus if J then P. Hypothetical syllogism. Yes. Final only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 47,
+            "total_tokens": 112,
+            "cost": 1.915e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.915e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 9.4e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 47,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927832-jjc3LytLfjYzHLlDbfuO",
+        "object": "chat.completion",
+        "created": 1796927832,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "Yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. \"If A, I. If I, F. Thus, does it follow that if A, F?\" This is hypothetical syllogism: A -> I, I -> F entails A -> F. Yes. Need answer only yes or no and nothing else. Final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. \"If A, I. If I, F. Thus, does it follow that if A, F?\" This is hypothetical syllogism: A -> I, I -> F entails A -> F. Yes. Need answer only yes or no and nothing else. Final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 68,
+            "total_tokens": 133,
+            "cost": 2.335e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.335e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.36e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 68,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927833-blemfRka9UCSDMEeYhRv",
+        "object": "chat.completion",
+        "created": 1796927833,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse. Statement: \"If B, X. If X, L. Thus, does it follow that if B, L?\" This is hypothetical syllogism: B -> X, X -> L, therefore B -> L. Yes. Need answer only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse. Statement: \"If B, X. If X, L. Thus, does it follow that if B, L?\" This is hypothetical syllogism: B -> X, X -> L, therefore B -> L. Yes. Need answer only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 65,
+            "total_tokens": 130,
+            "cost": 2.275e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.275e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.3e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 65,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927834-Ewij77h1FItINd8vZvOl",
+        "object": "chat.completion",
+        "created": 1796927834,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "Yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse logic: \"If T, J. If J, Q. Thus, does it follow that if T, Q?\" This is hypothetical syllogism. Yes. Need final only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse logic: \"If T, J. If J, Q. Thus, does it follow that if T, Q?\" This is hypothetical syllogism. Yes. Need final only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 51,
+            "total_tokens": 116,
+            "cost": 1.995e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.995e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.02e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 51,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927835-hTaEXIxBlBMRxm6ShF19",
+        "object": "chat.completion",
+        "created": 1796927835,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse. \"If B, E. If E, X. Thus, does it follow that if B, X?\" This is hypothetical syllogism / transitivity. Yes. Must answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse. \"If B, E. If E, X. Thus, does it follow that if B, X?\" This is hypothetical syllogism / transitivity. Yes. Must answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 54,
+            "total_tokens": 119,
+            "cost": 2.055e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.055e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.08e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 54,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927836-yreMmenH0EVQ3Rj10i8U",
+        "object": "chat.completion",
+        "created": 1796927836,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine logical entailment. Statement: \"N, if J. P, if N. Thus, does it follow that P, if J?\" Need parse. \"N, if J\" means if J then N. \"P, if N\" means if N then P. Therefore does it follow that P, if J? That is if J then P. Yes hypothetical syllogism. Answer yes. Need only yes or no. \n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine logical entailment. Statement: \"N, if J. P, if N. Thus, does it follow that P, if J?\" Need parse. \"N, if J\" means if J then N. \"P, if N\" means if N then P. Therefore does it follow that P, if J? That is if J then P. Yes hypothetical syllogism. Answer yes. Need only yes or no. \n",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 100,
+            "total_tokens": 165,
+            "cost": 2.975e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.975e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 2e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 100,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927838-zFZRxUmSjYV5Llk6raGR",
+        "object": "chat.completion",
+        "created": 1796927838,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse logic. User asks: \"I, if A. F, if I. Thus, does it follow that F, if A?\" Need determine if hypothetical syllogism? Statements: I, if A. Means if A then I. F, if I. Means if I then F. Therefore F, if A. Means if A then F. Yes follows. Need answer only yes or no. final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse logic. User asks: \"I, if A. F, if I. Thus, does it follow that F, if A?\" Need determine if hypothetical syllogism? Statements: I, if A. Means if A then I. F, if I. Means if I then F. Therefore F, if A. Means if A then F. Yes follows. Need answer only yes or no. final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 96,
+            "total_tokens": 161,
+            "cost": 2.895e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.895e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.92e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 96,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927839-Hn7qXw0VUSHzqhnWzMOM",
+        "object": "chat.completion",
+        "created": 1796927839,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need parse. \"X, if B. L, if X. Thus, does it follow that L, if B?\" This is hypothetical syllogism? \"X if B\" means B -> X. \"L if X\" means X -> L. Therefore B -> L, i.e., L if B. Yes. Need answer only yes/no nothing else.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need parse. \"X, if B. L, if X. Thus, does it follow that L, if B?\" This is hypothetical syllogism? \"X if B\" means B -> X. \"L if X\" means X -> L. Therefore B -> L, i.e., L if B. Yes. Need answer only yes/no nothing else.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 84,
+            "total_tokens": 149,
+            "cost": 2.655e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.655e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.68e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 84,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927841-HISeL7f4OSBVSYw9yZR0",
+        "object": "chat.completion",
+        "created": 1796927841,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse logic. \"J, if T. Q, if J. Thus, does it follow that Q, if T?\" This is hypothetical syllogism? \"J if T\" means T -> J. \"Q if J\" means J -> Q. Therefore Q if T means T -> Q. Yes, follows by transitivity. Need answer only yes or no. Final only.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse logic. \"J, if T. Q, if J. Thus, does it follow that Q, if T?\" This is hypothetical syllogism? \"J if T\" means T -> J. \"Q if J\" means J -> Q. Therefore Q if T means T -> Q. Yes, follows by transitivity. Need answer only yes or no. Final only.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 89,
+            "total_tokens": 154,
+            "cost": 2.755e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.755e-05,
+                "upstream_inference_prompt_cost": 9.75e-06,
+                "upstream_inference_completions_cost": 1.78e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 89,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927842-fr3Txi9seKwpongUKekP",
+        "object": "chat.completion",
+        "created": 1796927842,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "DeepInfra",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. This is a logic question. Statement: \"E, if B. X, if E. Thus, does it follow that X, if B?\" Need determine entailment. Natural language conditionals: \"E if B\" means B -> E. \"X if E\" means E -> X. Therefore B -> E -> X, so B -> X. \"X if B\" means B -> X. Yes. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. This is a logic question. Statement: \"E, if B. X, if E. Thus, does it follow that X, if B?\" Need determine entailment. Natural language conditionals: \"E if B\" means B -> E. \"X if E\" means E -> X. Therefore B -> E -> X, so B -> X. \"X if B\" means B -> X. Yes. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 65,
+            "completion_tokens": 103,
+            "total_tokens": 168,
+            "cost": 5.236e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 5.236e-05,
+                "upstream_inference_prompt_cost": 9.1e-06,
+                "upstream_inference_completions_cost": 4.326e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 100,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927843-flNxtJCnKmD0EcUTYWz8",
+        "object": "chat.completion",
+        "created": 1796927843,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need evaluate argument: If J then N. If N then P. Thus if J then P. This is hypothetical syllogism, valid. So yes. Must answer only yes/no. Final.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need evaluate argument: If J then N. If N then P. Thus if J then P. This is hypothetical syllogism, valid. So yes. Must answer only yes/no. Final.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 49,
+            "total_tokens": 117,
+            "cost": 2e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 9.8e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 49,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927844-GTNTyUznGsUdbIUFkwwT",
+        "object": "chat.completion",
+        "created": 1796927844,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine logical validity: F->M, M->X entails F->X by hypothetical syllogism. yes. Must answer only yes or no. final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine logical validity: F->M, M->X entails F->X by hypothetical syllogism. yes. Must answer only yes or no. final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 44,
+            "total_tokens": 112,
+            "cost": 1.9e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.9e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 8.8e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 44,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927845-RDxZEAm2L7DwhbAJxYg0",
+        "object": "chat.completion",
+        "created": 1796927845,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need obey \"Answer only with 'yes' or 'no' and nothing else.\" We need evaluate hypothetical syllogism: If A then I. If I then F. Thus if A then F. Yes. Need only yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need obey \"Answer only with 'yes' or 'no' and nothing else.\" We need evaluate hypothetical syllogism: If A then I. If I then F. Thus if A then F. Yes. Need only yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 56,
+            "total_tokens": 124,
+            "cost": 2.14e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.14e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.12e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 56,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927846-waITNsXphQQ43dqOaOPQ",
+        "object": "chat.completion",
+        "created": 1796927846,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need evaluate hypothetical syllogism. If E then R, if R then N, therefore if E then N. Valid. Answer yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need evaluate hypothetical syllogism. If E then R, if R then N, therefore if E then N. Valid. Answer yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 38,
+            "total_tokens": 106,
+            "cost": 1.78e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.78e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 7.6e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927847-wR43D2OKVV31TxHfcfXk",
+        "object": "chat.completion",
+        "created": 1796927847,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "Yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need evaluate hypothetical syllogism. If B->X, X->L, therefore B->L. Yes. Must answer only yes/no and nothing else.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need evaluate hypothetical syllogism. If B->X, X->L, therefore B->L. Yes. Must answer only yes/no and nothing else.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 42,
+            "total_tokens": 110,
+            "cost": 1.86e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.86e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 8.4e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 42,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927848-Bhxk3YyjNz9WRiHr8SBe",
+        "object": "chat.completion",
+        "created": 1796927848,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine logical entailment: B->F, F->Z entails B->Z? Yes hypothetical syllogism, assuming material implication. Answer yes. Must only yes or no nothing else.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine logical entailment: B->F, F->Z entails B->Z? Yes hypothetical syllogism, assuming material implication. Answer yes. Must only yes or no nothing else.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 49,
+            "total_tokens": 117,
+            "cost": 2e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 9.8e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 49,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927849-ffSXghculiSz0nrkLvxJ",
+        "object": "chat.completion",
+        "created": 1796927849,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need evaluate hypothetical syllogism. If T then J, if J then Q, therefore if T then Q. Valid. Answer yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need evaluate hypothetical syllogism. If T then J, if J then Q, therefore if T then Q. Valid. Answer yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 38,
+            "total_tokens": 106,
+            "cost": 1.78e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.78e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 7.6e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 38,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927851-4RnOw61MLhtDrGrKEFBU",
+        "object": "chat.completion",
+        "created": 1796927851,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "Yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Logical chain K->V, V->D entails K->D. Yes. Need only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Logical chain K->V, V->D entails K->D. Yes. Need only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 30,
+            "total_tokens": 98,
+            "cost": 1.62e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.62e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 6e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 30,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927852-pd2YvI1VWVw0PGqkPFW6",
+        "object": "chat.completion",
+        "created": 1796927852,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need obey only yes or no. This is hypothetical syllogism. Yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need obey only yes or no. This is hypothetical syllogism. Yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 25,
+            "total_tokens": 93,
+            "cost": 1.52e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.52e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 5e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 25,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927853-ABnRaKJWiMzEFWU3W6Zl",
+        "object": "chat.completion",
+        "created": 1796927853,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine entailment: B->H, H->D entails B->D? Yes hypothetical syllogism. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine entailment: B->H, H->D entails B->D? Yes hypothetical syllogism. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 40,
+            "total_tokens": 108,
+            "cost": 1.82e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.82e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 8e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 40,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927854-EziqUuDEtfqROUPXag73",
+        "object": "chat.completion",
+        "created": 1796927854,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. \"From 'if J, N' together with 'if N, P', does 'if J, P' follow?\" This is hypothetical syllogism: J -> N, N -> P entails J -> P. Yes. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. \"From 'if J, N' together with 'if N, P', does 'if J, P' follow?\" This is hypothetical syllogism: J -> N, N -> P entails J -> P. Yes. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 65,
+            "total_tokens": 133,
+            "cost": 2.32e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.32e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.3e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 65,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927855-5DiAsylIUcL3HNH03YcH",
+        "object": "chat.completion",
+        "created": 1796927855,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "DeepInfra",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine entailment in conditional logic? \"From 'if A, I' together with 'if I, F', does 'if A, F' follow?\" This is hypothetical syllogism. In classical logic yes. Need answer only yes. Ensure no extra.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine entailment in conditional logic? \"From 'if A, I' together with 'if I, F', does 'if A, F' follow?\" This is hypothetical syllogism. In classical logic yes. Need answer only yes. Ensure no extra.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 64,
+            "total_tokens": 132,
+            "cost": 3.64e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.64e-05,
+                "upstream_inference_prompt_cost": 9.52e-06,
+                "upstream_inference_completions_cost": 2.688e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 61,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927855-oyaVNLDVjwdeCjvm0TJ8",
+        "object": "chat.completion",
+        "created": 1796927855,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "Yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse conditional logic. From \"if B, X\" and \"if X, L\", does \"if B, L\" follow? Hypothetical syllogism. Yes. Need only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse conditional logic. From \"if B, X\" and \"if X, L\", does \"if B, L\" follow? Hypothetical syllogism. Yes. Need only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 50,
+            "total_tokens": 118,
+            "cost": 2.02e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.02e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 50,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927857-dBfznJy3W1YNAxr7ak3e",
+        "object": "chat.completion",
+        "created": 1796927857,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine logical entailment. Premises: if T then J; if J then Q. Conclusion if T then Q. This is hypothetical syllogism, follows in classical logic. Need answer only yes or no. final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine logical entailment. Premises: if T then J; if J then Q. Conclusion if T then Q. This is hypothetical syllogism, follows in classical logic. Need answer only yes or no. final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 57,
+            "total_tokens": 125,
+            "cost": 2.16e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.16e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.14e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 57,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927858-GYjWxcs0vT2CjAedprVR",
+        "object": "chat.completion",
+        "created": 1796927858,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need interpret logic. \"if B, E\" means B -> E. \"if E, X\" E -> X. Does \"if B, X\" follow? Yes by hypothetical syllogism, assuming material implication/classical. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need interpret logic. \"if B, E\" means B -> E. \"if E, X\" E -> X. Does \"if B, X\" follow? Yes by hypothetical syllogism, assuming material implication/classical. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 64,
+            "total_tokens": 132,
+            "cost": 2.3e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.3e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.28e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 64,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927859-T207sKYcQzgUTmZB2dRn",
+        "object": "chat.completion",
+        "created": 1796927859,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse logic? \"N, if J\" means J -> N. \"P, if N\" means N -> P. Does \"P, if J\" mean J -> P follow? Yes hypothetical syllogism. But need be careful natural language? From N if J = if J then N. P if N = if N then P. Therefore if J then P. Answer yes. Must only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse logic? \"N, if J\" means J -> N. \"P, if N\" means N -> P. Does \"P, if J\" mean J -> P follow? Yes hypothetical syllogism. But need be careful natural language? From N if J = if J then N. P if N = if N then P. Therefore if J then P. Answer yes. Must only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 94,
+            "total_tokens": 162,
+            "cost": 2.9e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.9e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.88e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 94,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927860-ew1cTJiCXBdcz23Lhfs4",
+        "object": "chat.completion",
+        "created": 1796927860,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. Question: \"From 'I, if A' together with 'F, if I', does 'F, if A' follow?\" This is a logic question about chained conditionals? \"I, if A\" means If A then I? The phrasing \"'I, if A'\" likely \"If A, then I\" (I if A). \"'F, if I'\" means If I then F. Together imply If A then F. This is hypothetical syllogism. So yes. Need answer only yes or no. Final only yes. Ensure no extra. \n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. Question: \"From 'I, if A' together with 'F, if I', does 'F, if A' follow?\" This is a logic question about chained conditionals? \"I, if A\" means If A then I? The phrasing \"'I, if A'\" likely \"If A, then I\" (I if A). \"'F, if I'\" means If I then F. Together imply If A then F. This is hypothetical syllogism. So yes. Need answer only yes or no. Final only yes. Ensure no extra. \n",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 128,
+            "total_tokens": 196,
+            "cost": 3.58e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.58e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 2.56e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 128,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927861-KwMqfLYIWSNQQHdHsn1W",
+        "object": "chat.completion",
+        "created": 1796927861,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse. \"From 'X, if B' together with 'L, if X', does 'L, if B' follow?\" This is hypothetical syllogism? \"X if B\" means B -> X. \"L if X\" means X -> L. Does L if B follow? B -> L. Yes by transitivity. Need answer only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse. \"From 'X, if B' together with 'L, if X', does 'L, if B' follow?\" This is hypothetical syllogism? \"X if B\" means B -> X. \"L if X\" means X -> L. Does L if B follow? B -> L. Yes by transitivity. Need answer only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 86,
+            "total_tokens": 154,
+            "cost": 2.74e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.74e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.72e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 86,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927862-Fzrqk24swJRO26GnbNuw",
+        "object": "chat.completion",
+        "created": 1796927862,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse. \"From 'J, if T' together with 'Q, if J', does 'Q, if T' follow?\" Need determine logical entailment. Statements: \"J, if T\" means if T then J. \"Q, if J\" means if J then Q. Does \"Q, if T\" follow? Yes by hypothetical syllogism: T -> J, J -> Q, therefore T -> Q. Answer yes. Must only yes/no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse. \"From 'J, if T' together with 'Q, if J', does 'Q, if T' follow?\" Need determine logical entailment. Statements: \"J, if T\" means if T then J. \"Q, if J\" means if J then Q. Does \"Q, if T\" follow? Yes by hypothetical syllogism: T -> J, J -> Q, therefore T -> Q. Answer yes. Must only yes/no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 107,
+            "total_tokens": 175,
+            "cost": 3.16e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.16e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 2.14e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 107,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927863-NV6KBpoLXK5Rd0FHhCSo",
+        "object": "chat.completion",
+        "created": 1796927863,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need parse. This is logic? \"From 'E, if B' together with 'X, if E', does 'X, if B' follow?\" Need determine. Phrases \"E if B\" means B -> E. \"X if E\" means E -> X. Then by transitivity B -> X. \"X if B\" means B -> X. So yes. Need answer only yes or no. Final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need parse. This is logic? \"From 'E, if B' together with 'X, if E', does 'X, if B' follow?\" Need determine. Phrases \"E if B\" means B -> E. \"X if E\" means E -> X. Then by transitivity B -> X. \"X if B\" means B -> X. So yes. Need answer only yes or no. Final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 68,
+            "completion_tokens": 96,
+            "total_tokens": 164,
+            "cost": 2.94e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.94e-05,
+                "upstream_inference_prompt_cost": 1.02e-05,
+                "upstream_inference_completions_cost": 1.92e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 96,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927864-2Qi15u9cBJtHi9gM7yzi",
+        "object": "chat.completion",
+        "created": 1796927864,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need parse: hypothetical syllogism. From J -> N and N -> P entails J -> P in classical logic. So yes. Ensure only 'yes' or 'no'. Final.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need parse: hypothetical syllogism. From J -> N and N -> P entails J -> P in classical logic. So yes. Ensure only 'yes' or 'no'. Final.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 48,
+            "total_tokens": 119,
+            "cost": 2.025e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.025e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.6e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 48,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927865-JNedNKHaVV1Urt1f63RN",
+        "object": "chat.completion",
+        "created": 1796927865,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine entailment. \"From 'if F, then M' together with 'if M, then X', does 'if F, then X' follow?\" This is hypothetical syllogism. In classical logic yes. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine entailment. \"From 'if F, then M' together with 'if M, then X', does 'if F, then X' follow?\" This is hypothetical syllogism. In classical logic yes. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 62,
+            "total_tokens": 133,
+            "cost": 2.305e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.305e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1.24e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 62,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927866-GraCELcWZIWjh5DbeQgk",
+        "object": "chat.completion",
+        "created": 1796927866,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine entailment: from A→I and I→F, does A→F follow? In classical logic yes by hypothetical syllogism. Need answer only 'yes' or 'no' nothing else. Final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine entailment: from A→I and I→F, does A→F follow? In classical logic yes by hypothetical syllogism. Need answer only 'yes' or 'no' nothing else. Final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 56,
+            "total_tokens": 127,
+            "cost": 2.185e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.185e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1.12e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 56,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927867-YqtHynbqX2XpKY5Berdm",
+        "object": "chat.completion",
+        "created": 1796927867,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need comply only yes or no. Logical hypothetical syllogism yes. final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need comply only yes or no. Logical hypothetical syllogism yes. final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 26,
+            "total_tokens": 97,
+            "cost": 1.585e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.585e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 5.2e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 26,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927868-nPgJ7NrkjxHA9W3wlE4a",
+        "object": "chat.completion",
+        "created": 1796927868,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer only yes/no. Need determine entailment: (B -> X), (X -> L) entails B -> L? Yes hypothetical syllogism. Must answer only yes or no. final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer only yes/no. Need determine entailment: (B -> X), (X -> L) entails B -> L? Yes hypothetical syllogism. Must answer only yes or no. final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 46,
+            "total_tokens": 117,
+            "cost": 1.985e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.985e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.2e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927868-TTx2RWYrbcEmRfCliYj3",
+        "object": "chat.completion",
+        "created": 1796927868,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need determine entailment of hypothetical syllogism. Premises: if B then F, if F then Z. Does if B then Z follow? In classical logic yes. Need answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need determine entailment of hypothetical syllogism. Premises: if B then F, if F then Z. Does if B then Z follow? In classical logic yes. Need answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 51,
+            "total_tokens": 122,
+            "cost": 2.085e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.085e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 1.02e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 51,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927869-176fFLdthmaL5alp1W8O",
+        "object": "chat.completion",
+        "created": 1796927869,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine entailment. Hypothetical syllogism: if T then J, if J then Q, therefore if T then Q. Yes. Must answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine entailment. Hypothetical syllogism: if T then J, if J then Q, therefore if T then Q. Yes. Must answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 46,
+            "total_tokens": 117,
+            "cost": 1.985e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.985e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.2e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927870-mSsmf2yLsAleZ3wq2P4J",
+        "object": "chat.completion",
+        "created": 1796927870,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need determine logical entailment. Premises: K -> V, V -> D. Conclusion K -> D. By hypothetical syllogism. Yes. Must answer only yes or no.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need determine logical entailment. Premises: K -> V, V -> D. Conclusion K -> D. By hypothetical syllogism. Yes. Must answer only yes or no.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 46,
+            "total_tokens": 117,
+            "cost": 1.985e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 1.985e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.2e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 46,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927871-pePaCF2dGyTtKFYRLzuj",
+        "object": "chat.completion",
+        "created": 1796927871,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "Relace",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no. Need determine entailment: Hypothetical syllogism. From B→E and E→X infer B→X in classical logic? Yes. Need answer only yes/no. Ensure no extra.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no. Need determine entailment: Hypothetical syllogism. From B→E and E→X infer B→X in classical logic? Yes. Need answer only yes/no. Ensure no extra.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 48,
+            "total_tokens": 119,
+            "cost": 2.025e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 2.025e-05,
+                "upstream_inference_prompt_cost": 1.065e-05,
+                "upstream_inference_completions_cost": 9.6e-06
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 48,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796927872-6Ik3AN7rmNAcQFKXQkOe",
+        "object": "chat.completion",
+        "created": 1796927872,
+        "model": "deepseek/deepseek-v4.1-flash",
+        "provider": "DeepInfra",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "stop",
+                "message": {
+                    "role": "assistant",
+                    "content": "yes",
+                    "refusal": null,
+                    "reasoning": "We need answer yes/no only. Need determine entailment. Premises: B -> H, H -> D. Does B -> D follow? Yes via hypothetical syllogism. Need answer only yes or no and nothing else. Final yes.",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "We need answer yes/no only. Need determine entailment. Premises: B -> H, H -> D. Does B -> D follow? Yes via hypothetical syllogism. Need answer only yes or no and nothing else. Final yes.",
+                            "format": "unknown",
+                            "index": 0
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 71,
+            "completion_tokens": 52,
+            "total_tokens": 123,
+            "cost": 3.178e-05,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 3.178e-05,
+                "upstream_inference_prompt_cost": 9.94e-06,
+                "upstream_inference_completions_cost": 2.184e-05
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 49,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    }
+]

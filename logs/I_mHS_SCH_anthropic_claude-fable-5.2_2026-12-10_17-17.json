@@ -1,0 +1,2166 @@
+[
+    {
+        "id": "gen-1796933877-NF96kPFJgNMxw4IuEPb7",
+        "object": "chat.completion",
+        "created": 1796933877,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": null
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 3,
+            "total_tokens": 83,
+            "cost": 0.00076,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00076,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00012
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933879-CTHqBbUAEAV71AmWTUD6",
+        "object": "chat.completion",
+        "created": 1796933879,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the chain A → I → F actually gets us back to A. It doesn't, since nothing in those two links leads from F back to A.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the chain A → I → F actually gets us back to A. It doesn't, since nothing in those two links leads from F back to A.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSuQUKEAgUGAI4AUIIdGhpbmtpbmcSDEf5L7ELHNjFbXmpYhoMqvaa7aaGlz4K6akVIjDkfUbOuwcQDslmFHmFkR59jhRI245w3kcmj9zCcNNSqYEpERQejYtX9kEF5Fe7NTIq1gSKgi7tXJbNtdjM9yx6/tj13CmTD/Go7k+vLFhu9FM58Ni2j9c7qX42ekM8QGEh3+BdAoV60IPyfvouJ5eC5RPFNeyXMVijo2bj6vZfO8WEeCuBziMdDlBECBl/nNwoP+Ce7A/nAjM96cALNFX5xig00vV+AdOd7WXPe4h4ic7ExRFc1T7JF4OZCrSa74+HVFxD9ftFBFgdQOHQx0SQC2h5m6vQosf2T7UNl9TwEnQKvDlW1c8wIjS6e3E/aYgv1YnB2nlxxu+uah+LjHdUKbGPBG1xvzsoBN88DxoqlkkwejPOy/vkDVa905u1sLTl5QNXd5qu3e31Dtx7N4TPB0+Nq62IeFmOED5GOJQ1C9IV0FrSUkrdd9CZ4PrKCuHXTKJNHbsSyqMGO53iYLLMWFA2ixuMCfLRFw2qYR+US+DUIc8U66l7H7Tv6LsXWktl5pyp32cAGg4ZNxeAkTvQjflAvJR2hGL9nJsqsJzLJvJWPujhpzNJ+BDdOrXoaqAVsqKTJ7aKFaNroQ/qrfR8D06ZFywlzDtk/NqJbsiUsPJemWVQ26tYVef5onTzv1CZwG1aZEc6Z1M/w8i5rkv/yevoSRgMvVjR24KmWn6ZC0ZwQvbdCMEAjgJ7XZPF52hpJjeq6mgVpXu6ihF/nDWCJ8UG5NBhu9w7v1ctlvc5kL3iMWockt3Z5TznVIWaqKO70KveKtoh1gGHquw6LRUnfgi+eHVqlVGltWFm4+i+2eVTkbQmIud6J73HD9eO5xU+2cl1d4v4MUqeTyqtfnYLmwDM2137qlfpGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 23,
+            "total_tokens": 103,
+            "cost": 0.00156,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00156,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933881-kYcJaM4mcN6yCFZpYjmI",
+        "object": "chat.completion",
+        "created": 1796933881,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether L → B follows from B → X and X → L. It doesn't, since the two given implications only chain in the direction B to L, not back.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether L → B follows from B → X and X → L. It doesn't, since the two given implications only chain in the direction B to L, not back.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSkgUKEAgUGAI4AUIIdGhpbmtpbmcSDFosj1puIwhvAm8SARoMsavbe7itNgXu4CAyIjDFzuMawc/dUZY/2I+/9A1xqYPNHNPgzzeRBN7asumkHu+/5hCgldZijTTVgmINgPEqrwRYfzzJQDWL5Xgp7KHw5SONsWuS2vTdrVdt9yVyvLGlOAu+wOs7WUZkX7rFKyUuejaMDQU8Ud3Gvi4XpxEmcCX0ym7/IeYUv5doD14kvyN7RXZLYxEhVNg03XO3OBbxa4q0MHaAN7UteibhK3RhA3KcmGEaJpPGoQRK1SKqyugmNlrzjJolSt6W6Kzr+Nqef7PprVTEgq76Rw7b5uG52L4LtmLPORNoqw+Z9jOlYI4S67l4mL0RzOsgJkKwb3yG00+6bjLhiex1P0Bu6U0hBnqFnnDZwqZDiO4sM0RwNfIyQunuBcjxtOCEmNdLAtJRPKY+xCQ9Qke2EPV/rL7H+ezqdhPviPpuSKzx00ZLnU1iJ/TbrWSYj+A3hAOvNCOxnytfIG92Fk5BoU+5/TBW1uavs8/3Y26cVRUJFWQGknH4qJZyyfJsR3RuOAWfge1/dsOApMrfqse6a//vm0y33e7cDkJ7bHoYpwG1+MF6DyYpzJfWbUQrZ5noJBft10dSFav/hSe2leyNWoqNhOyBJCw8dTOPgrGebazLIHKjwD3qpCDmFzOOIUN9FrUoh6xzfxPMDOsVLON+J4rKNJeYLh0EB/ciJ3R20eH/HZViou3jufV3Ze1LnSyVcG21j7n5v/FEs4rS+cQWSAx5rYICSq8NlUZdi4I889kS4MsHIhph/HabXz0oz0bt8QVZn6HuaTvcvtTA4ht0S1P2+SbCQUXkRh7j7Jq4q2B4aPq9+PhXGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 23,
+            "total_tokens": 103,
+            "cost": 0.00156,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00156,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933884-T5HJfUq0bVQPaE0FN23a",
+        "object": "chat.completion",
+        "created": 1796933884,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking the chain: T implies J, and J implies Q. Whether Q implies T doesn't follow from that.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking the chain: T implies J, and J implies Q. Whether Q implies T doesn't follow from that.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSmQQKEggUEAIYAjgBQgh0aGlua2luZxIMIGzmBHgb2gGm2wkLGgyzJeG7dbcU4L4U5rIiMFwL/cAKg5pdFA0v5UI/d7PE24oOqZGXUF1OEHE9ZQnUHDYo3E1teeqJgP6qw0pIoyq0A9yhXLdFax2yyuBzBjE7jXzQ/JYCDVkZy6iZA1FGCeW8jPzvvjrQ7Nqhe7wojDh9Mtwzd/K4ZIlGoW3xzIqyJwooP4qB3E2DgFAz/aoPoO+Jo0nTi0aCZQx0fsHzAsLgqWe7Z+F3G2/7TQ0ZLzwQkhTQWxp6iswycBSrM8wV3SfCs4jVr6eu79iVIilt25jcBEqg2aVlW/jOe7QNkkL28eS5krenhQDbS5s51YW/IcecBgkCIoWKMoYpT20xYlR23m/9SeKN3E0RXSsQs03mjVHQteBVuk9AwiJdMDTCUpovhvFhrITOMHjH2sjDDYyvBpK6BUCy3oDvF04tkuFDHUi6KPTB1Fc9R65KY7JwmIugb6RLFthwYvPXRaTsmIvGmBJaW1a23ZePFvRo0w86wPWQQC3XUOXQx4QzooQW6AaJUDABzVhtbX2KyS6Jenlh5X6WtSmI84QB8kLXdqGJWMXvLgTsfhSzO2+b9DopY9su2OlPJCclr52KLtHYylevM0n7WTnhhWV7GzvSJkq81GuYgx6pfyGR/E9m2scNfi9LKagAzoo2maN4OaZXrhf986frTUgYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 82,
+            "completion_tokens": 25,
+            "total_tokens": 107,
+            "cost": 0.001656,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001656,
+                "upstream_inference_prompt_cost": 0.000656,
+                "upstream_inference_completions_cost": 0.001
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 22,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933887-VChFoCllfizrUTUmdYv4",
+        "object": "chat.completion",
+        "created": 1796933887,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": null
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 3,
+            "total_tokens": 83,
+            "cost": 0.00076,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00076,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00012
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933889-eZof0ORnQ3RdQV6ezzCy",
+        "object": "chat.completion",
+        "created": 1796933889,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether P ⊢ J follows from the given premises, and it doesn't, so the answer is no.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether P ⊢ J follows from the given premises, and it doesn't, so the answer is no.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS4AUKEAgUGAI4AUIIdGhpbmtpbmcSDCnGl2VaHXQONCYM/xoM9EGzsN0MPjTHS422IjAnQpYMcIlmz2t6ZQXjUp8aBvkOD83p7XEY1JglmIjUz+75n5Wm6TGJaA/GIF4STIUq/QTlAhnIwSWfhiEA+c+yhS2JZlW9qYS6GDJUHo3fWyIaaaU35dayivjw4hgpXiAfPhbnYTz+eBBpYMIWIyTyIhb546R1NY0X3kNx2DjVShPGGHj48oZtCTeSTzw+cD4FN/uPIdyefwMZnPl/NpsOQhqaSIMndqnyo7QLTvJMTvT3wYFuEJLX17J9wDktOzdYl5gpDHHJcSCjHnGd0zxrvjvindL7HbIV7xvw0XpfGH5Zma/5f/Z1oWGgSB7c5Pr9sGpJIV0EW9c9uE6YEOQrTBfHOUVZt6uYzDBnKkhBrACwQIxeMpy+4pAa+e0VBxWvZ768PhFcndaapTCa/Hw2zxUDVyWGXix+PxLMOea/4ph0G72MendhNksn8dOqKOYwpjIFEE7US4KCPETTSlKgty6gSq6uENSkKDHsXe8TVPygg+nxfsI789Wo9AyyqDOc1IMFlqYElitvKbZycylEqpNmg0jq6tbEKXwv9SDYd83/7X6NaEfweKa4s9Vt+jT+s9BPhdp1ehRCmOA6QvjpRx/sngYS9re1+QpJjeUK3fdMO6F1iWgfTmagjlOPIS8bwa23+7qRAIWffX2X2EMlL524gQ0nF1GJgmarGz6eBrFHsRaGNhEVbKeO5dQrui331v8K8iOmKeef0iIfQ7Udg1S8fm1fi7uAo2DQjCZIsBHPYh+GYpw0mP5Lv9CcKaoVfXk2V+2Ebk7fDGRt66RwAwYLF1S4lL2+vMPD1oiqSWjOt9LKZbe80NENqT0G25Z9KW/sdmCaqFwuZaV9tyBwaaVNvNoJpyP4vg+Fjy2HGr7yvwW0gHPHx+zYvKR1os/TVJN21ZES/+Erosc7GG0MGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 53,
+            "total_tokens": 131,
+            "cost": 0.002744,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002744,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.00212
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 50,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933891-S1qphrGVrur5C6jEYRAF",
+        "object": "chat.completion",
+        "created": 1796933891,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether F → A follows from A → I and I → F. It doesn't: the premises only chain forward from A to F, so the converse isn't supported, and the answer is no.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether F → A follows from A → I and I → F. It doesn't: the premises only chain forward from A to F, so the converse isn't supported, and the answer is no.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSswUKEAgUGAI4AUIIdGhpbmtpbmcSDDlo8Dt9HvsSXlnnqRoMft7+K3HsZQK9apS0IjAc4Ycz+slapfSsIa5JeIdSUFB4UePfI8jJkmFudSad94/F1Po1a83VUKBBxEVp0oQq0ARdTtkUXpy16mypmdfhrtgX8cslu07z3Gaby9CiY2mLOEqH1CP8A5MwPINS/4lTBazqjyBGhUdCoU3Wl6ouIP4yrd7BW7dtkh+YDshJmarG8yM2AIncEusbC4ZgAgzmhXTlW8EKxqrIv0V2S3ciOuWowHza0C1jQoDyCwhA7GJuKlMcrmC6oj6sa0bWiMTUaDvXpS2nubNlg8/YNh9DXOqfz+FAZAY8aGGAxEKVG8J25DhHubrhOxBuAuO6FUj8peitphVAdJR8hWVgpmwY9SrupQMEozaSqG6FN+Y3NLr+LzCc7zAT+fIJKHsVVvEjh/pDMMlOrdAADSJF7OqTINLnD/VJU5X62nN91OH9MThJ4KeepKI0dDhtwSETodfOsfwjzlhQqtAFvswFYq4m0x9yfM5hNnOrcsEKBKrlquA7kliUXVrFXIdtwyJ4jRK286+JccQgFc0YG0cKWS77HiikNXEu5XGAkxxff4/uNC6Vh1J0C5Y5mmcGR8qQjUVbsKnCdqThtStqrFN4cR+JCRTET+St+jVBVqYnf6qSIs9XeDtgW7ES3uLVbgQw5WIXya8CD2Zu5K86naX4sS+iD3L4nXyjfZsSnz/eFeaGQvItESfaS9cShIUUKEJ0VeuFUDyx7MyHt5LjAJKDtspSGFMSESopHFpmYIJ5uXBTrjDZ8KJ3iXl2GyPDAX345/RurQMOW8CWqambYW4c9FqLVTT3wH0OuGmTdRQdOw6pNFuLn8EBOcqslu3WKH7Am8WoBPFq1cAHMg97CyLz70LdAd0YGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 37,
+            "total_tokens": 115,
+            "cost": 0.002104,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002104,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.00148
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 34,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933894-jCNygTG7TXk6MieQgjUo",
+        "object": "chat.completion",
+        "created": 1796933894,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion L → B follows from B → X and X → L, and it doesn't, since those two premises only chain in one direction.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion L → B follows from B → X and X → L, and it doesn't, since those two premises only chain in one direction.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSrAUKEAgUGAI4AUIIdGhpbmtpbmcSDH+aUmNVl9nLWY5gZhoMmI+RQlSJh4HKVVgiIjBCLk9LY2A5sgr10SDBzQzOvpAbGyPVmEeGTGUhcUQsxGw6gsFEIY3IRD3QVrC7bmoqyQS63gzX7OxHKHL+liID72ucmZ4bYC9K74eRsZ/F7ybC2L+vfzu1MOrbmO5n06tjzqa3An3zH7msXolvQYxD1ClRZo6dLUhWbnznS2i0gZFmy3BYB53jIWmHRArD/wcJiKpbIzm1hHJgQ9ki7Me2usH+dSKPpX53Xiuzxs3lxP+MYF8M8YXybfa1dqGvgmqjGxhf9yqzTSVovTW0ObG+IVuZHN/o+j+kyVxcLKQv05GKgZFugGfW7V2GHc1EaBCf3dR1VTqoNJXMrIzZzpCLaih3LTlMFd8eLtw3m7JoUiYYT6URau+up8217UYoMA0VnA4xd8cUoXJesX1Z6LpySbNXuwvcT6zylZxoHFy5LpjQhxs4Tm/uvzrclHxIUrbjNEtBz76En4qRSy6rc2Ir+F8wsB4BAt/IhZVqM1EWqR7PVSptTzttQSr0zu9odgKATyyPte+r7f8KKnZlh327zjAT7J8YZuRNhOOhq2clJiy5w9qJDw0Eu/dsWoRl/OSIMjqQVz57dzuMh4+xkQ0n2e4f4MjMvOq8Z/sqnAVv68qJjqOzQ5wqaQKKBhxa0XeRaAS4DMNARP9h7eaPaWVrsbFZxx57uAMkJzUktQY7i3b4X1XOp28IoREtbT0wNVQHgmVniFdp88zAftssTFOSgMaXCUl3RRn2NU1YwPFJYp7Yrpv81rXv9parMg0SVBhbuSxmT9DXJgxvUgeUHfhQ9gLb+HR7AKq7Rl9CcNN0j4qb46cYFWVeDl4SyV4v1I+ajJl6usNlQdMYa7AYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 36,
+            "total_tokens": 114,
+            "cost": 0.002064,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002064,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.00144
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 33,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933896-0MRckAMVvR1w0Y0Kv6E4",
+        "object": "chat.completion",
+        "created": 1796933896,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": null
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 80,
+            "completion_tokens": 3,
+            "total_tokens": 83,
+            "cost": 0.00076,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00076,
+                "upstream_inference_prompt_cost": 0.00064,
+                "upstream_inference_completions_cost": 0.00012
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933898-fR6pJDAgk14rFCa4wfmH",
+        "object": "chat.completion",
+        "created": 1796933898,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the converse holds: if X entails B, given B entails E and E entails X. I don't think it does.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the converse holds: if X entails B, given B entails E and E entails X. I don't think it does.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSnwQKEggUEAIYAjgBQgh0aGlua2luZxIM7K2791GrQ5zQ3PzUGgwrQ/r9HYzYq9HSInYiMFZm0BLPB6TDGvDCx7+COJOMHM8WllmnBO9Otxj0UK2PAHmt+gG+f4oGkIuSRbz1Yyq6A4LGpMVjfnvMl8AqZ7L2AY+/VyFL75cN7oMJSVDZOko24ypRxByY6WfzCSUrI+LKjE/t/+S0/gXwzykQx/8Kp8CkPGxjnDpctYIw7HSEtYLX+8BlZZW3hCLGsRFi++TzUGsaDdtUaHq+YqmCQPGEN0mJAijCHrMy8pMBC9sfVpMMfX8/KqvyagQGNDeBwSxeVHyosvJ0AjbbVjF+kqe4Q1v4BFQyr3nKoZu3lmp2acvZYbknILNmXkl75lFbkDap56E0+kFIygeCkD8Svr9TH/uxb/DmA5AdvrnqQiaE+3Jd40hP/WlyqcOeUUDX77ZHDVGyehcAoRzTG2Vus1/9yat0BNn9+AoxRfkMGVDyVxl7i1EMU5VHTCBH2kt4OXFdvCzAUyg34O7V8VIV/N/g/u/vERSlBEQXUBPDpDaudMYiOLLanKYBsIOoSW3pMi7WgIdGr6ICE72rdgVc7CP8h2sAJJgWeSsrRNu7Q+NrO2LBLgunJL1hu+kco542DnTyKDY+Gf3lDCneMmQmeZFQCR8O/pa33sO+xjXmibDtVkL8bc4lyDEu0wSQDHDk2ZD5Ogfw76o+yrRnn3MYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 78,
+            "completion_tokens": 35,
+            "total_tokens": 113,
+            "cost": 0.002024,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002024,
+                "upstream_inference_prompt_cost": 0.000624,
+                "upstream_inference_completions_cost": 0.0014
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 32,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933901-MioSqLoHjQRR1NN0dSGw",
+        "object": "chat.completion",
+        "created": 1796933901,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the converse follows from J → N and N → P. It doesn't, since that would be affirming the consequent, so the answer is no.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the converse follows from J → N and N → P. It doesn't, since that would be affirming the consequent, so the answer is no.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQShQYKEAgUGAI4AUIIdGhpbmtpbmcSDAapzcTNBgiF2FKFABoMuzWdF3RF+YvetDYAIjDiOsHvmEsq4bNFfXmTqhvAkinqQFoqcziYQP96mcbHGr9xSYYZzRqzT8J61/Hhps0qogVMnWNyire37mVw5QOZ9FUP0e9CylYxDgv0zRJEUlIGxglY53p/ycOpCXOfLL+JBmsXLNImHlJv5/D+UyNkZZKRl7eMK/r0pxkFZwY26nLUJDdnvfuBoK1ByzAS4t1vPGAujfmwgtKBofJ1VKiwXnGAKw1GZQjstE6uHCu5CQND2wnk1wZxc9Nr8zFFjDqAjlN8FnzQFzgZrRozL2koHRh9cH8Xz7broWdVxNCi+a4qAVn3kiCYl6PacqYCW0I7JO3Kf1N4MPTzbu8oavPgTTrtfbOe9VGz25+mYMvc/YXVTDHwAt7o76136Mxy4mQWHCkf7ZrMlTJvzxp4mXWcONenBtNWlExlCXv/a/9YlTTcwy2gkYik+LHfhhGQEJhkbmmhdDzqRKgJWTifpP5DZwwbC5UCnAjmUkyjIVincU2Jk8fv3etMtieG73awHveRJ+hk3+MARYo/THkUkUhNdJq/6fvi4FYOnQXRijmTfxL+X9+gE4ROJdqA3D9k/bFcCtu3ABiQbdNzf83ej6pob3hoJf3fDlMo5rL39P21H1BIeargL3Eoir4ZRDXkJu88hnDGPs9sM8SAZapljUAe952biyYQ5ZMTFui2pBg2ZhI4QlRQHrwUT1JQzZ6BX/SMmSUMhovu++XIHLEvRSelg3X7BJZhWrIJmu6E6pbE58GYi3Uee37qCpwngM/vSSQ5iRU1/l6d7bwF7A7MX7ZtQWFm63ollmsmxBIpQgpAuPgeXvAtfB61UJPPwwouJlvjxcD6rCZihNqUmMZujmahYCRZAnMy+wQMATWZSLe9Pj21kjAVbFVey8T3rZEUiQHIO7T8GetuF2HBdgZFdDJmpC0Jy9d4RPoXcsdf9609K6LqIIDxb5htCE4urawhBb7FwlXE8BgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 47,
+            "total_tokens": 107,
+            "cost": 0.00236,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00236,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00188
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 44,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933904-oveVVuzMCycH3vALEd4K",
+        "object": "chat.completion",
+        "created": 1796933904,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether X → F can be drawn from F → M and M → X, and I see that the chain only runs one way, so it doesn't follow.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether X → F can be drawn from F → M and M → X, and I see that the chain only runs one way, so it doesn't follow.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSrQQKEggUEAIYAjgBQgh0aGlua2luZxIMTLwJkgHDupdHjdv4Ggz9TrPTELUZP6of3NwiMCMLeCu8GSMaKmE93U6ipfhBssNeELG72xoG45QkLCsM0mAG66CWRxGzxU3bUUFb9irIA2hl2Ljm9I75hwCEN2rWEiMHIts2ByA23EwMsNJgg+ro2JS1VyBzaGunn/wnOC+giStNy4pf+rRVJgOfoARi6qvyfBZqoYXqt+lNJMoJGf/9il1GL2cjSdTtNB2rRznS+aRJPxk2S8VmlVze0ywL2U1kk5BGj/y55MzIMRUzyh0T3OabWbyHRT1F5n2scThe6ENoKJiErnrmuAGwcFQtDdoxSQ8KOIAv1nGjDx49eyD0uxLQV3ERYkPvVtCMQTmBjpF8hFzrPcdHsckW9vmiO8AFu6cy5n+5zRyv6+PZqhuDsJIA1E7IgK3AkQB/UWvG7Y81zeA9Gydf461taepJfyoeuqEvE5jK24qUOcOIViQXlfQt7xd1iSqcN1vSQGYRh9tgx1U8GiXQV8BkT1ZNrZ4AcV6wMcObo63jsoDrVwxrPsGMKwQPEx095STIKPFKXnkau40WiQmbdNDU07pMdjX48O1LrWJclEm70j8rXboRgGxkBVIXQdP9BTGYVYOXT/KTUPJA3eAy6eB0NIhBJy4Uc1k/JnlUdlRhnICcvph5OfdCxK4qXbIBkZrCrMY7yjiGs9N759R0cgTQXt8UmBaYMb/urMFOFRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 26,
+            "total_tokens": 86,
+            "cost": 0.00152,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00152,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00104
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 23,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933907-eGsTqHWSmpqwXD82FKkN",
+        "object": "chat.completion",
+        "created": 1796933907,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether F implying A follows from the chain A→I→F. It doesn't: that's affirming the consequent, so the conclusion doesn't hold.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether F implying A follows from the chain A→I→F. It doesn't: that's affirming the consequent, so the conclusion doesn't hold.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSuAYKEAgUGAI4AUIIdGhpbmtpbmcSDHCjOMxQCT7XegYe6RoMKSkSevq9bKP5Pc05IjC7I+llP21U9P2KTpblx6wJ+dR7HEWS8Ku2JQJjd4y60jJKqVDVoHsZDYrikeyec4gq1QXH4IkaMzxePe64oOJgN83/VLbPFcz7s5gyzVVCiOT4f1PiN5q8kPmDIOTKyinHjhiwWQTaiKZnB1rjFzrUqeeeVwt+tiH3NkU1hHn8JU7AbBKsaAm9MRgAqZm04p8Z9ak9TvO0u/Lk4NzcoVtmr3LgAFwaIubgbyRgwtJAA1pug852fhhIYjlJNnrxhARUp0EEMP6j4sUJMBq/IVIVkSwPcGCSmIEM916OXgxkMqJACqMaGLQDUp/di9i+dmqC9Ax+TaMJ14ukP6nm92sv2vWT4SaAkmyIU00DgzVZ7SNXGqeNNXNEmoFYethCrqha1PSgFTqPlNFeF51fr4lfNPPcBHMutl8o0N2KXYVo7qaWXdf0va2HFNwbz2BRZsRQZTKKU6Ph9kCncZWGU4U5TUDqKBG8Tc3jq5iYfUsDL+LnMbd+IpCHYpm2cp0tlVWtKJTJK3BNsVPl4QeMddfO6Uvg6Bc8JuY8fufikbI4Q8Fzkd3AGHBoiW8oV+a0R0TxkYDqz5X3cIFaj/L/JnaCUVt6oJv82JOzAeCp4CfWtkzB2fd+Grid3tcLsZzpDX9MwY1LDDZ3DjVfM82sWgtG7L/PNrSQtwI/964sy/yaIpBoPFcL9QTWZKooRGP6wlVCpj62ZVk3CgRA/35OpGdk4uJ7u0MgRDadbvzpCFiVosN4wPEGFykWkFEbnDY0ncg7uihUhoQcvgp0V3JuiZmMvquNbvFtKmeyyHbMCYksVpO2N9w6An8nZvxlqK76x7eC8gL/jhvRHSZ/AGYH4Ogxj3clm6Bk/GXNsY0vs/zx9tQubMrPs+5jtM5GDI2KrtRHDv3K0vsXGxKxAXwtfdJ/ZTpzc8Q5lU/TGoUJEHHffDHGcdcdCMxjpT7fEMDhrE0KXi5EDoMwOWEAJQLrW7yFCJtGMPHY3JC63JgH+T6rVrLzZ1Pi66dB+JA8VxeYgAGFV0miSiEx8xgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 69,
+            "total_tokens": 129,
+            "cost": 0.00324,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00324,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00276
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 66,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933910-2XzIE0XUtxC3jYuk51IV",
+        "object": "chat.completion",
+        "created": 1796933910,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether E → N can be concluded from E → R and R → N alone. It can't, since nothing given links N back to E.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether E → N can be concluded from E → R and R → N alone. It can't, since nothing given links N back to E.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSnwQKEggUEAIYAjgBQgh0aGlua2luZxIMoAIDCKnyh2Y2ZrJ3GgwcTj7vKYJNHJknUhIiMDxuDhToIzar7vNVUdwLj1bCZM5pESog+ZmPA4La/d6NvEKRufMHarUtC7pd676NdSq6Az6ExSLR8ZuNbfwACi2lbb92ln835UyoQxg4e8BuYbW5zdI56Tk6tJ1XcUb1V9beYq5OTlxsodLZpFfz91/Cs/rRzlpvOLXCJXYiFngcCU2+SPL8e7BKEmdBk3Iej9zQwmLUtcvVNRcGVxx04HCESOZJ/nSleipnW+Y8VniHHWe8LdypjL3Zv4tCdcaG5X9FTJfFbnaKkTcdxAyOpyM+SYQY0j2rmaMFdTVvg8j4Q3k2gac+8c78ICd3YvT8xQGWC55ogtVypMNxiwbxkSja5zP+pT0I6RVrXbMiCKqBQiO8E0X5G0JbbutKjAr+y5GpYSmuMOshx5zxMLc2szdMwQtDU28XOEORAkMKOBpJ21nCNeDk4iLfueWB+S/UGmBIJ3Ahg3WDg4JJ5C3UHq6nkJoi7ejkO40zCOrJMgXERjZZ64mdWH+hv9V8qsaD5YYXs/ByE7W3ooHOPCaSwu46iW6yHHKvgSFgdMm6sdeiEwHE3pgKvycRXG/Q8ZPD81T1GR8Jkiaui/2ZwPYPKf4iXEh4STOcEPTzuXVZd65abx/0i7hC+q/2NVmcCjsbk3m3zqycXY54Z1lt8e8YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 23,
+            "total_tokens": 83,
+            "cost": 0.0014,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0014,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933912-aFQM6W8eZdZvUVUWddmA",
+        "object": "chat.completion",
+        "created": 1796933912,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion \"L therefore B\" follows from the chain B → X → L. It doesn't: that would be affirming the consequent, so the answer is no.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion \"L therefore B\" follows from the chain B → X → L. It doesn't: that would be affirming the consequent, so the answer is no.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS2QcKEAgUGAI4AUIIdGhpbmtpbmcSDJmGesdcNWb7QXZAkBoM7e4USnK7nCNluBsSIjAlzMUBYKjqenFWCmedR5/cGuM7VOUx1OjgD8otOArxBAFLeAKS1Sue1BZSJN8p4Acq9gZnNYmhU+0qZDfM6+vZrQ7Uy/+aFwy9Llhhtf6WHRXsYTPJPVe9LHhM/jQ0t51UsqY76cHy23YUqU3q2FXsD18SuNjzq6ahASWESuAVT6uNPVYDrzkvr4i5iXjqs0vlEwdBF9nWeMxbh/gzohNQbGwaC5fHqXP0jf5TGi1inygBjWJ+ZrtBd0GE1jlv4XseL8iX9wPHPDCkOZaYCh1DEWoORohDtBMdh6mGBew6CMYYwXETAg/mj4zkMI6EtweyqZg5+q5ZWaKCtLCk0q+E4s+65mK79EVBN0tJwV2XJ7SNGH4903VDGh8XhtrUg781zm/2xZgTZO4fwYMY8Bx8eGFreZ3p7X67mmc1VjULQlvL5R3cDNdXcP6a6Ga/sDdDsZQiRIZf0IubYEKUseI1hr8GGjIFN9aEFpZqj8vTBPECYPripTZzDoby1SmDyRCd+2NEDP4CRAT1wiNWYu9zc1Sjw5/52XLyEyNP6PGlQekM5LLaKu45jnzLlCNRrRuPZ5WfU80b7YC0U7TXk9+FEsyJPVmjEvpKfrOCmFN8xSMffJYzmoExcRfBb2WSFtVCxnbawlHVYdtYz8Q/+N1ZA9cL0EKAo5QL8fHl25GECi8eY46GkffEM+36ohd82+AQ0mou2MOa1WUc2ve36HwhHL3APeqjnEtNqdDni33G3Pcf3iQJx1WW4gPQrwp9AQIVGkFkMJ6emO0ObQ5aiQDmPfOwE/yw0gRvNhOBtbFWICveBadlj0HNWYPF5Vakl16F83G5obxQQlzX/LUMbijWgUDe/N8uh2uS44rA19nh+qlpLe7bBH2kEIZIhGCmzLCld3PHO9MwT0kkUaJoUdg2RTkKcalgZS7j9EB1SyCX0JlTRJvaz+oGXwT2ZQ8R5++PQjPQqkwVRhtQP8tG7l0jAJfCpdJlF6JbJWZZdai7rvYRum9nOjRWBNTVp+4n+Ol/lrpA6m712lCZH2Z2g1jshKKdlmcWuxbDVLaxB8ebWQuViy1ONL8lJ8PARgC/v7AK1kW2B9eNLoUzz7FH4iHcic0EMydF79mzAGdkphNnnsZYi5BmZVGWf5kTICKspAL909niDcqwX24o5zfQFjjf8ELa55HV872HkhEqUWIEPQZOMyjK36MrzmDsuR/p/QWNznDnxEAp2IEpPj6hm+cfEi+z1KWHA8IGGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 136,
+            "total_tokens": 196,
+            "cost": 0.00592,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00592,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00544
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 133,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933916-9N1476ZEV16CezphOOU0",
+        "object": "chat.completion",
+        "created": 1796933916,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether \"Z, therefore B\" follows from the two premises. Reading the arguments as assertions, B, F and Z are all true, so the question is whether Z leads back to B. Read as conditionals, B→F and F→Z, the step from Z back to B looks like affirming the consequent, which doesn't hold.\n\nI'm noting that B is asserted and F and Z are true, but the step from Z back to B is still not valid, so the answer is no.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether \"Z, therefore B\" follows from the two premises. Reading the arguments as assertions, B, F and Z are all true, so the question is whether Z leads back to B. Read as conditionals, B→F and F→Z, the step from Z back to B looks like affirming the consequent, which doesn't hold.\n\nI'm noting that B is asserted and F and Z are true, but the step from Z back to B is still not valid, so the answer is no.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSjwkKEAgUGAI4AUIIdGhpbmtpbmcSDLOlxxtaVnq9oWUNGBoMM5TOQ9kqc4S7H3DcIjDRvlyScmkwKYxKeQoaMsuDBpMzwjeSb3iVeUuYgPmww4dDpXhN5dIsKJH87V4scIkqrAjvjzpRx48+8op17es+ZTIH9egvC/YwrlkYHGtOMBnnWTmYfoZrGw1fL0BFtRQaXyNOH+9Hf96jaR5ihq1o89rSXN3D6iszGjsEinpeLRBmu1r71oqUVY1ffLUFJqqVCnDIsaesl/I1liAHOyBktfM6NcMlW7dSsyDQGKjKru1AphHKq2O6fQDd1OqReXfcUnw9RHC+2SFvVkEFmgfiJDXJOOQrGJM5qvUMQNSNjpJQUNQOUelIF7o7U8Q5vLrxdve+JTrrsZfjdIRCe657EONp20YWNfZTuSYGcyon6xzMcxYaQUf+UNv4spAnPg4aXwb1kX4Rp/IxZ818VYpBPB9sLCEkDdElWL7bm0GZ2vhhISRZ00rOfTS4+oVrDU7oxzg2ZiZfdwHGTBcAKZL3NMfdN/z/pge2eV7bWVgVPVUhYOR7OcR57sAWyNDu/OpHJCaaDQC2mDvhqmBMyYJM1fzdsQyHZksDZhQu4gOINKSz6OrOPu3MbTN2zwHTGeA6Dd2ryN0Lway1RIFwq40ogZCrTU/OQcKKriL1L+NnuPKxG4yiYmNMtRcLXst3h+cVjdarJz+AUhwLzID/wvY8Kq7zzc4eC/axalVEGL2+N6ZUXCIYhBjRRJ5A2JLtRn5rriHG78eRwh52JQ+Zgw7oYzpC3HV/5zN5k/Y9vNqE5dJL8k2VrHULoA9T+5KeJXjJXHkGcAVoR3TRRgsHzQvtNlKH5ryvjDIuNll+ozTS0z9DiCXX65K3EIwME+a5rEdbTLEElOPuN0qMS1Fl+kGj/0aBc942YW8aEkIjCzEkEozAEI7HWGztpYBYPfX+pJl+XHHVN/nmnatUQK71154lUukhs13foa86rv/EMZZoyEXCmxrzlFtlKnCQyeidQGnknBA5XwxUMTSUOeHviDG9LT67oeEF9v6XrYNjdaaJFY2WDzqbkpgtQpb0gnaGfpniJItMb8NEEOyfEFDCnDrPhlTbP7aTbDOI/ETGJCstOr8V03Tg9OdtrYhkhztfBvgeRdGnevB0CKbVKkBVPXQrTkbU2UwFyclt86et0GN2VzJdG2LUGL9tw4rDzNa8oLpE0unf4rii+xQWpsOzw5fnuYCMyRn5r54z1Vcz37h+wOxoB8X9dnyE4fnMZHaW1aQ6LvCOMBmMDe+/ZJrpuXfbcblXfScto0kH+WS6vE72imGx6MA377YKzhBRELlMaSIqXTN8PkHgx+riNCUAo7c01Dt7YWA9c2ip5eiN7n1YDARGP4saEvcSbRwT+N7x44D6LbUJulhEIVMGgFDUb286kDeZ325UnkelX8qNUHnJ0IcFr1h9h8dc/3oYsUgMjNEh1NvGIdReFD6FTontkWbbBkiTqva5C+Pi5wBi34pBuXnOUWx80I8yA2u05wQ9vsWEscIAp2O/dPYBgYbY+j8YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 205,
+            "total_tokens": 267,
+            "cost": 0.008696,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.008696,
+                "upstream_inference_prompt_cost": 0.000496,
+                "upstream_inference_completions_cost": 0.0082
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 202,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933921-LItwztk4cv48dTN5lIiv",
+        "object": "chat.completion",
+        "created": 1796933921,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the converse, Q→T, follows from the premises T→J and J→Q. It doesn't, since Q could hold without T.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the converse, Q→T, follows from the premises T→J and J→Q. It doesn't, since Q could hold without T.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSwQUKEAgUGAI4AUIIdGhpbmtpbmcSDLonDkhkfaPpTAFb8BoMR4DhxBhN3WR7pxoUIjDgW+iW6GpIc6apl9o5PqvCVfE2evDt6fQXesFSUcusDeryfuVijZOFrXo90nz51mcq3gTpeGDCCy+toVOxpIw7iczCBzXvRkW+Dp9nOSYJCijJUcErma1LvLv5YxuXQoj7V7PLp2W7qIxLBj6nnQbgqBif4g+FTpewxyHCKmQ4cfk5JdAkrAG4GN4WVRe52JLUgRSu4sIrVoNy+p8O2RslaPzNrkBc2aKRy4za7jsr1xWrGZmXw8LQ/m/KEfPaNR+g5nUEVA2NGpbV69ArjJnCER81NrR0gaX+NxX1vWwgsNwKHZHBufde76oC5nLF0rKolHxEnQECaPozdT/h/EsOFXq9h1hLstZ8mZZx6/a0nNTtyBo86GAopMlVYhWuQXwtOvxcJp2/QU5WqPKomUJFmf2rBOw8TKpsL7Hdxwu6ip9kIvYwomdwfo/TD6fSg7QjxTP+RLJBxGRALsklHVSGA3JpFJQ8eweCZ9Uw75/vt+ti9g8Zs6WZp2NydD+neZsO63bvy7ed+NXZL0cfXKbp5Q7bpTA7IXJXkSZDAmzf6bnwzh3ruxw+hWOeilJOdhKNyHM0TkuoGcszvO0CdNmcoS77P135x43nu2AMqc/NcdkCv6jyHinHYHgcizcxCCOag3fgXIDq6wfJPyaV/1QCARBow459n3xFBHjR/7BBmpa6OvA0En+xYruRsEDY7wgNDuZMOU2PboVdb21ICnUy/i7ngPUntt++ugxx6ya6xyRGz2bgpOuT+0rwDX0ugV/JLJ2G6cSCH1KppbAmqe/yDR1UiLnH6aiaOpDK6qk1nBslda1ODkPub0QKwAC9RmcGaczS1r696axd88VnQ4yEOzvHZSm0nSmSdAfqzR2Zl2gYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 62,
+            "completion_tokens": 29,
+            "total_tokens": 91,
+            "cost": 0.001656,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001656,
+                "upstream_inference_prompt_cost": 0.000496,
+                "upstream_inference_completions_cost": 0.00116
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 26,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933923-xIfGYyG3j1FoB30vm5Np",
+        "object": "chat.completion",
+        "created": 1796933923,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether D→K follows from K→V and V→D, and I don't see a valid route from those premises to D→K, so it doesn't.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether D→K follows from K→V and V→D, and I don't see a valid route from those premises to D→K, so it doesn't.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSvQUKEAgUGAI4AUIIdGhpbmtpbmcSDBJJ3sqn1KnaN6YEsxoMS/ijwH2tVsZ2/SFAIjC+lzANu5ISJsqQXn9qwgjgDX4Ywlnhr+N8St4NAG5TyORqcsMfiwbhbnRjAeTypaIq2gQIMimoP+6yTi6HbPAYtk7ySCXMF/XTBdRv8+o6N8/co8SK1t6ks2fAJwRNmtDQjVQMeeaVhO3kO8zAPG7IpDG20oF84K4rWBgPqnegwl329p48In950W1AFAdbdKdF7YIGuhweL4TGAH7CjWvBmOrvGYksuTydbhFDqIsY2Ksl7e60jTFQRfFxmQe5cFxI3aT4IsgwKZOXcQ5xsIzRh0Klr5vmAyy2NO1OxY5u//Rqqk1EtywraGs0GOUh6TyumCSYDp8z7078SeIdXRJaZC8szYhBXoR9RteDKFqPz6Hg/RDBFLJ/ufj8KTST2o+pVsJ9lvuTpwpsE5AsZMkKeLeJtSOalVcmaTDKlwI749vjzML/xg19uyHp6PLP7qCM73QZWC/zKGVBNYQlzjAUTZuxhEQl0/w8o8VYEpEdbB6wzDDPZneXFt7tTKXJiVm3LXNp6tXQC6HYO/oJNj175QOpF1yLbVmiMYLOcK0wt8/pwoWhP9dJdGfCAq7bpO+uy8HAaGHpVZeiIHYbRvmKoa/zy3dspiQm0HqgJ6O4iU3ksprBilruXbWaJb7of0Hk0EuEvBsmEFhLh4hcBy4qeIDIUBncONm+7Sg7ZD1jQTbUheeIFRjvTc1UjIaFc31HLgj+U3Dm6rc7dU3apd302kd9j35vcnsm0WnS56YV+wOqZvSXRTjL5Y5p3StnwSA8FUkxYpkxIYTA7V/1t2nvPsl+McRziPjgg9cMmJBzWgkB10xcbFnrXRYJTp+KBZ1pO72ferpFelP+ZeVx99bqkJjJaE9GeJqDleG8dRgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 27,
+            "total_tokens": 87,
+            "cost": 0.00156,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00156,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00108
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 24,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933926-hlG3WJkTqRAA99juZ5uP",
+        "object": "chat.completion",
+        "created": 1796933926,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion follows from the premises, and it doesn't: this is the affirming-the-consequent error, where the argument runs backward from the consequent to the antecedent.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion follows from the premises, and it doesn't: this is the affirming-the-consequent error, where the argument runs backward from the consequent to the antecedent.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSiAUKEggUEAIYAjgBQgh0aGlua2luZxIMBCyDBtH8jykct/liGgyTVMm0JV/0+wLsuWciMKWJYKC+8XBKMEmyzUnCB55yac45w4ZRHQ1pEBJn1GC6yNu3qjbZBKuDECks2x9ZqSqjBJAt3oSyv/BI92svW6kwYX8hyq2E1S5aEoMbPmApXLXkh5+tJx/3Z0Haa/wRdkJvjc9ldHgtGyQrwtmqXzhpopasn7SjH0Bm1orcXWxynK3T/kOTnViQF9fKsNH3RolkotjPPioDg7VhHtYiQNHHZMpALrIV3uMvDBc/133G84T8LlVCydpMW/FjlWM9coOz77JhaEdxSoNIJhUGR3ev5sgDhkRoXHGC2mX9mS/bruinybc4PNu30SuP3KxIVJXH/MqGHhR2YzbCvhavqvRFBbZ3PY1KUpmPBGjYfqErYsZf706+svyIxL6xsGonOO9FCweuIeSPrN7mt+dV67PmCo//XKmUC9tTU353bp1Dtdt7Lf/HoF/9eAVQdIIkTdwKE/gc6gQI/czgQxiQf0a6+AzxiyETy7klle9ITTGjthwVdYSn+P3YhFq7RKPSin+of708HVLxZno9ex7RM5DlVgluhbMnm8uQ6ErhObc9UvmbWAB8QDBQAKk51hKeGPx2Glt+yGRpIMl1Akj8gMFVFICpsURQ3Px3Xl6HnX2z+W7FRuob10+M3AwGpcsDFOvfMUO2JXoP7xNT2QXhSah+f74+mUg6skjPRc9qJRLZDnr7Dsg9xUGef/8Ntb2R90ns7vanlVFGYD61IJ1dkw5EUBAjJzIy2Azr8peBmxR/4UHmZ923qnHmfnZuW9/3ezjwLANiPORkNYz7gEathYYWmEm+t4AYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 56,
+            "total_tokens": 116,
+            "cost": 0.00272,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00272,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.00224
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 53,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933928-uBN0tACvtjJ2McRCEb3l",
+        "object": "chat.completion",
+        "created": 1796933928,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm working through the premises: B implies H, H implies D, so I take B, H, and D as given. Whether \"D, therefore B\" follows is doubtful, since under a conditional reading D doesn't yield B, even though B happens to be true. I'm trying to settle what the expected answer is.\n\nI'm settling on the answer now: it's \"no,\" since D doesn't establish B.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm working through the premises: B implies H, H implies D, so I take B, H, and D as given. Whether \"D, therefore B\" follows is doubtful, since under a conditional reading D doesn't yield B, even though B happens to be true. I'm trying to settle what the expected answer is.\n\nI'm settling on the answer now: it's \"no,\" since D doesn't establish B.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSrwgKEAgUGAI4AUIIdGhpbmtpbmcSDFAE6TzBC5jWyLCoRBoMdhLeZ597iUKpa/G/IjAYNgdGu1a5ZTg/2OIHDqehWhh5y7KvyuhiCoC97KCy6F1YI3rccr+tjd3CsInLvEsqzAcd6XFviNiP8cugGADqCfqEBVH56V/NbnEA8BQdarj6Rag7WFKsqmcHh1++pMSPL1/WG+58XESQRC9iCiNg10Xd1RyK+vlQ0UjUXhTZL9m0suCF9WFXwY9pN++vEvNPt4t9PFb9knwkD+5e2PRyTL5XJOOSjFy3WAjLn7E45XgJspIUFSwbi7lw6J4sHb5h2bA+hLNLbiVXNxzpeku6Q3Cz1AKxyLtVoasLGoqPTprgpkeemJOpHmYQOnu+gv98NPYWq42W7V4rCKbmFxL1jHwgmSkXfnnDcHnWOL1/I3sKMui8vsVefC8twCkoztyUyAvc4Yejz3dbINYnVKls2csxoTAv9YQCd3dAZeT+s30EZjKyEm+sgfjS6d0f2vecuhPc84WJmguSMeKFtGNG2ZjVedUzIKysO6crbMQ1i59FwOfq6f0BQW+3Sq6pCFFdpglmjJfp4b8nspV69clm3lx+71/osX+/eBDDJrCK1VnRaU4kN685sGe5AXDYNHjIqnnVM2oupPJqa14dzKwnFlivvNPz+xjUJofqhwhapSDPCFIT9d+Zl3HWyBtUgTOpDB46ttyWigHIYgvxzdvSmE3jgvqbXwbctJywCrQqc9GHxvO2tqNqC1uSZQkm1X2akKsm70Nel8EhwOyFJw9AH6mTI92EZlVTmMJJyr0IbLjC4F68+kVZvQnC14CQSMvlqjaHO52vaE7uLyjvpzhNEBRl4A6swQBV+H+GQXVr64ma86SY93G8FkrGzVbeMykCwE1GCrNFulGEzilfFVAGyKBPrhviqWWbi/p6I0u4e5gMJNGxUZnMpk6D0Ae31shawWUxKN+4aIo4E0S6IAlyrl3ldFLT7WdFIB8KG0o+1b1N7XxOmtuhtrFYLOUFCpDlAbYbOFIYCDPCYYYMJfvzAWRbotfOFnRL7l0fWo2xOegUaFgH9V2ByrIvAePmWX/rwysUqvDuKiIW8tfrUVhT+cRcJJAjhCXY+qe3dROfn557xs5ogniOrFCVYla2rDS/6olHV4LIHfYU/g2QoCO8dsnTJ4Jan66Z46YNrncWuZfTOzkTjotlJpFosznXIGMMqTIOmabrLj0KRajFOHwWZehfnfeLfGOSo8mh7A7eU1SJW8wiqLU+8qyOrUAxtlIWsxBDz63Rn/1osAaUheIdYuQAquPp2DPvRNJphfhsd7SsmQZDZaOzR8IsImeNNLRCTm4YDsXPdRfc35EvtoY5+SiivnShjJ8LUIe9jQ81OdJPReqBa9OCT5w8mKmszQHmqJPVh85Nz4slzVYfdrIYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 60,
+            "completion_tokens": 160,
+            "total_tokens": 220,
+            "cost": 0.00688,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00688,
+                "upstream_inference_prompt_cost": 0.00048,
+                "upstream_inference_completions_cost": 0.0064
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 157,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933933-7JLkM5qsVRlPSNnfWhGW",
+        "object": "chat.completion",
+        "created": 1796933933,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether P⊢J follows from the two premises J⊢N and N⊢P, and it doesn't, since the implications only run one way.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether P⊢J follows from the two premises J⊢N and N⊢P, and it doesn't, since the implications only run one way.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSmQQKEggUEAIYAjgBQgh0aGlua2luZxIMaENk5qX5T2Bg3Q+MGgxw/y7ItZfTUr+KBLEiMGs3jvpJJy3PUK30pOrsyO5A4WJX79Y8mfdBc/28cUn4Re4FR8rQIes1knIc57zISCq0A9IgTWT+Jb7VU4eSZ1exw+eDftbgdHm+0CYaDTMJWxRnNaaK2RnmVM+5BO8/tzTJRZx2V1ZjVSdONHXRU17B8VK4rqodzW4bKKj+muKUr3sxlIHwTAA41Xu5/l7J8pCh1+9+sb0PFT43KoXjf+fyoeZJOYv+lbz3A8PvzPcruEXB1ZcSBGHyANM43DRoNUYr2zNXaOgsje/eQi0I+C87Zo8SlMh2b/zU+7E33bK4QxVQkHeTuB7QOkXYs/+4hznkdYOJTYT/DJcXaTXkCbWALWv3Zx3nPfQCqIUzK6G6dsODWHcWxbqsqTIr4FACSJ/mjRmYodCtP34g6cn8oTQubWDBATsJvycqpCyYg4JY2OAK9xURKziM4DMuOfml/6Zy6mfMkjVc9hL2we+3haOte5GsuxjcJaCxQ6qLbF4hLFWrrIkG1Rye3IgwKIp5TrcpUXeK1dFOcUZMB/nLRVacoY2WzNUwQibMdoyISu9DQMI4Fj6V5y3fqLFczflgjl8JuZsfa3kbwdFTtGlH0P2rm8Y/6DYm8mhHflTVBiqTxVthVyo3SuFfrKyoR70QsYk1cUJvvCcYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 29,
+            "total_tokens": 117,
+            "cost": 0.001864,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001864,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00116
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 26,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933936-pdFWkrDRGcbliKe53T5S",
+        "object": "chat.completion",
+        "created": 1796933936,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the chain A→I and I→F leads back to A. It doesn't, since nothing in the two links points from F back to A.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the chain A→I and I→F leads back to A. It doesn't, since nothing in the two links points from F back to A.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSjAUKEAgUGAI4AUIIdGhpbmtpbmcSDPiIV12rSC18wNLhYxoM1eLqCqcwdm1zYCy2IjCKKcn4OSpX8U0FkNIG9vu2F4LKEobzQYPLmBV0/0y3YC9/jElyrmzvX1Alm3KdtYYqqQS4qdwbz+Y8xDJIHvepZ5xe53rrkibrHdY4J0rmwjfFlNot9yERpiDPS55rLjX2uyXgyugjSd3zxvkrwqg8auUB326SocxYd1oOVShAdufUf8LmkjnX96jj+bAGriZF7ku3LK1aDQorlBFurXN4mF8UGPTB6Rrx+tFgljksqN9Bn/xtdl2Nso5y1wYpr6FCwlKroWesbGNCg3RMjCmOVemOFcUclI6EK+NGAuhdyS0M1kqtsGqUuPg8v6/7+VP8CaemNxR25N/ZG+tcuS9isAohFWE1JPX5kwgCMT84B0rH+uh0q4rTV0hRlQDz3vvjX3rKsa/VV7mgl40CPXeipKJPapvBi1EIgMcqwWuPKy0m9YEvIS2RcWqGPdXOPciiijIWmGLODDsurwyC9jEUL2h1W5DVdbWAML8yXHznqEnKf6r34GfMlv/HQZSBgAvgJQgIT6FFEUSHyOE89lGkjSiYZASJgo5JEBCoT8G9RUxJo1e7rXtdlqGs0czwxAHaXI8jsfz/317FC55KuOf29oRSTkDAGHPQQ+chanx/sELZIpfIGpxH0BYvtwYuwC1JWfxklOyT5L2cZGkeUNKvYaq7qF2v/IB5D/2KyHvo2yyMQSbkuIURAPSo2vporaTp55VK1zk96msM55dr9vrFjoqPnKzYKWSzEsaTRARGXaorQWoIetz4mwtGn851iRuDM9Huw/tup7xT1Q/LC80GG7gKPzH6I5jdZuo6GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 23,
+            "total_tokens": 111,
+            "cost": 0.001624,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001624,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933938-T9k8VYtu46NMqh7MB0St",
+        "object": "chat.completion",
+        "created": 1796933938,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": null
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 3,
+            "total_tokens": 91,
+            "cost": 0.000824,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.000824,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00012
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 0,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933940-kXBPMNCcwOH9C8Ezg3Ke",
+        "object": "chat.completion",
+        "created": 1796933940,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm tracing the chain: T leads to J, and J leads to Q. Now I'm checking whether Q leads back to T, and it doesn't.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm tracing the chain: T leads to J, and J leads to Q. Now I'm checking whether Q leads back to T, and it doesn't.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSjAUKEAgUGAI4AUIIdGhpbmtpbmcSDJ31+qzvQKKLOCEEoRoMZbg13NOw4GjtAs/rIjBASCpINltr3CKP883jGm0yxlVJJjf2DgQPeOT/VKkeIBEz8pDL8O02r74m8wu1D6IqqQQ6N6gS+gH+nksz8/pWRt0F05b6rlql1JAXtYASq7Eivv15v11W8fLmYIXChGe1aPh3mK/UfWt85ufZV2j/mcMxXb91ZUCCXVhbWOT9b88Nct7Rc3oKds/1Uvq1/wB/G7//6yW5P6MSVauuOu/9ZgaFbk9waZ41TGFJh9LxE9Wov644DV5XHJLiB6vwdDzx12VdKsDx0tPvtgF5b22CZk2OS6+wjLQ+na9bn6ZXnj2675KvmjXOo1oYCnAT7IAb6WZplkt4XUeW3mfrzVY15ejhiNiH3Gc/x9XD9KIxoqbI8ULDYmW41E4CRkItHG/6fOJkCMaEy5QAWKlLRF650sNlIE0ZI+dYXMNbQqy+tC7WMkhgSGxUDTU4PB7HKJrD6uQeWgJoChcJzLFkOFSw8T7HoYHb+yACcCEa87WwYA8EcZnbRluQtKK8PKHCTEF35K8YhRQ2geP0En4Mwb5E11ErDaew3yw/7LsAPIsi5n3TfhYj5+O0xFSgiiw7+H8XKo40w2/ypTZigiWXDUdFrlohVNGDUPwforlnd3oobJV9NcqizykBwKPW1R9eWoLv01fQSNXjeXR2XWAcq/eexCpapW6rs2yAc/IicTytg2Frt5NdGlWp1v+nlV/biCldMAw4cLXECLMYAEa5TxEfaEhBkIX+s9VdMDVg77GVwL6PG28Qof9Jm4FcKsAM8HRrYxIc1VEVfw1NZzn8RxwMoUq9G6aWX1XqBNQ1GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 90,
+            "completion_tokens": 25,
+            "total_tokens": 115,
+            "cost": 0.00172,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00172,
+                "upstream_inference_prompt_cost": 0.00072,
+                "upstream_inference_completions_cost": 0.001
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 22,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933945-lsskeJppjcOcaJcT5fG2",
+        "object": "chat.completion",
+        "created": 1796933945,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether B→E and E→X imply X→B, and it doesn't follow from those two alone.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether B→E and E→X imply X→B, and it doesn't follow from those two alone.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSswUKEAgUGAI4AUIIdGhpbmtpbmcSDCmPIFKaLJZsSeKQrxoMKHGIVuEN2VRUR/7XIjBRxVVR5qtZ3vpT7lrBK9lG8vJ3Iyt6wrSlhwsyXa7EbhYg85zyBIN1phjDOnhFXJEq0ASTGJiEddKhZEDyVYdzxBefnFjvwHxZsDyYFDfwwzZVFqaGFm00W1nXbQtON7Tmc4EQPj5sUsCeQ7vK6YNfbobfZz6onoX5D47JQKdkSxiA5Bs0rhj2WGxKvFsZjxnJWjuGHjTCH65dVZ9Uvxdx2u4Hn+iUF/n9t6CX1Ack1hSH3eAY6Frh9RqaCkgCEtMmpyKwAp7E4iwGssvNxaAYmPfDdnc2Gv/LHWGHtnKYoSJz0lQt+cKzMa1pWvVPyzZBve3x7J28uSeJ5wyD80j2p8x9KH5zdlFdDWWnOBPnFAq3Uek530VLCxVPdHfOfBO7ZkiNenSMsLrl0z+5HwwazDdkBV6sEF7W5S/k9HZpdTKx1QmEoNdnSEFOcSff6fgHM60xw8lyFplL1wGfQpLcAhByFswfSxBV75BUvqq/AW/oYnXb66nrxQx2VzdSaYN6cBySuP22/DOI89rwfeWVXluLZsEbsMTa7BHK4/lx6Th6Wa8r2Y9HKhzuSm55GJdqve9D1Nw0Wpvrhwgk+8x/vEbwCmehbmyXhad2v5zizgGFqXmB2V5RNTQwV2cfg117XPbvvSYJhKfO7NjlHkjnNTmDphw2ddX9Na9T+ttsh3iFFX5/5YQgyGJiFX2CG2V2QHsWM9LQD/fHc24+vd6s5roQIZIn5IpjSiW0U/lFjfUVs9MDsQTLEKoeJFyIO7+6BNEotxZZqqusvHX/YdjjUkqqg7Mt3w4O521U7Cq+VgKofASvef+9byhpXgESEe8R8V0wkHYb3VTxOdlIOkMA+VQIGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 23,
+            "total_tokens": 111,
+            "cost": 0.001624,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001624,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933948-rHV2fuWHomMtihp9VU0t",
+        "object": "chat.completion",
+        "created": 1796933948,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether P → J follows from J → N and N → P. It doesn't, since the two given implications only chain in one direction.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether P → J follows from J → N and N → P. It doesn't, since the two given implications only chain in one direction.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSuQUKEAgUGAI4AUIIdGhpbmtpbmcSDPmtnCHpatE3e8nlkhoM2OBUkby1atKmin2IIjCmKZBkgCev+8vxgxyp5FcG8SxERVAY21VU2w6peXBod+XgJ+pvt7oQy/BBScFd0AYq1gQJF77wnxD/w1jOe8mteqSiRzIYNbwUPulPqHsuEsIplM3RzVKmWnT7Woejn8hXPLBgGRWdv1SqZXPB790+nSSrTIaIDmYTS3NzpZBQAJQAlCzZXACjiDrY9L5G/niT/3wGi4ezqvo9JbSOuIp/Su85hJiF4E3aDQo3aWqDBjbMYfJmkdNn+RNfZff/8Dche8pzxAPtJ3iklEk5s4bwCTcuAhBPfAmHr4IwFW1sdkRfKwtPD7/A0XkLOwp+E8Vi0EOw6knXEHVWqd7v2jzS230iYQS2YInbn8ymShj+wKHRUWtfIiQkbjqNPZ2s6ytdBsYns45i8vI4oKnR+JspoBBbRPDPMsb3ZSvzhVNzd8fsOp7DisIFYlLH3i4FjM68tpAnjalPfLm7U+P6FHGfpKeMH9/RRDxX9H1yVviuyY1LIF5JFVPXKH0NgDnqOFVXUN8pV95jm7iM0RRkN37SMGUv3BifB3jyoBB8FTeRW5O1def863cwrvHkQQ0gYcT4krwDrYlcqm99YjrLoIUMF9K2Zxgc9PTnlS7FDvgvPoixEUOZ87+o+/gl/Qvd+nh4xu7tLd01Le2/kGDnEeGr1Kkv53GsSZygHBi6mGDCnhASozZPsFDmQk29d5nKyBDoiVlmzNBoggZgMSkwLNmPrRj6yYw0WNC1auV1gBwKXvedixElPwF51DRrTi2hvFOTRjOPZjtQ/9/0U01zW47hC2pjQZU7WSW87K2Zm+O6o1zJuQ85Jp/qbmbk88+ybvORxGL7jBCV5x0eHV/po0HVoadHXg2x+YgoGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 23,
+            "total_tokens": 111,
+            "cost": 0.001624,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001624,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933952-SNL7fstnNQm0tu19tnNS",
+        "object": "chat.completion",
+        "created": 1796933952,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether F ⊢ A holds given A ⊢ I and I ⊢ F, and it doesn't; that's just the converse, which isn't valid.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether F ⊢ A holds given A ⊢ I and I ⊢ F, and it doesn't; that's just the converse, which isn't valid.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSxgQKEggUEAIYAjgBQgh0aGlua2luZxIMaSwj5kk7gUktP4GXGgxZKhrt6TyI8x1J1QsiMJwB2t2xNbFzzOurXNsW9giLkZs5yCZkO3GCbW+1HbDynRAu4T9QNZsyukpFFBTW+CrhA3Gecxza0Ab4jkmZFc+aa0Hirr2RByo9eNoNDwf7yoDkdDCRIzkk6CIgszkOdNAVRhDNgOpqnkvQUlT/6gbXEojgQgEj8qlCz1WbF3Yoxc4zAhqavcaBWPL8nI6TvMJuqwzPWjyOQSSl2cqivQg2oTT4c5fFjRmeK3U6CJOEPJ6VuKMqJp1Oja37/c13R7AEwz1Go3q0w5wbVRp9M2Tp0rD8gM0L/o+lsoCrUpetIKfRzKu3bJByUzIGPcRF13xq9SDpuv3FVpzsqvyoFBwMxAEgSngc3OIG1QiIPP3MADZUpPTcSS/5tff3lcJJWArCB6uZmqgQqShQD2vcIaCrBuo0tQCBU+lWuPNr2g1TKXaHwQwK1cT1zO2XgiN+Ripg/QTpmp4UQ7Uylb+aC7mV5r/55v24yGc6oyfy+GRtMCnN9w+/OHqC7PEvaR+bYBGC1sx2jCT68iiNZEXJLtFicfz2r0u3vOuoeCo+N9dYr1Ye5uaLo51lM8mRkksXHG2PkQ6DCYo+Z0bHJA7HrwjdVgxnGh+8+oCmQBq4TgzL+b1ZiQ8aPofS+uJD/4CVGl7srdNLxeMdJvH6mzfevuJ4kxBzDe0bnBUB4U4IlGMs57YeW3egvn3vhIiLVJFULaAIILAYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 46,
+            "total_tokens": 134,
+            "cost": 0.002544,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002544,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00184
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 43,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933956-OC1CvJQrLel4mVh9wx4R",
+        "object": "chat.completion",
+        "created": 1796933956,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion L → B follows from B → X and X → L. It doesn't: the chain runs B to X to L, so it gives B → L, not the converse.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion L → B follows from B → X and X → L. It doesn't: the chain runs B to X to L, so it gives B → L, not the converse.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS0AUKEAgUGAI4AUIIdGhpbmtpbmcSDA/vqRGg4T5hEwthNRoMbwdMl1iQUmA3Nqy+IjBz4vxXeEOJWBSbTf98WsYxanXf/PgdqsmuufsPKt15AefRZQ83+h320bBH2TUO1dgq7QQX/i2mzpKJg30UDY8cwT7OxP7UYekbm667KP9tt/PcpoaR08WcuH5BcgVI2Tekn3euL7ZOjVJ6EsfQy1++rrNh1nr4XsFNOHUKdzhPan+MK2biXoBesurPQCbYgBZ2AzG1zj5zS81sUW+d/UYeMQfnbUlxqS884wEu+1xUw2sz1KjImBVlHY8iShLO2MsP9D/UNOrtT4S6vDVvMvAjuMqqPb/Sll0r5xpuNsXb84ElXP5Y9+D/B3cd+JR4xeOg/uitZV6neqGQsMPlb7O0uLr1sK8Yo67XfX59Ziq4CSL6enrDPoJ+958NJ5imtqqV652ksgKCPo+DGN4AtodPu8pmfRUq4yCy8kU1ZbprXo6BN85ULt7YWf9KNypQmliwiv4Z8R8MfJE16OCeo2DMbeDDhMOnYSCDKB9RQ2V/6yfWBco4m5MJUrUMTL7pAJMe+vkPXllNDbCtl66XXQBrMJcgcgZ+vwgHMPxwiosxIV6yA1gMJc1l5nV7hmDRE1waiaR/gm2nW0VhPSldseGxRuyWyNRkS13fGA4FJC0jZZstsYJZkBOqyuXEWJ0BzUkxwcVHsvIezBG/ofTCQacozHT6+cSoDWWCbf9tLUGjb9ir32vAh9hz7h5Cy+2buhrybWZeOgDWDljjMab/ilri1FUFUwp9A2YVJ5TMSAPeq3Rc1odk/DFPyl8A8G7bgg3Ei2dZs7Cf3MqMGEvwmdFD52quB62jWkiniIOL6G/yRDKeNyjp5bQBWDICbeFF56OiK02m7hYfrbN5MOik3jjWRe/MV5MwxvTmZ04pCl7aIwB4VyOXBx0pjJy+vxPWwb8YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 33,
+            "total_tokens": 121,
+            "cost": 0.002024,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002024,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00132
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 30,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933958-4qJ7k9K2AtsSr8M9XR8q",
+        "object": "chat.completion",
+        "created": 1796933958,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether Q→T can be inferred from T→J and J→Q, and it can't, since nothing in those two premises links Q back to T.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether Q→T can be inferred from T→J and J→Q, and it can't, since nothing in those two premises links Q back to T.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSkgUKEAgUGAI4AUIIdGhpbmtpbmcSDCLwSd6J/6NiTqPmxhoMjcZywL2N27xov+HsIjC6mWwYt9GSNj8r1hQF8FbyU0HdKf4V4AOrRMqxPvfoyCJ0M3ZKCKdPHQx02HDxGiUqrwTwrBs+IytnMi9IerjsMMJn0fqtSNp5ksQOx9KLyFz2GCDiFtjpkwAa5waskEC4w3JnQuBYuPeVWuCWOAAo8bn4lgGXaDg5JR+6dVLo33ckv87RubvXSes7zMaTN4QheBLRrYyrc+FvtV3o2PM4+RyJfEgxP5swDaL55NINlVdohdL3T1L3vVPr2Y6vHAqNgKbAUcGhb4Nb/t+5KsFHyH9tDzRfFWTR1fG5AfvCNQ8r+6nyGxu4F0jm0oxUCZLUpgvEXkrxtqBcbKxz3tjXK+U6GENX9mbJtmarzudca8QJJK709q/XkAPCoDfmJmjA1qZG2N7MMyFnF4eT+ywPRVSCqGfnSNuHbEl2oViu5ul0v8Sw1DI2RbHyu/tX576oYmsagb5CLXFxo52YrQkmBZmU6lUlDfT5AdQVAFw8NNEefkd6acboqz8NvBFhjB+LZKUbSYsfcjGrJ51bTLaxaWSAmiNodqBNi1sKx3rxQn6cChZlZgL25FsIerxUbeCS1R9+QasfN2t03ZAr6D3wk18aAPI1lqQV5Vd33eRTkc7mtDb9uv42rrAbDNZWiAvUrJOcabw9GFkwoHtSJbF74bUPZRdbCnvO1/2om4dw85fVemY17sjTglXTWYcyJuASfRMmthSb/x1eNyTe7V2vXkZee91VEBFUtmILoC+XL5apauU1BbvbV1Ty4F/Q+uDqNNxZauFsLBy2cGvNZSwtlKVG6x3AJHAa5POGRB8d0lyqGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 90,
+            "completion_tokens": 27,
+            "total_tokens": 117,
+            "cost": 0.0018,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0018,
+                "upstream_inference_prompt_cost": 0.00072,
+                "upstream_inference_completions_cost": 0.00108
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 24,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933961-MjQNG5WJrvrsFFNWuBEh",
+        "object": "chat.completion",
+        "created": 1796933961,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether B→E and E→X together imply X→B, and they don't, so that conclusion doesn't hold.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether B→E and E→X together imply X→B, and they don't, so that conclusion doesn't hold.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSswUKEAgUGAI4AUIIdGhpbmtpbmcSDKbKZ+UX0l0s+5yqChoMMX00aEhYlS6hj7cRIjBYUmVYxvFZpJj14kebnYSOUNdXHieZif2rjAZcRFHXPyS8yMMDP6lVhB3Q0Kw9Dtkq0ATRKH1uGT/8yNECC9Le+XWSCPyOD3B8HBLSxpP9AN7VH7TSh6YTbYxP27/rm685n6PUAAjV5jk5OESvI+Rox83warP4ArOqXG00ZPNXLzAlt2cM/dpaSOx3mJssESJw3e7L/dbwyYwfqNwJHi6/5xor0FcABV+Bn3+tgAYU8rlykeNEoVJKQ/y0R33Ip2GnHs9hJaCNweu/VPIIj65Eantq61qXy4B7iCP0FRqXZ2dTKOsTFRxQxpmC25LWUqEVkSDyE/lJMUERvh0GrrK0ZQGpQpbm2vBrFpzrrTeZcsgapKQUiFhn7C6d4W5sne4xZLU2RvtHZXMoONI0ED33B00QjBMAMw6NaXMMvxDMjIgngwKFOe1UJMbZbD2S4UG+Owb+F+lMEACC0ScxLvmQP1XWKesI00y29vRDsvV19uVe0bPWkU5tPQ9ZfV/DG/tDS+hUdCnPxL59/5T5tVid0NTZGvIL46OMj+3VyvBSN262DhvZRMkkXDCnAhQyGTaSmhUOoqOV95IoG36LRYqAXBQoVeNspNJl+pwQNKldqUYQH1FpjKTgGMHRWWR7QXz7xRj/zE3Ng2lgCKM78n9XIb4icvctmNv8afHWYNphkpYJWq3JLKj1H1l8Zl8mOrp6n41vRw+9nC8CpaWvdjezEajeuWa84EGpuTjuN3/+N40xXt+WziBloYxTBHA7s/p/C3ydGcx4PjUSMil/5pPkkU3wxxmIAiUU4P61s7FC8bj8IT6nDR7kJSRLnBIBpfS4z6IunStflqidpFdvClZBN4ekGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 88,
+            "completion_tokens": 23,
+            "total_tokens": 111,
+            "cost": 0.001624,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001624,
+                "upstream_inference_prompt_cost": 0.000704,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933963-N60DRUGTFhaLfSEFayHf",
+        "object": "chat.completion",
+        "created": 1796933963,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the conclusion P therefore J follows from the two premises, and I'm concluding that it doesn't.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the conclusion P therefore J follows from the two premises, and I'm concluding that it doesn't.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSzQQKEggUEAIYAjgBQgh0aGlua2luZxIM3LEpeI1JmvRcEMFCGgyb6uAWKRirbqNe7xkiMIOzZK6vt2fWGNyK4p22u9DjYw9QQ3bvbx7Gm1BXGil0v0gyCP1V+IM3J0Rfzv5JDyroAxjf6LVveGDGUj4l3FHwJAhLo/x33pEF85JcTtSmA6NO+zhLAOAA4pWOq7SWYmHe0XlRoZbb/fMzbMdtlos7T4oSxnV29jXdc5d0LwHqUpvc0TXMeeQsVSAulESu09mQSAf6yTKcwG5kMp/DbU8TvTi+zIi61ealz9gSgjLXAcDFT36B0WpWyLbno8HQGtdYYjxAgTqlNf9wRLDkO2TJE2NotgxOWyzpYmj33sI3ztHACgtlN7Drpo464g8urcpIW9S3Bhx+nO8Qs/ZQ9mGcnOAqI2HdHboxGZ+70Pmuhbsm2T14kPI6NfZ+0p558REzlW+HZPNZTB5H4VZYuq6fCAlObFLXD9VRTt880zNdQ/KKePWwzrN8LLtYt6w8Z2+6Zp4oyXwNh0y0l3R7QLvKfsaHIPAkMIWxc/0BCqsgwvoJpeZUEXrfn8Z5ZbPxhPXrFLq6T8s+vOT7KOB0RnfRlmwc//BAFgaagGqj8DFeMk7gfSAZsVhNirsL0LsiiNtj2lO+7o9MW4IiBeTBvNqZUneZa1tvf9Brd3R8HXQ3rjaE4xopkHu2i49nvzQScj6pHmgfamSoqlJw1iLSa36zHKJQJ9xQlLKWQFKSI8U1J32U76IToK+J0iFEObGN2zpx9p/iUYsFUEm/GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 40,
+            "total_tokens": 113,
+            "cost": 0.002184,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002184,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.0016
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 37,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933966-ID1Pu3LN7SqokMwaVj2d",
+        "object": "chat.completion",
+        "created": 1796933966,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether X→F follows from F→M and M→X. It doesn't: the two premises never link X back to F.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether X→F follows from F→M and M→X. It doesn't: the two premises never link X back to F.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSuwUKEAgUGAI4AUIIdGhpbmtpbmcSDPWLv4ZnT5LIf5ZfvRoMGZ6/vugk66nWOFDQIjDUg0Jyd2rUYZ5mdX+CMMAUVPtPuuTOnoYJ0rv6qlfQ7R+LomX1i9WuY/HO7o8lyQ0q2AQ+e0fsa6MWaxZzsfC0/bMeh8bBiUnTl7TD5vKEMAIU29akcIF5GC/LI8BlGwcDM6OwTekCLX9A65KZ3b+VyzikuOANSIMr+BaE5itiS4AGy+DEE7IiItYK4D4zsF0g/jQ9fA+7d3oPcJlG+VGBJtBQjPilrvZmhfDmQxMcOTFx5bXclmT10j15DQ/5w5zLcmC/TLswoLqsGc/RsyQEMMLrHwM39nQmwJ/QG7496NJPGFcyCD+et+ROozsVhCY3pB+1SaJ3yjFp/6uoWy1GD5EsvTU3wD3jyqpQdJPlI4g2+UQLQe31jOpREFQD2q5pribB5YiggDgBfTN7s9SX5gQQoMjwcvw0KeBrQjHr/yLmIQYyp0yhhrMLoUx6lN+owoRZ2dWThfM5B1JT8BG9qRlI6umaA1bRPPaGQL+psDnjjM9n6tCdvOtvUc0o/nMQVgQIcpEEs6H771ps7hCsYpVOKjsfx+oBgV6bvjKM2cNlN8K+TYRTKt8FLrKB9KVB8IR8IvTwDwdeSB9Pl+Kojb0tlQnUQ39MQqbQwQ76i20crP9JyH90YezOex0Qoh06roKxKJuO4DVhbuGkBHCIBr7Bzo1fFg5Vh5VOtzjGw8DuszfSXVmzA2fWuPKgMJL9j2swIfxWe/i+xksDkI02DqwAHgLiha301CRQodZvO/E+3Xyo+dYp12fTpMLYHnHee5SmKfisVZG38h5IFFagPVJp1PV8WWoRqvdiyHzzrolcA2RNaU3sP2SH0rujnNLbf5axoPT5jHJBg9FKSveoI3zY3bxS3KC6QdAYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 23,
+            "total_tokens": 96,
+            "cost": 0.001504,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001504,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933969-riFABSThOiDeNnjAfmxX",
+        "object": "chat.completion",
+        "created": 1796933969,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether \"F, therefore A\" follows from \"A, therefore I\" and \"I, therefore F.\" F isn't a standard categorical letter, so I'm treating these as propositional implications, A→I and I→F, and asking whether F→A can be derived. It can't, so the answer is no.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether \"F, therefore A\" follows from \"A, therefore I\" and \"I, therefore F.\" F isn't a standard categorical letter, so I'm treating these as propositional implications, A→I and I→F, and asking whether F→A can be derived. It can't, so the answer is no.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQS1gcKEAgUGAI4AUIIdGhpbmtpbmcSDJxXmefoF1zNr0g1vhoMPAjljh3XhKARi64YIjCYJ87RXo/IJqYF6hl9mzV6eTZRpIEAjuIyXE9d2e/VT3qitZfzEcXDkN75/Kp9xmUq8wZ19xY1soNfNYGWW4JeNgP3qgV5+SxEc0exrSnK6vdWjKQOwy+al5pzWTUSoGouSECBzLVhcFJeK1sO1jjm0bxFS6g+w9/izj7PWOepW7d+nIxUSpsfUHqtsskp+04A4w+6pei/lCzjBB/HkvTBZMNNt24rU261eQOtHzlvoWSoEHRXrudKcH6FZM+nspIBU/7Uat55fz4yGDwvTQ4hXIhMkNcMERmudehpXyB2jV1YoBoy86HUroKotlT4RMJGwumNlHLZ4doMK5gZ0MH5/kV08Nsk1orl9Yr1BTru2TzGMQyeaxixcm/WKWfCgAQKUY3IxMr8sCZYMqMmglLKnhTwVOd9L5BHPdEJea0r78htaVAeLpZfqGDp26p7ZBVO/zdJ4nu9L4BdzX0t9t+0V8tvNYilkFJREOkLsFw5WkHMuH5styy+C8LIfha/nUCGb5WpRpAE2fXTIELYTu/+qSyrfJXaL8P7lpUxHLEH1/1RoUEBddm3OJKw3Q6QzelwoKQsuUWVIOK8k3932Xf+fxbmHGZxa5H4YjHi0eiSf7VLWSIf2e/937HWa1FvVPIn6x/y2kZ1eI9NyiLxsVWL17Du7ptvataTW7DfW4dOsKOROUIU6RDHPrMloGYKs0XJdFNWrWylMqX4jFf/7Osy+Atwodu0gvl2BPrqPJkjLshQhkTrUSrJiPzlV2Q9MfnT7d+9xbIR3/r62LFLIOGear7sup6TCK3bKzk/pX5okUjrHgTvqskCDAC5+QbIS4M2zOsaei0xs4pOhg8+XOza+jCXGhJVuVIKO5JHzObFFKF7f6KFSuauPdkSZq/+LAgXe9smbIotVV7DAuNn5H7vxfjb+Zp8wx238ZVnHJBl3Snfyk3j2wVUAScC8ASwmyUXRycDk2/EtIpbzk2uoqd6zV3ISb6HecWaqRBG8XyhS3YV/peMrRQQYR3C0G3HVaIPGF1FmtoYZvk5Zr2hmfhAY49drMvfpFNPhKenM6BcyxLyDj0mbkoCdFsJ4QK+pzLblsvDX9yEmyUOf9sCxkk3XF5yFKt3c9U323CGvsZS1vR1fgkR3WkyeRO0pOy5IxRQ/5/oy0Wl0BcyXkNaFe1Eq7Fw2bd3150mXm3mzSRrmQEh9RDT0jcu8UNgus2W5de6UAMONdSKFfTUoTYCVBJBNW3kk+LBGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 128,
+            "total_tokens": 201,
+            "cost": 0.005704,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.005704,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00512
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 125,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933973-yM2LngQuqELHLeMCGrya",
+        "object": "chat.completion",
+        "created": 1796933973,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether N→E follows from E→R and R→N. It doesn't: the chain gives E→N, and the converse N→E isn't implied.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether N→E follows from E→R and R→N. It doesn't: the chain gives E→N, and the converse N→E isn't implied.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSxAUKEAgUGAI4AUIIdGhpbmtpbmcSDECrZ1QsBoMQJKY4BRoMixYYykTOKp8BrYwIIjCRaTtDuLPWkkgTx6xYSYWbHL+5Pn9GiFDkU2xlAL+sMkA0I5Jy+Y+fewLHN9hm37Yq4QQb6kQGoDn1vTo7ycaCv/TkB+Zrbs7DXd2h6vVxqWpHba0UpG1GDWzn0hJGWrR7QfmfIdh1x2KSWf1pPtBkpni7b24uPtqY8uiACWwzsTKl2bpA/rl6FOH3Psnd4/NTIaMxnZxvze5hRK/2T40BjZR/btx77mBeueJ+WyA9hm7gD1aWonHErfArluEBzzHsy6O1qV4jqqdcrVCDty4ZN7tHlqSOvoFM8BXZd/mhAWpGoiHlZ8iuZMkZRv3PqpPNfYnaqO1CAfKVN3iW1lsyUSy7LIYc+MqaIcL4C24E/UJu/xb1+mYrbxrNXRtjzVfyrh1YBWw7XD460TSzf5hHBqpi5WcfN76D2hghtgQ6zJokLHGw+i/oq5Joa1AahXdETMNJsz+uwrSAIU1R34JBBkiIUV10g3NUIt7tBa/BC/J5KaGH3RLQzegf00ZHaodiHS7qe1nf9zTbFq1FCkpuHhAknNr+TIUFKBV9ATqMJvoRdowhiAmvx4+NxcEqD4St+SvOpITyWzRAQ/NT2PgJuW6TXmlndF6I+QM+0ENhzSo5HYDLA9fy+EMLSTYXZTxJOhHn8X4b4ey2Lnp8UyikbbuvjQ3sM1HtEA1OYW1jtR5aEzKExdyEpfSPV3cRNjYSvDW1FpGnkjmuYmfqXxsyS2z8drWRpF4i+eyPkf1YHqJ7Bt7JHYE0wXTSXJuiWjZDT6HbXNwgjvcW91xeSWLPHUB7tYUBIhITdWwHSa8iSUaWBscw5VzvAR9AXk0UMXkLJCQFQ3GIoTzKnZlfxHyjuEzLT4yYJEdCd5Pq7HzT/I6PNj8YAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 39,
+            "total_tokens": 112,
+            "cost": 0.002144,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002144,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00156
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 36,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933976-7FOVBXLAaTGbSAcM3Gl6",
+        "object": "chat.completion",
+        "created": 1796933976,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I have B → X and X → L, and I'm checking whether L → B follows from those. It doesn't, since nothing given links L back to B.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I have B → X and X → L, and I'm checking whether L → B follows from those. It doesn't, since nothing given links L back to B.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSuQUKEAgUGAI4AUIIdGhpbmtpbmcSDB6jSaD9UQXELRD+GRoMmDYzY0xhZDqDHGqtIjB+V5Y3iXIp1QB/C7lFSAo8T7nMoMSwO86kSX+baXxlvwmclEwZJ8Nhzs37uOzp4+Yq1gQgGsCUctc9ijDkOfa1zChzZJZxNbuQirihhVYFFPzmxw2rvT6BQ8SnZviUZm3S+rPTG2wXBj61LyiqvrWKk4tBLCgjUCkVnDJZ+QqpV6rwRNBG96gNMa9kFqdmsP+3rixRyJKeMd2kqJwGoblvtwnOaWBhVx9H9CRifXoTMUrbtfK5WHdrhB6vWAqIFXE24FfH42dMSGql+OfoMiwd6LbEe2bE14dgjB/TB7ejz4EBmRClgz79a26NcmCxxuB/gcFTFWWJSHcR35Tyff8STFWXDFamO+j6AyHbXdvgH3hUvtDDlgb3hqD5GBYH0Vqh17vauxnM0IT9AQoeQp04lER3kb9R/nwvUM824hg07HY/b82HZPJS0ni0c+LMUfafBLdMh+U0d1cHpiDhcRSRg7rwND76SQK2VjdYnJ1wNpYYUqmNsRKTPgZLBUSyNDu+cseWOc9+RbGXhpOXMaqBadNjdl9w4vEXE5WSgquoAoWVf2CX6TNWYOJppfavI7BYl3x4fyVY6PNQ5hvvFCK66EgFUhYwMWGIuVPg8aumzbkndlyag/MCOcubjh/zOXes6VuZZEAUBCbbkfensxH3oy73/Qm2P1PPVRpuWgR0RR/h0H3+KlCkF8+OrAT5pEwbZGrS1dE0FRHP8vACuLUNvngBM6ZKl3gwqGsy1dAfmg7SF8kQaODawbvh+BhOjKqp8G2DQi35b67MOK4x/twK5JELIOQ6LOqPt7XoTEtqdSWvGGoTiU+2KKFZd5WDHxkLcm8uF2IXXpm/PVmD4TWCw2SenIHzLEh5GAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 23,
+            "total_tokens": 96,
+            "cost": 0.001504,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001504,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00092
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 20,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933978-b9jPP6CdbqEVGnmJBN0b",
+        "object": "chat.completion",
+        "created": 1796933978,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the converse follows: from B→F and F→Z, I'm asking if Z→B holds, and it doesn't, so I conclude only B→Z follows.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the converse follows: from B→F and F→Z, I'm asking if Z→B holds, and it doesn't, so I conclude only B→Z follows.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSzwUKEAgUGAI4AUIIdGhpbmtpbmcSDAuIsx6wivVU1xaxqxoMGlOk7oyL+rEY2bpnIjAoaIS+3PENH2iO9BYSbmdkEr15bRPC2JN9pgmaXwrcJ0DWivNfsDoZl4RI+64+F6gq7AQmWkqqKksp/vk0avCtPrIDAWVzoEVXVvmG10QM5CiEMv9iW1LwqmnQC5sf5bcWSe64m/4ESjmJoei10B9HvoVHPtBa0JSne3ks3BaiqfkmQGKsrRvStHJZHbz/lNiRqkUJI1fPpjVrTyj0j14qhTKYEL7gLQLGPoQ70VMFCbMIqMr47trp0xLyaymbFOCxzwMZyEodJI+BuJ7KWOC/Mi+KneiyVyozBoLg5ebdFY7kuK4A+YPKZvWeMiN7k9qqmVKml3iUTICqgRqa6ZOgBIq6JjfyvYo5yblkvrzn+ic5MO1Fp8Y+bkl/p/SLZyFdmbXuBRmxA8ma8abAEYqDMdUIt4iwr3nxHYRGYDaIVoGajyJ41JQNBmBGuphLVC8rP20DV5YkEiJuDsv8K71Qw+JWiGwsk/eTYNs/ui8rHl+PAX81UHx8fqkfN1mfSVV2169GGwNnTnO1piEuE3N/9Av/mh5eRvHUKYaJlSc0TIn0Z30pSmKjjomX917YZ/FArd0AntZ4tEf1SOHb/qe4xyIjq/5QF3wJbHK/nUvdrHUzl9Khsh3QvmsaW1HDRnMQuL56DKj3okvRZElsvsXDAClXQyAUPdrsZcmndwRmHjRci9+Etp7gXlIC89/9gQ9dVSljDFcEX9NILfLizSaUzV7rSrB6sRb5UzxiF7vhpMJXPlPaeQ8yzUPbJD+u0lk5CyNBS9kE7JtbhWT2ilfWNG8NAklp8rJ/6i9wA01nY1ukMuba1Ze5wQEBYXFlcjmJf2OB2uyl+Z3JqT05upoRMwogu25R0p3kyiDP+INuCjpGvmIehtp0hfQghirmPhgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 75,
+            "completion_tokens": 33,
+            "total_tokens": 108,
+            "cost": 0.00192,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.00192,
+                "upstream_inference_prompt_cost": 0.0006,
+                "upstream_inference_completions_cost": 0.00132
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 30,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933981-VsqLwNck76IQ3s9hLFP9",
+        "object": "chat.completion",
+        "created": 1796933981,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Anthropic",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether Q→T can be concluded from T→J and J→Q. It doesn't follow, since those two premises don't establish a link back from Q to T.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether Q→T can be concluded from T→J and J→Q. It doesn't follow, since those two premises don't establish a link back from Q to T.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSuwUKEAgUGAI4AUIIdGhpbmtpbmcSDO1dtC33zG+sbFZKPBoMPyizcJVqS1VdNzgbIjCEtlywaC2G6Y6fkLQ+N1jHhg+kYBxCSEKqbudmuSNE5KOueI0gHpy4j/Zct0IIoW4q2ATz+DOJWyqOwHuOSEDCD2BlHCToKkZO3MiIvM+U56HpFsSrlygORy5+z7MaQ6PbqFcNE0kUPEbdwbP0LvxE1h66dY3TQ9tHfKhqVpA7F6sSHI54uB+fk6LobnXLzkI0uW6NidItImCr3Kb5E1GtvQFywj6fVjoJmrrrdESyyEFF/eRoNcqzI46WgMKja2sxOruY0ST8HLHFJ0Npgs0FVcA93QmN3pGQ9dgpbiUmYld0mZHmtAv3U31zqbIM2sTj9fKITnvDIPOHCgF/xWBY6bVrL1Oil6XKRbLEBx4xqAjN/KzSRuB132dfgml+1F9zgqrS/2T/rA1p779GyPPr6Kar1anvwNTK1NekkviaUISVg+wzHGJq6nbrol39VZ6Fdog/IXVO8IQhMso51jbFhGKzq7h6qoKTcbzLzwC6IFfP6jdt+YpBoX6DJp+g98+pE7gq8i+mIckCIttObNVnbtHdq/a6HZyfuOUrM15k49ag38GEYIf9bjasO9oabxs6sJcx9SL0VF9jJsiSHj8t3iQlFLJM/eLAVsgJv8njBHx/5jd8YuivwpOwrDOXge3YVrJE/K12mq8Anf0rUBWnzU86/M+S3Vuck6hmgOZp9EHm5TniCYrDaCzID2bWnCfgSx9GGpZk4gz/bZN1p67nB2ckHI5skz1w9WVsoWehZT6YRGcXzFiYt1QKcXZlrwunTMyLIsQtvhYsc3VE/xULVHHhZ0LlyUeqhzvFR+HpmA5Y3bTWnt1ZjI+kdWBfliVEy5BVh8cGZt5erFCsSd4Qe/W0lCUMphzQYHsYAQ==.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YW50aHJvcGljIn0"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 75,
+            "completion_tokens": 25,
+            "total_tokens": 100,
+            "cost": 0.0016,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.0016,
+                "upstream_inference_prompt_cost": 0.0006,
+                "upstream_inference_completions_cost": 0.001
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 22,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933984-4KrBM3sAil3YAaapwqPx",
+        "object": "chat.completion",
+        "created": 1796933984,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether D→K follows from K→V and V→D. It doesn't: those two premises only give K→D, and the converse doesn't hold.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether D→K follows from K→V and V→D. It doesn't: those two premises only give K→D, and the converse doesn't hold.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSyAUKEAgUGAI4AUIIdGhpbmtpbmcSDPJ1ue1Z42kfRRNqAhoMzBPan2T+J5I8yoRxIjAsIFxykiKD6BbVnwlG3/zUpEbo62e6Y6eSOgTUsX6DYJORu1FM7WOYJMHtT3qCHnsq5QQFkgCcLgMzA7BlPXfQm9dqgfSLd1togEjPuboUrw/M4WN1tsEn0mt4X8NHV01AIy1oSXDjDxiEvn5/7h9hKXEbEQznaaYvCJ4p2kitmK5a0TBXSYZSOt/pRFw7QVHrx1eH7f++t5pKtKHjy2vHsQlyc5prsVDefER6x7FcagXFXomXojhmIQmNUPFzM9LeMYtL1fQcRO2u2viD5u7vgaqwc2WiW27r6QS3usFD/dfUEmO61uiVyCHjFqPnnoADVTC3L81NwYOVYV4bWwApo3KyUArE4jf6P2yp2ArwfxX8rIrJAhO4UBuWhgkj0TdL6wtdtIr9fZu8uF5+tIFC7Imam2hQa5G512dxih4Ao05xEE8LA+Cx4Mn5rIjKXd+xajGB4xNc6N0ClO44ZbmKHV8tlbdA/KhyEjy/PQb7sCZlsC/lUU5hdDpnCXdbbHMNuCMj7oEmeNhysaIMDlVF3b6x8mt0Gt0uxWWNdIp6YBC1OhauM48hbxC3vaDdtdRdhAm36gAXE4Jn5xgrB4AjyoZ8MWM+IsgStsmvSiPXg7lT/kah9U+L/5XRwKDvNhN2fMq+5McWfVzU3zn72U1PweEm9tpaWQ+0C/QjrM3hp+SofgyZ8YwwCW/L+hHdR7jBs4MdIf2GJWjqwcW6shXT5PycrUCF+WEZCdhzNHWti20vfaFg4HIY7EvIezfgaArwe3lcIFcYt09iJOIR5fXt3kuKHKbBe6kFuy9ki2xbhNZx4umoVEQtpZq0dl9wLHaHML4f/kKAunLVWV2nQPOsd6KvGDoKxS7sLxRcRLO+iy8erfAh2E8vGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 40,
+            "total_tokens": 113,
+            "cost": 0.002184,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.002184,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.0016
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 37,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933987-SOgRSkOVz0RepQgPNVTl",
+        "object": "chat.completion",
+        "created": 1796933987,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Azure",
+        "system_fingerprint": null,
+        "service_tier": "default",
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether the chain B→E and E→X guarantees X→B, and it doesn't: nothing in those two links forces the reverse direction.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether the chain B→E and E→X guarantees X→B, and it doesn't: nothing in those two links forces the reverse direction.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSjAUKEAgUGAI4AUIIdGhpbmtpbmcSDEOUqwA29ZgJgEdDLxoMtAkszV98zF1YtyonIjDgQFzKgNNVWqAAmsJpSP8kdF1oSY2w9Fra0u72L+68MK8XIgewnslfA66tFMO8xbgqqQTFz574jsePTUVK09rJSlVnNOe3F4BcWdCOCVYqehqrOa/f/hojJ39IQ/LZzPA20fN1v6qLpP10qqg11q1wnD1mqKhwjnK/W3P6du8jcMwQdFBwdpVHCGg51ZDGpYtooYrvOp72oXq6CIEQBvmwXqvilO8d1LrjNQ7sWIo91fwKyl+GqaWFdT6Qt98ZSmKAc5ZuIm2NeeglFCwBdYZHDbJpL18OrIOOELAmvwLabfW2KCw25Nt+Zb+zcLBt/VOrPMI71AGgORTSup5Lka/OFRIbsAeQWCvJ/xyvWs/fCKOW7A+Ac7Lnac0oKhavbJKgzffftFXTjEcbBWPo95a0fENjhFhN1gfYfooOt4A66OE7V8AkJgk+BPl1O4kqr8ptXH1VRAlKX+kmJs+pWEqXfgLlbwV4WxIGoSd3BdhIRtx8NQMWJIKewiIWtjYL1fYBlwYyaAbtaghU7QuHdVkEy2wpPRiFWfOYa8Lx2zvC+jI+oDdZQ6eU1FrRP7VIjQyB69vOXhC+F3jKYufIhXS/79aYESa3AXgs7w50oqA3iiu5dPnaic3q8/gsCxdJ+JwcYpln1IbTXZP0layZjf9dmE/NLd/UXmi2BGrBjG/WVPy96R80FPYIu3CNXEm/4JVSdwTl2NyQhU6wxPj1KHxTXmlqbXsHEM3oeT+rIqkEYDlK5S/YZmjB56Q9N9dB8MGmp0F0dEnkSldSR5VCPJXDgzIb3/72cYwAFXYsGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8YXp1cmUifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 22,
+            "total_tokens": 95,
+            "cost": 0.001464,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001464,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00088
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 19,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    },
+    {
+        "id": "gen-1796933989-4NNCsUB42nn7qBVHWr0P",
+        "object": "chat.completion",
+        "created": 1796933989,
+        "model": "anthropic/claude-fable-5.2",
+        "provider": "Google",
+        "system_fingerprint": null,
+        "service_tier": null,
+        "choices": [
+            {
+                "index": 0,
+                "logprobs": null,
+                "finish_reason": "stop",
+                "native_finish_reason": "end_turn",
+                "message": {
+                    "role": "assistant",
+                    "content": "no",
+                    "refusal": null,
+                    "reasoning": "I'm checking whether D⊢B follows from B⊢H and H⊢D, and it doesn't, since those two premises only chain in one direction.\n\n",
+                    "reasoning_details": [
+                        {
+                            "type": "reasoning.text",
+                            "text": "I'm checking whether D⊢B follows from B⊢H and H⊢D, and it doesn't, since those two premises only chain in one direction.\n\n",
+                            "format": "anthropic-claude-v1",
+                            "index": 0,
+                            "signature": "CAQSoQQKEggUEAIYAjgBQgh0aGlua2luZxIMcFLbTzjObtbC77WJGgz6F8HYojDMMFqm28ciMJoE+iXmLum2kIlnF/1sVdmNtMXzXtWphI3rS3jLsT4JcOnch61qSYAVp1QDWAfoPyq8A9dZRt5FvTZ+9FEU/OJWahSj2XvAzaH+9r+qmvIcClKeoFCOHPMjqqLwYuMTHMcjU1F+F/4sszrkSiTSF1KidYLbpFVdZ2Q3fsc/qR0atBTqAw7vw50NPQotV9QR4JldkPQhYISliM+LLXKfUxAaZR2hnyKoXhXBbsnxYEqabzKHU38dZBpzV20b/z9Nm3C3LdMlJZuSZYvJgLLKS9/LA0sBV7yNM+lq6FcWEMsrwX/vSr0ikJKtFeph3PsOmddUNQdsLdpJRqrBQo0K/9YySOXUzCnd9fQw1wxVK5ah6egPbASBH3cPQAIxsN5gzKxKtCsmIUl2ctD+qTSmknvR0TVsrWoJzA0605Gq7psEcd0N4D2nNjcpEevy3ltTdvM5D/nNowxKyl2bgEt47mbJmc6sH+VTWJB0neW5pfA0sT5xeh6SEadL7Tr2sW3K8m2Vwge689zSuGOojaxferUGD3SQwa/ZbRD/sb+tArwsY26rVn/LeyKUaw9wmnVAO2XHkEhVhPuIGJ1/Co6+7vxnnhKnlI2RnveUsswTID4RcOnvmQvYEd84PgRHOOxhR/AZZJxoZxeweTZrrA6cOhgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1mYWJsZS01LjItMjAyNjExMDl8Z29vZ2xlLXZlcnRleC9nbG9iYWwifQ"
+                        }
+                    ]
+                }
+            }
+        ],
+        "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 29,
+            "total_tokens": 102,
+            "cost": 0.001744,
+            "is_byok": false,
+            "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "audio_tokens": 0,
+                "video_tokens": 0
+            },
+            "cost_details": {
+                "upstream_inference_cost": 0.001744,
+                "upstream_inference_prompt_cost": 0.000584,
+                "upstream_inference_completions_cost": 0.00116
+            },
+            "completion_tokens_details": {
+                "reasoning_tokens": 26,
+                "image_tokens": 0,
+                "audio_tokens": 0
+            }
+        }
+    }
+]
