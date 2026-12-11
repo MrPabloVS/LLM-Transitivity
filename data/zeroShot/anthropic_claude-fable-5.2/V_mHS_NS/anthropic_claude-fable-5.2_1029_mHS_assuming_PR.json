@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the glemtor frikes the ploodnum, we can infer the prackler glashes the flendop' together with the inference 'assuming that the prackler glashes the flendop, we can infer the probeller blemps the snabrik', does the inference 'assuming that the glemtor frikes the ploodnum, we can infer the probeller blemps the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S6",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V2",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

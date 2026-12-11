@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family finds the money, assuming that the officer loses the paper. We can infer that the teacher hates the school, assuming that the family finds the money. Thus, does it follow that we can infer that the teacher hates the school, assuming that the officer loses the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S8",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V10",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

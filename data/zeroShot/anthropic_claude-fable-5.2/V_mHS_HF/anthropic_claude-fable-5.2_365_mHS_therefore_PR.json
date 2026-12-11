@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The kid reads the book, therefore the man closes the program. The man closes the program, therefore the woman finds the paper. Thus, does it follow that the kid reads the book, therefore the woman finds the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O4"
+        ],
+        [
+            "S2",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V3",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

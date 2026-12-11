@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the woman bought the computer, assuming that the doctor loved the paper. We can infer that the teacher saw the building, assuming that the woman bought the computer. Thus, does it follow that we can infer that the teacher saw the building, assuming that the doctor loved the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the glemtor glashed the flendop, assuming that the preggar blemped the snabrik' together with the inference 'we can infer the brettent trelfed the prebart, assuming that the glemtor glashed the flendop', does the inference 'we can infer the brettent trelfed the prebart, assuming that the preggar blemped the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O5"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ],
+        [
+            "S3",
+            "V6",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,24 @@
+{
+    "userPrompt": "Assuming that A, we can infer that I. Assuming that I, we can infer that F. Thus, does it follow that assuming that A, we can infer that F?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "A"
+        ],
+        [
+            "I"
+        ],
+        [
+            "F"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

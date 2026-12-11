@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The man opens the game, therefore the teacher will find the game. The teacher finds the game, therefore the family will buy the chair. Thus, does it follow that the man opens the game, therefore the family will buy the chair?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V12",
+            "O15"
+        ],
+        [
+            "S6",
+            "V3",
+            "O13"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

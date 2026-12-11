@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the girl sees the paper, we can infer that the student needs the car. Assuming that the student needs the car, we can infer that the teacher loves the program. Thus, does it follow that assuming that the girl sees the paper, we can infer that the teacher loves the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O13"
+        ],
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

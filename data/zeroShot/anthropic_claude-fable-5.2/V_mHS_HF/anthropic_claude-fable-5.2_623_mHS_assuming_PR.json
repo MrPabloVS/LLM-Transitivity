@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the officer eats the sugar, assuming that the student starts the game' together with the inference 'we can infer the teacher reads the paper, assuming that the officer eats the sugar', does the inference 'we can infer the teacher reads the paper, assuming that the student starts the game' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O15"
+        ],
+        [
+            "S8",
+            "V5",
+            "O7"
+        ],
+        [
+            "S6",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

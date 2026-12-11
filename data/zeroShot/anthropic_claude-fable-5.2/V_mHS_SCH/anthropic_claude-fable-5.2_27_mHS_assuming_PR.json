@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From the inference 'we can infer I, assuming that A' together with the inference 'we can infer F, assuming that I', does the inference 'we can infer F, assuming that A' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "A"
+        ],
+        [
+            "I"
+        ],
+        [
+            "F"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

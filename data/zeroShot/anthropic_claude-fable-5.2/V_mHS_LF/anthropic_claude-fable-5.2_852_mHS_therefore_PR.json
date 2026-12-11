@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the embryologist overrates the boomlet, therefore the bibliophile reconditions the magnetometer' together with the inference 'the bibliophile reconditions the magnetometer, therefore the sumerian masticates the monkfish', does the inference 'the embryologist overrates the boomlet, therefore the sumerian masticates the monkfish' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V9",
+            "O13"
+        ],
+        [
+            "S10",
+            "V13",
+            "O16"
+        ],
+        [
+            "S2",
+            "V12",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

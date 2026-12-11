@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the manager bought the car, assuming that the man started the game. We can infer that the family lost the book, assuming that the manager bought the car. Thus, does it follow that we can infer that the family lost the book, assuming that the man started the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V11",
+            "O15"
+        ],
+        [
+            "S9",
+            "V1",
+            "O11"
+        ],
+        [
+            "S4",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

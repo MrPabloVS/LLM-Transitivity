@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the family loses the case, we can infer the girl will find the game' together with the inference 'assuming that the girl finds the game, we can infer the officer will hate the newspaper', does the inference 'assuming that the family loses the case, we can infer the officer will hate the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V7",
+            "O2"
+        ],
+        [
+            "S10",
+            "V3",
+            "O13"
+        ],
+        [
+            "S8",
+            "V10",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

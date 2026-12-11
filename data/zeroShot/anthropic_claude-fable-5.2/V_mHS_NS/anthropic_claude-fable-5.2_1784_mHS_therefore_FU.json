@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the glemtor prants the flendop, therefore the bruggant will blemp the blorrack' together with the inference 'the bruggant blemps the blorrack, therefore the preggar will frike the snabrik', does the inference 'the glemtor prants the flendop, therefore the preggar will frike the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V3",
+            "O6"
+        ],
+        [
+            "S5",
+            "V2",
+            "O4"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

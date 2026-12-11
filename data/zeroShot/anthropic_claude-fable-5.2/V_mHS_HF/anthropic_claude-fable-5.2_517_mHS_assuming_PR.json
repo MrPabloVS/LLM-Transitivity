@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the doctor sees the school, we can infer the family loves the car' together with the inference 'assuming that the family loves the car, we can infer the manager closes the newspaper', does the inference 'assuming that the doctor sees the school, we can infer the manager closes the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V4",
+            "O8"
+        ],
+        [
+            "S4",
+            "V8",
+            "O11"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

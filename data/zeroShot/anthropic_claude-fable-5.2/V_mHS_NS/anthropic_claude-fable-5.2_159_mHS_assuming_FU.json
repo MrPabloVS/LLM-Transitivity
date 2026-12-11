@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the probeller frikes the snabrik, we can infer that the glemtor will blemp the prebart. Assuming that the glemtor blemps the prebart, we can infer that the brettent will gresk the flendop. Thus, does it follow that assuming that the probeller frikes the snabrik, we can infer that the brettent will gresk the flendop?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V4",
+            "O5"
+        ],
+        [
+            "S4",
+            "V2",
+            "O1"
+        ],
+        [
+            "S3",
+            "V5",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

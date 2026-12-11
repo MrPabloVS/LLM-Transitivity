@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the doctor lost the money, therefore the kid read the newspaper' together with the inference 'the kid read the newspaper, therefore the officer saw the book', does the inference 'the doctor lost the money, therefore the officer saw the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V7",
+            "O3"
+        ],
+        [
+            "S1",
+            "V6",
+            "O12"
+        ],
+        [
+            "S8",
+            "V4",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

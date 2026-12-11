@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the kid loved the newspaper, we can infer that the student ate the food. Assuming that the student ate the food, we can infer that the doctor found the newspaper. Thus, does it follow that assuming that the kid loved the newspaper, we can infer that the doctor found the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V8",
+            "O12"
+        ],
+        [
+            "S5",
+            "V5",
+            "O16"
+        ],
+        [
+            "S7",
+            "V3",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher found the money, therefore the woman hated the computer. The woman hated the computer, therefore the man started the car. Thus, does it follow that the teacher found the money, therefore the man started the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O3"
+        ],
+        [
+            "S3",
+            "V10",
+            "O14"
+        ],
+        [
+            "S2",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

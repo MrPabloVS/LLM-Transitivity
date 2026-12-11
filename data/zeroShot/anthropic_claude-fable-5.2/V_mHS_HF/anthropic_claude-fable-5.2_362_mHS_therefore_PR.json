@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor wins the game, therefore the kid loves the computer. The kid loves the computer, therefore the officer sees the money. Thus, does it follow that the doctor wins the game, therefore the officer sees the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S7",
+            "V9",
+            "O15"
+        ],
+        [
+            "S1",
+            "V8",
+            "O14"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

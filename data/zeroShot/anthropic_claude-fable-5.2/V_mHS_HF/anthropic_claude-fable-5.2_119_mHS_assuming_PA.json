@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the kid read the paper, we can infer that the family needed the computer. Assuming that the family needed the computer, we can infer that the student ate the sugar. Thus, does it follow that assuming that the kid read the paper, we can infer that the student ate the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V6",
+            "O13"
+        ],
+        [
+            "S4",
+            "V2",
+            "O14"
+        ],
+        [
+            "S5",
+            "V5",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

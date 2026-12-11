@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the manager hated the computer, we can infer the family saw the money' together with the inference 'assuming that the family saw the money, we can infer the officer loved the book', does the inference 'assuming that the manager hated the computer, we can infer the officer loved the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S8",
+            "V8",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

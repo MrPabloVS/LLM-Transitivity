@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the embryologist indemnified the pugilist, assuming that the bibliophile piggybacked the aesthetician' together with the inference 'we can infer the plutocrat overrated the taxman, assuming that the embryologist indemnified the pugilist', does the inference 'we can infer the plutocrat overrated the taxman, assuming that the bibliophile piggybacked the aesthetician' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S10",
+            "V5",
+            "O7"
+        ],
+        [
+            "S9",
+            "V2",
+            "O8"
+        ],
+        [
+            "S1",
+            "V9",
+            "O18"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

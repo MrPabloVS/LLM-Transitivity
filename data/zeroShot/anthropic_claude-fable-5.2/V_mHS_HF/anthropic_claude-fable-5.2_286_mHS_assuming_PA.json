@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher needed the food, assuming that the kid lost the car. We can infer that the doctor loved the school, assuming that the teacher needed the food. Thus, does it follow that we can infer that the doctor loved the school, assuming that the kid lost the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V7",
+            "O11"
+        ],
+        [
+            "S6",
+            "V2",
+            "O16"
+        ],
+        [
+            "S7",
+            "V8",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

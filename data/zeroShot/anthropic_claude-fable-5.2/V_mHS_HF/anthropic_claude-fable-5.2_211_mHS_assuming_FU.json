@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the manager will close the newspaper, assuming that the man sees the book. We can infer that the family will need the sugar, assuming that the manager closes the newspaper. Thus, does it follow that we can infer that the family will need the sugar, assuming that the man sees the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

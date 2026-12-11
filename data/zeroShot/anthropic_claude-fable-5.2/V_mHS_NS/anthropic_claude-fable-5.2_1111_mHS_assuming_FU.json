@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the glemtor gresks the prebart, we can infer the prackler will trelf the drambet' together with the inference 'assuming that the prackler trelfs the drambet, we can infer the probeller will blemp the snabrik', does the inference 'assuming that the glemtor gresks the prebart, we can infer the probeller will blemp the snabrik' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S4",
+            "V5",
+            "O1"
+        ],
+        [
+            "S6",
+            "V6",
+            "O2"
+        ],
+        [
+            "S1",
+            "V2",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

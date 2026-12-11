@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the kid started the computer, we can infer that the teacher opened the car. Assuming that the teacher opened the car, we can infer that the student bought the book. Thus, does it follow that assuming that the kid started the computer, we can infer that the student bought the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S6",
+            "V12",
+            "O11"
+        ],
+        [
+            "S5",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

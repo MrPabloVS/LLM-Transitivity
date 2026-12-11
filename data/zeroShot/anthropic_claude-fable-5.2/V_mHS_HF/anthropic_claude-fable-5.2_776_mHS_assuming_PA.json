@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the doctor hated the book, assuming that the man found the money' together with the inference 'we can infer the kid started the game, assuming that the doctor hated the book', does the inference 'we can infer the kid started the game, assuming that the man found the money' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "S2",
+            "V3",
+            "O3"
+        ],
+        [
+            "S7",
+            "V10",
+            "O4"
+        ],
+        [
+            "S1",
+            "V11",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

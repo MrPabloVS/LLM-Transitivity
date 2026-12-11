@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From the inference 'F, therefore M' together with the inference 'M, therefore X', does the inference 'F, therefore X' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "anthropic/claude-fable-5.2",
+    "id": [
+        [
+            "F"
+        ],
+        [
+            "M"
+        ],
+        [
+            "X"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
