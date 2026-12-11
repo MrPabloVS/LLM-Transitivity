@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the kid loved the paper, assuming that the girl needed the sugar. We can infer that the student saw the newspaper, assuming that the kid loved the paper. Thus, does it follow that we can infer that the girl needed the sugar, assuming that the student saw the newspaper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S10",
+            "V2",
+            "O7"
+        ],
+        [
+            "S1",
+            "V8",
+            "O13"
+        ],
+        [
+            "S5",
+            "V4",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

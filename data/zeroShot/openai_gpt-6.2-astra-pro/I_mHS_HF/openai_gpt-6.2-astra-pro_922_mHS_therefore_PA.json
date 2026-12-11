@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the doctor won the game, therefore the kid loved the computer' together with the inference 'the kid loved the computer, therefore the officer saw the money', does the inference 'the officer saw the money, therefore the doctor won the game' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V9",
+            "O15"
+        ],
+        [
+            "S1",
+            "V8",
+            "O14"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

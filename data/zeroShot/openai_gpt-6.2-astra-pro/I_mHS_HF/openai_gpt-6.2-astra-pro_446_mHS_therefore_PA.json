@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The man saw the book, therefore the manager closed the newspaper. The manager closed the newspaper, therefore the family needed the sugar. Thus, does it follow that the family needed the sugar, therefore the man saw the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

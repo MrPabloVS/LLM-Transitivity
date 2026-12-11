@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the man needs the food, we can infer that the manager will hate the computer. Assuming that the manager hates the computer, we can infer that the officer will find the sugar. Thus, does it follow that assuming that the officer finds the sugar, we can infer that the man will need the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V2",
+            "O16"
+        ],
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S8",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

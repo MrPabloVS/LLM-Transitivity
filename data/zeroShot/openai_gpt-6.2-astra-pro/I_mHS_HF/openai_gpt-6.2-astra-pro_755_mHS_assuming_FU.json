@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the woman will buy the computer, assuming that the doctor loves the paper' together with the inference 'we can infer the teacher will see the building, assuming that the woman buys the computer', does the inference 'we can infer the doctor will love the paper, assuming that the teacher sees the building' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V8",
+            "O13"
+        ],
+        [
+            "S3",
+            "V1",
+            "O14"
+        ],
+        [
+            "S6",
+            "V4",
+            "O9"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

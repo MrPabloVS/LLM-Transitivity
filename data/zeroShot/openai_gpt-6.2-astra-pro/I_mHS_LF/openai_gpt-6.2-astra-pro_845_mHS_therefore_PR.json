@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the plutocrat marinades the ceviche, therefore the sumerian masticates the monkfish' together with the inference 'the sumerian masticates the monkfish, therefore the clerkship overrates the fumigation', does the inference 'the clerkship overrates the fumigation, therefore the plutocrat marinades the ceviche' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O9"
+        ],
+        [
+            "S2",
+            "V12",
+            "O4"
+        ],
+        [
+            "S3",
+            "V9",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

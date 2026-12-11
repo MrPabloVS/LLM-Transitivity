@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the family loses the case, we can infer that the girl will find the game. Assuming that the girl finds the game, we can infer that the officer will hate the newspaper. Thus, does it follow that assuming that the officer hates the newspaper, we can infer that the family will lose the case?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V7",
+            "O2"
+        ],
+        [
+            "S10",
+            "V3",
+            "O13"
+        ],
+        [
+            "S8",
+            "V10",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

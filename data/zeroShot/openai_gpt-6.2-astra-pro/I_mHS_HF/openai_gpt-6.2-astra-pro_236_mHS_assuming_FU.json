@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher will see the book, assuming that the officer loses the newspaper. We can infer that the family will find the sugar, assuming that the teacher sees the book. Thus, does it follow that we can infer that the officer will lose the newspaper, assuming that the family finds the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V7",
+            "O12"
+        ],
+        [
+            "S6",
+            "V4",
+            "O4"
+        ],
+        [
+            "S4",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

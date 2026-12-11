@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The girl hated the car, therefore the doctor bought the table. The doctor bought the table, therefore the man needed the computer. Thus, does it follow that the man needed the computer, therefore the girl hated the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O11"
+        ],
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V2",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

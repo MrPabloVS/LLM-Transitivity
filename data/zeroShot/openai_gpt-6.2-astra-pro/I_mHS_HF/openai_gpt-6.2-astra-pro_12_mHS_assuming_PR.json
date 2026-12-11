@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the student starts the game, we can infer that the officer eats the sugar. Assuming that the officer eats the sugar, we can infer that the teacher reads the paper. Thus, does it follow that assuming that the teacher reads the paper, we can infer that the student starts the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V11",
+            "O15"
+        ],
+        [
+            "S8",
+            "V5",
+            "O7"
+        ],
+        [
+            "S6",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

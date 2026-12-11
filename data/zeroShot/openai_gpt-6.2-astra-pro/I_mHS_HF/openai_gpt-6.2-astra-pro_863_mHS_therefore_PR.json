@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the manager hates the computer, therefore the family sees the money' together with the inference 'the family sees the money, therefore the officer loves the book', does the inference 'the officer loves the book, therefore the manager hates the computer' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O14"
+        ],
+        [
+            "S4",
+            "V4",
+            "O3"
+        ],
+        [
+            "S8",
+            "V8",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

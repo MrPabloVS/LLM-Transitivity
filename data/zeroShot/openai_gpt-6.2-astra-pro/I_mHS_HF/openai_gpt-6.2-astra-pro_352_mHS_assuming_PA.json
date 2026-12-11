@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the officer bought the paper, assuming that the student hated the building. We can infer that the woman loved the school, assuming that the officer bought the paper. Thus, does it follow that we can infer that the student hated the building, assuming that the woman loved the school?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V10",
+            "O9"
+        ],
+        [
+            "S8",
+            "V1",
+            "O13"
+        ],
+        [
+            "S3",
+            "V8",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the woman loses the case, assuming that the student buys the newspaper' together with the inference 'we can infer the man finds the sugar, assuming that the woman loses the case', does the inference 'we can infer the student buys the newspaper, assuming that the man finds the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V1",
+            "O12"
+        ],
+        [
+            "S3",
+            "V7",
+            "O2"
+        ],
+        [
+            "S2",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

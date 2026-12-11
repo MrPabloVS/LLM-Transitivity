@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the brettent pranted the blorrack, we can infer the bruggant friked the prebart' together with the inference 'assuming that the bruggant friked the prebart, we can infer the prackler gresked the drambet', does the inference 'assuming that the prackler gresked the drambet, we can infer the brettent pranted the blorrack' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S3",
+            "V3",
+            "O4"
+        ],
+        [
+            "S5",
+            "V4",
+            "O1"
+        ],
+        [
+            "S6",
+            "V5",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the doctor wins the game, we can infer that the kid will love the computer. Assuming that the kid loves the computer, we can infer that the officer will see the money. Thus, does it follow that assuming that the officer sees the money, we can infer that the doctor will win the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V9",
+            "O15"
+        ],
+        [
+            "S1",
+            "V8",
+            "O14"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

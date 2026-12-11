@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The girl saw the paper, therefore the student needed the car. The student needed the car, therefore the teacher loved the program. Thus, does it follow that the teacher loved the program, therefore the girl saw the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S10",
+            "V4",
+            "O13"
+        ],
+        [
+            "S5",
+            "V2",
+            "O11"
+        ],
+        [
+            "S6",
+            "V8",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

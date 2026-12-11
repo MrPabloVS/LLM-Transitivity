@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the woman hates the paper, assuming that the teacher finds the newspaper. We can infer that the girl sees the school, assuming that the woman hates the paper. Thus, does it follow that we can infer that the teacher finds the newspaper, assuming that the girl sees the school?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S6",
+            "V3",
+            "O11"
+        ],
+        [
+            "S3",
+            "V10",
+            "O13"
+        ],
+        [
+            "S10",
+            "V4",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

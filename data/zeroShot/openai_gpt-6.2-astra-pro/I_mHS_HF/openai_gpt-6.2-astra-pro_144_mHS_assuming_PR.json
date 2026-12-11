@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family eats the sugar, assuming that the man loses the paper. We can infer that the manager starts the program, assuming that the family eats the sugar. Thus, does it follow that we can infer that the man loses the paper, assuming that the manager starts the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V5",
+            "O7"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

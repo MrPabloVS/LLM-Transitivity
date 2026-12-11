@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the teacher needs the food, assuming that the kid loses the car' together with the inference 'we can infer the doctor loves the school, assuming that the teacher needs the food', does the inference 'we can infer the kid loses the car, assuming that the doctor loves the school' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S1",
+            "V7",
+            "O11"
+        ],
+        [
+            "S6",
+            "V2",
+            "O16"
+        ],
+        [
+            "S7",
+            "V8",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

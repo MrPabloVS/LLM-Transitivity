@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the man read the book, assuming that the manager saw the paper. We can infer that the woman found the money, assuming that the man read the book. Thus, does it follow that we can infer that the manager saw the paper, assuming that the woman found the money?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O13"
+        ],
+        [
+            "S2",
+            "V6",
+            "O4"
+        ],
+        [
+            "S3",
+            "V3",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the officer lost the paper, we can infer that the family found the money. Assuming that the family found the money, we can infer that the teacher hated the school. Thus, does it follow that assuming that the teacher hated the school, we can infer that the officer lost the paper?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V7",
+            "O13"
+        ],
+        [
+            "S4",
+            "V3",
+            "O3"
+        ],
+        [
+            "S6",
+            "V10",
+            "O8"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the family loves the newspaper, therefore the officer loses the book' together with the inference 'the officer loses the book, therefore the man buys the sugar', does the inference 'the man buys the sugar, therefore the family loves the newspaper' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V7",
+            "O4"
+        ],
+        [
+            "S2",
+            "V1",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

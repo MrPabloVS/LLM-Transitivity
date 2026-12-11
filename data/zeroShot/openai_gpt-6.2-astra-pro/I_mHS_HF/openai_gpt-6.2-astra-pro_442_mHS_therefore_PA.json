@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor won the game, therefore the kid loved the computer. The kid loved the computer, therefore the officer saw the money. Thus, does it follow that the officer saw the money, therefore the doctor won the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V9",
+            "O15"
+        ],
+        [
+            "S1",
+            "V8",
+            "O14"
+        ],
+        [
+            "S8",
+            "V4",
+            "O3"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

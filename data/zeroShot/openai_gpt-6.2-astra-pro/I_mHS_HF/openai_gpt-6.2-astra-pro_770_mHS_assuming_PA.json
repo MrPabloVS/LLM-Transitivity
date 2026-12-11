@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'we can infer the teacher hated the paper, assuming that the kid lost the game' together with the inference 'we can infer the family needed the computer, assuming that the teacher hated the paper', does the inference 'we can infer the kid lost the game, assuming that the family needed the computer' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S1",
+            "V7",
+            "O15"
+        ],
+        [
+            "S6",
+            "V10",
+            "O13"
+        ],
+        [
+            "S4",
+            "V2",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

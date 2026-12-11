@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The doctor buys the table, therefore the man will open the newspaper. The man opens the newspaper, therefore the manager will start the program. Thus, does it follow that the manager starts the program, therefore the doctor will buy the table?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V12",
+            "O12"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

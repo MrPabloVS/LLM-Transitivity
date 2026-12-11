@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the girl hated the building, assuming that the student opened the game. We can infer that the man ate the food, assuming that the girl hated the building. Thus, does it follow that we can infer that the student opened the game, assuming that the man ate the food?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V12",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O9"
+        ],
+        [
+            "S2",
+            "V5",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

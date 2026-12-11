@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the doctor will love the computer, assuming that the officer sees the newspaper. We can infer that the girl will find the sugar, assuming that the doctor loves the computer. Thus, does it follow that we can infer that the officer will see the newspaper, assuming that the girl finds the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S7",
+            "V8",
+            "O14"
+        ],
+        [
+            "S10",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

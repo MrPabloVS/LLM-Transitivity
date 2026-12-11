@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the woman will lose the game, assuming that the officer closes the program. We can infer that the man will see the table, assuming that the woman loses the game. Thus, does it follow that we can infer that the officer will close the program, assuming that the man sees the table?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V13",
+            "O1"
+        ],
+        [
+            "S3",
+            "V7",
+            "O15"
+        ],
+        [
+            "S2",
+            "V4",
+            "O5"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

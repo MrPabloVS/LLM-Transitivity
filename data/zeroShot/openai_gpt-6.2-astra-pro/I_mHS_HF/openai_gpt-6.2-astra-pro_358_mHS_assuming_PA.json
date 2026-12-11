@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the family started the program, assuming that the officer saw the newspaper. We can infer that the kid closed the book, assuming that the family started the program. Thus, does it follow that we can infer that the officer saw the newspaper, assuming that the kid closed the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S1",
+            "V13",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

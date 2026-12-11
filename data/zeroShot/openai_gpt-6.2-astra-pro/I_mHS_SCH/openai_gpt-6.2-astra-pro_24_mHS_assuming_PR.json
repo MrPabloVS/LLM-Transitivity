@@ -1,0 +1,24 @@
+{
+    "userPrompt": "From the inference 'assuming that T, we can infer J' together with the inference 'assuming that J, we can infer Q', does the inference 'assuming that Q, we can infer T' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "T"
+        ],
+        [
+            "J"
+        ],
+        [
+            "Q"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

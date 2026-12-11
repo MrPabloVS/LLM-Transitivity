@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'the man sees the book, therefore the manager closes the newspaper' together with the inference 'the manager closes the newspaper, therefore the family needs the sugar', does the inference 'the family needs the sugar, therefore the man sees the book' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V4",
+            "O4"
+        ],
+        [
+            "S9",
+            "V13",
+            "O12"
+        ],
+        [
+            "S4",
+            "V2",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "therefore",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

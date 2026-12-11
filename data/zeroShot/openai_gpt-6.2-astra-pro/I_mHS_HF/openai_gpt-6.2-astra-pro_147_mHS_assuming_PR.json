@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the teacher finds the game, assuming that the man opens the game. We can infer that the family buys the chair, assuming that the teacher finds the game. Thus, does it follow that we can infer that the man opens the game, assuming that the family buys the chair?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V12",
+            "O15"
+        ],
+        [
+            "S6",
+            "V3",
+            "O13"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

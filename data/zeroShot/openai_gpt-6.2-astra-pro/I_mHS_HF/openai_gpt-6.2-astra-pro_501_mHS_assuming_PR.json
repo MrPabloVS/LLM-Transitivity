@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From the inference 'assuming that the manager sees the computer, we can infer the student opens the book' together with the inference 'assuming that the student opens the book, we can infer the family buys the food', does the inference 'assuming that the family buys the food, we can infer the manager sees the computer' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O14"
+        ],
+        [
+            "S5",
+            "V12",
+            "O4"
+        ],
+        [
+            "S4",
+            "V1",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "no"
+}

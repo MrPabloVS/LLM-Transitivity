@@ -1,0 +1,30 @@
+{
+    "userPrompt": "Assuming that the family starts the program, we can infer that the doctor will lose the newspaper. Assuming that the doctor loses the newspaper, we can infer that the kid will need the car. Thus, does it follow that assuming that the kid needs the car, we can infer that the family will start the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S7",
+            "V7",
+            "O12"
+        ],
+        [
+            "S1",
+            "V2",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "assuming",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}

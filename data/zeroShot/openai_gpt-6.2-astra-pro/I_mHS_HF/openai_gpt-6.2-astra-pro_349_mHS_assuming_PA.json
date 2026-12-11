@@ -1,0 +1,30 @@
+{
+    "userPrompt": "We can infer that the man opened the newspaper, assuming that the doctor bought the table. We can infer that the manager started the program, assuming that the man opened the newspaper. Thus, does it follow that we can infer that the doctor bought the table, assuming that the manager started the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V12",
+            "O12"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "assuming",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "no"
+}
