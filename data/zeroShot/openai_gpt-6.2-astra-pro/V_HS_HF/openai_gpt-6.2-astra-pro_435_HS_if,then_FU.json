@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the doctor buys the table, then the man will open the newspaper. If the man opens the newspaper, then the manager will start the program. Thus, does it follow that if the doctor buys the table, then the manager will start the program?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V12",
+            "O12"
+        ],
+        [
+            "S9",
+            "V11",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

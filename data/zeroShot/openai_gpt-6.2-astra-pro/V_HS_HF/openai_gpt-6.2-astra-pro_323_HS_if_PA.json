@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher opened the car, if the kid started the computer. The student bought the book, if the teacher opened the car. Thus, does it follow that the student bought the book, if the kid started the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S1",
+            "V11",
+            "O14"
+        ],
+        [
+            "S6",
+            "V12",
+            "O11"
+        ],
+        [
+            "S5",
+            "V1",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

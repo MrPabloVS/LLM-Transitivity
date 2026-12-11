@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the doctor lost the money, the kid read the newspaper. If the kid read the newspaper, the officer saw the book. Thus, does it follow that if the doctor lost the money, the officer saw the book?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S7",
+            "V7",
+            "O3"
+        ],
+        [
+            "S1",
+            "V6",
+            "O12"
+        ],
+        [
+            "S8",
+            "V4",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

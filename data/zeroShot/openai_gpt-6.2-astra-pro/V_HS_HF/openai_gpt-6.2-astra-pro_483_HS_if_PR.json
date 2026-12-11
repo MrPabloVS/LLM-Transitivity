@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the student opens the game, the girl hates the building' together with 'if the girl hates the building, the man eats the food', does 'if the student opens the game, the man eats the food' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V12",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O9"
+        ],
+        [
+            "S2",
+            "V5",
+            "O16"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the preggar trelfs the drambet, then the probeller will gresk the snabrik. If the probeller gresks the snabrik, then the glemtor will prant the prebart. Thus, does it follow that if the preggar trelfs the drambet, then the glemtor will prant the prebart?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V6",
+            "O2"
+        ],
+        [
+            "S1",
+            "V5",
+            "O5"
+        ],
+        [
+            "S4",
+            "V3",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

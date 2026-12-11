@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the officer saw the newspaper, then the doctor loved the computer' together with 'if the doctor loved the computer, then the girl found the sugar', does 'if the officer saw the newspaper, then the girl found the sugar' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V4",
+            "O12"
+        ],
+        [
+            "S7",
+            "V8",
+            "O14"
+        ],
+        [
+            "S10",
+            "V3",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

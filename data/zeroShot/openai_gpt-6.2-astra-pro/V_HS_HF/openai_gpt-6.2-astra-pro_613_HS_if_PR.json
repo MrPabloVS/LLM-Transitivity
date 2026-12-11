@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the woman needs the computer, if the manager hates the car' together with 'the kid opens the program, if the woman needs the computer', does 'the kid opens the program, if the manager hates the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S9",
+            "V10",
+            "O11"
+        ],
+        [
+            "S3",
+            "V2",
+            "O14"
+        ],
+        [
+            "S1",
+            "V12",
+            "O1"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the girl will hate the program, if the officer starts the game' together with 'the doctor will read the paper, if the girl hates the program', does 'the doctor will read the paper, if the officer starts the game' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S8",
+            "V11",
+            "O15"
+        ],
+        [
+            "S10",
+            "V10",
+            "O1"
+        ],
+        [
+            "S7",
+            "V6",
+            "O13"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

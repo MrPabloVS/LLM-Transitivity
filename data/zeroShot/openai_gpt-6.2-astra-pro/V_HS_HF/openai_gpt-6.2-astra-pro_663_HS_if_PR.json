@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'the doctor buys the table, if the girl hates the car' together with 'the man needs the computer, if the doctor buys the table', does 'the man needs the computer, if the girl hates the car' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S10",
+            "V10",
+            "O11"
+        ],
+        [
+            "S7",
+            "V1",
+            "O5"
+        ],
+        [
+            "S2",
+            "V2",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

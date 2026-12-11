@@ -1,0 +1,24 @@
+{
+    "userPrompt": "If J, then N. If N, then P. Thus, does it follow that if J, then P?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "J"
+        ],
+        [
+            "N"
+        ],
+        [
+            "P"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

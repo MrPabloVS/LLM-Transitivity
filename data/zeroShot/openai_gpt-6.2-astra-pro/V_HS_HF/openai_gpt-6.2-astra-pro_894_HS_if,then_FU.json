@@ -1,0 +1,30 @@
+{
+    "userPrompt": "From 'if the man opens the game, then the teacher will find the game' together with 'if the teacher finds the game, then the family will buy the chair', does 'if the man opens the game, then the family will buy the chair' follow?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V12",
+            "O15"
+        ],
+        [
+            "S6",
+            "V3",
+            "O13"
+        ],
+        [
+            "S4",
+            "V1",
+            "O6"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "men",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the family hates the program, then the teacher will see the computer. If the teacher sees the computer, then the woman will start the car. Thus, does it follow that if the family hates the program, then the woman will start the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V10",
+            "O1"
+        ],
+        [
+            "S6",
+            "V4",
+            "O14"
+        ],
+        [
+            "S3",
+            "V11",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

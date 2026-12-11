@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The teacher will buy the sugar, if the manager sees the building. The doctor will lose the game, if the teacher buys the sugar. Thus, does it follow that the doctor will lose the game, if the manager sees the building?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S9",
+            "V4",
+            "O9"
+        ],
+        [
+            "S6",
+            "V1",
+            "O7"
+        ],
+        [
+            "S7",
+            "V7",
+            "O15"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

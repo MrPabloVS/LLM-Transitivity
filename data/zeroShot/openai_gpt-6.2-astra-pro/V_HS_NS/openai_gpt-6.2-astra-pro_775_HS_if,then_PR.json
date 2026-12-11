@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the bruggant gresks the snabrik, then the brettent glashes the flendop. If the brettent glashes the flendop, then the probeller trelfs the drambet. Thus, does it follow that if the bruggant gresks the snabrik, then the probeller trelfs the drambet?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S5",
+            "V5",
+            "O5"
+        ],
+        [
+            "S3",
+            "V1",
+            "O6"
+        ],
+        [
+            "S1",
+            "V6",
+            "O2"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

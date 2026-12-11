@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the family starts the program, then the doctor loses the newspaper. If the doctor loses the newspaper, then the kid needs the car. Thus, does it follow that if the family starts the program, then the kid needs the car?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V11",
+            "O1"
+        ],
+        [
+            "S7",
+            "V7",
+            "O12"
+        ],
+        [
+            "S1",
+            "V2",
+            "O11"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PR",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

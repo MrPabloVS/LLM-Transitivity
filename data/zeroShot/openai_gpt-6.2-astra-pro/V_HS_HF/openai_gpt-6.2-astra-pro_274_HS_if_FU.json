@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The student will see the money, if the family finds the building. The doctor will close the newspaper, if the student sees the money. Thus, does it follow that the doctor will close the newspaper, if the family finds the building?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V3",
+            "O9"
+        ],
+        [
+            "S5",
+            "V4",
+            "O3"
+        ],
+        [
+            "S7",
+            "V13",
+            "O12"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

@@ -1,0 +1,30 @@
+{
+    "userPrompt": "The manager will buy the car, if the man starts the game. The family will lose the book, if the manager buys the car. Thus, does it follow that the family will lose the book, if the man starts the game?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S2",
+            "V11",
+            "O15"
+        ],
+        [
+            "S9",
+            "V1",
+            "O11"
+        ],
+        [
+            "S4",
+            "V7",
+            "O4"
+        ]
+    ],
+    "tags": {
+        "verbal time": "FU",
+        "conectors": "if",
+        "canonic": "non-canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

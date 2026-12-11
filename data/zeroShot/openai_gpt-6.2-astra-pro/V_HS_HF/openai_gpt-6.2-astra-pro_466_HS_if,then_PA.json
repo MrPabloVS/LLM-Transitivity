@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the woman closed the newspaper, then the doctor opened the game. If the doctor opened the game, then the manager saw the computer. Thus, does it follow that if the woman closed the newspaper, then the manager saw the computer?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S3",
+            "V13",
+            "O12"
+        ],
+        [
+            "S7",
+            "V12",
+            "O15"
+        ],
+        [
+            "S9",
+            "V4",
+            "O14"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if,then",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}

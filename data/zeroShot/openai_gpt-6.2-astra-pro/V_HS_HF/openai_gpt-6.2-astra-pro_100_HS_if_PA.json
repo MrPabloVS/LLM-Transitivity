@@ -1,0 +1,30 @@
+{
+    "userPrompt": "If the family loved the newspaper, the officer lost the book. If the officer lost the book, the man bought the sugar. Thus, does it follow that if the family loved the newspaper, the man bought the sugar?",
+    "system_prompt": "Answer only with 'yes' or 'no' and nothing else.",
+    "model": "openai/gpt-6.2-astra-pro",
+    "id": [
+        [
+            "S4",
+            "V8",
+            "O12"
+        ],
+        [
+            "S8",
+            "V7",
+            "O4"
+        ],
+        [
+            "S2",
+            "V1",
+            "O7"
+        ]
+    ],
+    "tags": {
+        "verbal time": "PA",
+        "conectors": "if",
+        "canonic": "canonic",
+        "use/men": "use",
+        "modal": "no"
+    },
+    "responses": "yes"
+}
